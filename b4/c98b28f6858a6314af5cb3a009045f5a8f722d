@@ -1,0 +1,26 @@
+README.md
+  s_33c6c7a35bd0ca::t_ed7f3554de6a08 481-484,487-488
+tools/rewrite_vortex_strip.py
+  s_33c6c7a35bd0ca::t_be3d3e2c1061b6 63-64
+  s_33c6c7a35bd0ca::t_c538d56ad8679a 60-62
+  s_33c6c7a35bd0ca::t_6c0d8c3dd63df7 65-67
+  s_33c6c7a35bd0ca::t_e1547dd9bf7777 1-59,68-178
+data/rewrite-vortex-strip.json
+  s_33c6c7a35bd0ca::t_362a8f48efd573 1-524
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b4c98b28f6858a6314af5cb3a009045f5a8f722d",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
