@@ -440,6 +440,20 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   it does not derive that observer or fiber.
   [Patch reconstruction and gluing](docs/triangle-patch-observer.md).
 
+- **When can two rewrite choices count as equivalent?** Two patches can
+  give identical first-contact probabilities beside one neighbor yet allow
+  different interactions with another. A distinction that changes what a
+  neighbor can do must survive in a predictive description.
+  [Two-patch calculation](tools/rewrite_patch_composition.py).
+
+- **How far must a loop reach to see a local change?** Two rewrites on
+  three relationships can change the rotation measured around a loop while
+  every loop within a chosen radius gives the same reading as before.
+  For a given pair of these overlapping rewrites, distances through the
+  exterior between the five boundary ports determine the shortest detecting
+  loop. That lets us choose a probe scale from the graph itself.
+  [Detection length and radius](tools/rewrite_port_detection.py).
+
 - **Restrictions on proposed routes to matter.** In studied models,
   some apparent internal motion is only relabeling; diffuse large fibers
   reduce to ordinary exchange diffusion; and localized modes can be
