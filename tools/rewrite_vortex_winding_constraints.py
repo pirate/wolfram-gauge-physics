@@ -39,6 +39,18 @@ zero winding. Loops and two-edge cycles have zero circulation separately.
 The four-edge example below shows the threshold for a cut with at least
 two faces on either side is sharp.
 
+At that threshold the charge has a particularly simple local law. On each
+boundary edge the two endpoint phases have two face terms in common; the
+increment thus compares just the third identity at either end. The sum of
+rows of B over the region is a balanced integral circulation on holonomy
+sites with at most four steps. Cancel opposite traversals and loops. Any
+nonzero remainder is one simple directed cycle of length 3 or 4. On three
+sites it winds iff the three residues differ. On four sites it winds iff
+all residues occur and the repeated residue occupies adjacent sites.
+This predicts the full magnitude for each individual opening. Counts
+alone give conditional charge probability 1 or 2/3 respectively when all
+three residues occur and their ordering is shuffled on those sites.
+
 On the informative graphs of the published contact survey, compare actual
 contact to passive marks after this linear restriction. Then assign the
 observed holonomies jointly without replacement and compute every face's
@@ -71,9 +83,11 @@ import numpy as np
 from sympy import ZZ
 from sympy.polys.matrices import DomainMatrix
 
+from rewrite_completed_transport import flips
+from rewrite_face_curvature import transported_face_labels
 from rewrite_face_vortices import vertex_phases, vortices
 from rewrite_vortex_contact import after_proposals, growth, pair_candidates
-from rewrite_vortex_correlations import representations
+from rewrite_vortex_correlations import coefficient, representations
 
 
 def linear_constraints(rows):
@@ -224,10 +238,108 @@ def four_edge_cut(rules):
     assert boundary[ordered[-1]] == ordered[0] and len(set(ordered)) == 4
     inside = sum(winding[f] for f in region)
     assert sum((0,1,-1)[(phase[boundary[u]]-phase[u]) % 3] for u in ordered) == 3*inside == 3
+    closures = []
+    for event in flips(state):
+        target = event['target']
+        _,t,owners,_,_ = vertex_phases(target)
+        labels = transported_face_labels(owner,event,owners)
+        moved_region = tuple(sorted(labels[f] for f in region))
+        if boundary_lengths(t,owners).get(moved_region) == 3:
+            w,_,_ = vortices(target)
+            assert not any(w)
+            # The inverse is an actual opening from zero winding. It puts
+            # opposite signed units on either side of the enlarged boundary.
+            back, = flips(target, atom=event['fresh_atom'])
+            back_winding,back_owner,_ = vortices(back['target'])
+            backwards = transported_face_labels(owners,back,back_owner)
+            assert sum(back_winding[backwards[f]] for f in moved_region) == inside
+            closures.append({'removed_atom': event['removed_atom'], 'kind': event['kind'],
+                             'inverse_removed_atom': event['fresh_atom']})
+    assert closures
     return {'relationships': 24, 'growth_seed': seed, 'proposal_seed': seed+99991, 'atom_proposals': 144,
             'region_faces': sorted(region), 'complement_faces': sorted(outside),
             'boundary_vertices': ordered, 'boundary_phases': [phase[u] for u in ordered],
-            'region_winding': inside}
+            'region_winding': inside, 'single_flips_to_a_three_edge_cut_and_zero_winding': closures}
+
+
+def boundary_lengths(twin,owner):
+    shared = Counter()
+    perimeter = Counter()
+    for d,q in twin.items():
+        a,b = owner[d], owner[q]
+        if a != b:
+            perimeter[a] += 1
+            if a < b:
+                shared[a,b] += 1
+    return {(a,b):perimeter[a]+perimeter[b]-2*m for (a,b),m in shared.items()}
+
+
+def opening_cycle(rows, region):
+    net = Counter(rows[region[0]])
+    net.update(rows[region[1]])
+    steps = [(a,b) if k>0 else (b,a) for (a,b),k in net.items() if k]
+    assert all(abs(k)<=1 for k in net.values())
+    if not steps:
+        return []
+    nxt = dict(steps)
+    assert len(nxt) == len(steps) and nxt.keys() == set(nxt.values())
+    order = [min(nxt)]
+    while nxt[order[-1]] != order[0]:
+        order.append(nxt[order[-1]])
+    assert len(order) == len(steps) and len(order) in (3,4)
+    return order
+
+
+def opening_rates(job):
+    """Count all raw (atom, adjacent two-face region) transitions from three
+    exterior edges to four, retaining adjacency on both sides of the flip."""
+    n,rules = job
+    totals, charged, errors = Counter(), Counter(), []
+    first_seed = 169913000+n*1000
+    for seed in range(first_seed,first_seed+256):
+        state = after_proposals(growth(n,seed,rules),Random(seed+2300000),6*n)
+        paths,twin,owner,_,_ = vertex_phases(state)
+        before,_,_ = vortices(state)
+        regions = [r for r,k in boundary_lengths(twin,owner).items() if k==3]
+        assert all(before[a]+before[b]==0 for a,b in regions)
+        local = [0,0,0.]
+        if regions:
+            for event in flips(state):
+                target = event['target']
+                paths,twin,new_owner,h,_ = vertex_phases(target)
+                sizes = boundary_lengths(twin,new_owner)
+                labels = transported_face_labels(owner,event,new_owner)
+                opened = [tuple(sorted((labels[a],labels[b]))) for a,b in regions]
+                opened = [r for r in opened if sizes.get(r)==4]
+                if not opened:
+                    continue
+                rows,_ = representations(target)[0][1]
+                winding,_,_ = vortices(target)
+                for r in opened:
+                    cycle = opening_cycle(rows,r)
+                    colors = [h[x] for x in cycle]
+                    m = len(colors)
+                    distinct = len(set(colors))==3
+                    adjacent = any(c==colors[(i+1)%m] for i,c in enumerate(colors))
+                    carries = distinct and (m==3 or adjacent)
+                    assert int(carries)==abs(winding[r[0]]+winding[r[1]])
+                    totals[m]+=1
+                    charged[m]+=int(carries)
+                    local[0]+=1
+                    local[1]+=int(carries)
+                    local[2]+=float(coefficient(colors))*m
+        errors.append(local)
+    count = sum(totals.values())
+    # Raw rates count each (region, atom) opening. Independent growth histories
+    # are the replicates for uncertainty; several openings can share a graph.
+    residual = sum(x-y for _,x,y in errors)/count
+    influences = [(x-y-residual*k)*len(errors)/count for k,x,y in errors]
+    return {'relationships': n, 'histories': len(errors), 'first_growth_seed': first_seed,
+            'opening_counts_by_cycle_length': dict(sorted(totals.items())),
+            'charged_openings_by_cycle_length': dict(sorted(charged.items())),
+            'expected_charged_openings_with_local_counts': sum(row[2] for row in errors),
+            'charged_fraction_minus_local_permutation': residual,
+            'paired_standard_error': stdev(influences)/sqrt(len(errors))}
 
 
 def run():
@@ -247,7 +359,8 @@ def run():
             assert abs(sum(r['adjacent_matched_pairs']/r['matched_pairs'] for r in rows)
                        - held['expected_contacts_for_passive_pairs']) < 1e-10
             output.append({'relationships': n, **result, 'observations': rows})
-    return {'four_edge_cut': four_edge_cut(rules), 'contact': output}
+        openings = list(pool.map(opening_rates,[(n,rules) for n in (32,64)]))
+    return {'four_edge_cut': four_edge_cut(rules), 'opening_of_two_face_regions': openings, 'contact': output}
 
 
 if __name__ == '__main__':

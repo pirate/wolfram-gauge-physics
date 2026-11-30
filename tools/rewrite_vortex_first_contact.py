@@ -25,7 +25,11 @@ entry of the word retains its holonomy, so its winding stays fixed. The
 four corners have dual diameter at most two on either side. Thus a pair
 created out of zero winding, or completely erased in one flip, has dual
 separation at most four on the side on which it exists. This is an upper
-bound. A single forward flip from a grown zero-winding ribbon below creates
+bound. Any two distinct corners share an edge in at least one of the two
+snapshots: the perimeter and the old and new diagonals make a complete graph
+on the four corners, with identifications allowed. All edges to faces outside
+C survive. Thus at least one of the before/after distances between the same
+two affected faces is at most three. A single forward flip from a grown zero-winding ribbon below creates
 a pair three steps apart, so the maximum is at least three.
 
 uv run --with numpy --with scipy --with sympy --with networkx python tools/rewrite_vortex_first_contact.py
@@ -42,7 +46,7 @@ import sympy as sp
 from scipy.sparse import csr_matrix
 
 from rewrite_completed_transport import flips, patch_sectors
-from rewrite_face_curvature import pointed_orders, ribbon_key
+from rewrite_face_curvature import pointed_orders, ribbon_key, transported_face_labels
 from rewrite_face_vortices import distance, vortices
 from rewrite_growth_classification import boundary_canonical, substitute
 from rewrite_vortex_motion import displacement
@@ -222,18 +226,22 @@ def separated_birth(catalogue, bank):
     rng = Random(seed)
     history = [(rng.randrange(size), rng.choice(bank)) for size in range(2,n,2)]
     state = prepare(history,catalogue)
-    before, _, _ = vortices(state)
+    before, old_owner, old_adjacency = vortices(state)
     assert not any(before)
     event, = flips(state, atom=90)
-    after, _, adj = vortices(event['target'])
+    after, new_owner, adj = vortices(event['target'])
     assert sorted(x for x in after if x) == [-1,1]
     separation = distance(adj, after.index(1), after.index(-1))
-    assert separation == 3
+    labels = transported_face_labels(old_owner, event, new_owner)
+    inverse_labels = {v:k for k,v in labels.items()}
+    before_distance = distance(old_adjacency, *(inverse_labels[after.index(s)] for s in (1,-1)))
+    assert before_distance == separation == 3
     inverse, = flips(event['target'], atom=event['fresh_atom'])
     assert not any(vortices(inverse['target'])[0]) and ordering(inverse['target'])[0] == ordering(state)[0]
     return {'relationships': n, 'growth_seed': seed, 'growth': history,
             'removed_atom': event['removed_atom'], 'kind': event['kind'],
-            'inverse_removed_atom': event['fresh_atom'], 'separation_at_birth': separation}
+            'inverse_removed_atom': event['fresh_atom'], 'separation_at_birth': separation,
+            'distance_between_the_same_faces_before_birth': before_distance}
 
 
 def run():

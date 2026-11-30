@@ -463,8 +463,9 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   at a vertex determine a cyclic phase there. Its winding around the
   boundary of any region gives the total vortex winding inside. A cut
   of three edges or fewer forces each side to be neutral if both contain
-  multiple faces. Four edges can already separate net winding. On a
-  grown graph a flip can create a $+1,-1$ pair on neighboring faces.
+  multiple faces. A single flip can open that boundary to four edges
+  and create opposite winding on its two sides. The cyclic order of
+  the boundary rotations determines when this happens.
   In one 20-relationship history both signs remain trackable as every
   original atom and relationship is replaced. Each time a sign moves,
   it crosses a surviving edge while its partner stays on its face.

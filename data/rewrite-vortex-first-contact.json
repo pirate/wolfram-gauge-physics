@@ -2116,7 +2116,8 @@
     "removed_atom": 90,
     "kind": "child_child",
     "inverse_removed_atom": 96,
-    "separation_at_birth": 3
+    "separation_at_birth": 3,
+    "distance_between_the_same_faces_before_birth": 3
   },
   "published_motion_history": {
     "after_flip": 64,

@@ -32,8 +32,58 @@
       1,
       2
     ],
-    "region_winding": 1
+    "region_winding": 1,
+    "single_flips_to_a_three_edge_cut_and_zero_winding": [
+      {
+        "removed_atom": 64,
+        "kind": "neutral",
+        "inverse_removed_atom": 130
+      },
+      {
+        "removed_atom": 103,
+        "kind": "child_child",
+        "inverse_removed_atom": 130
+      }
+    ]
   },
+  "opening_of_two_face_regions": [
+    {
+      "relationships": 32,
+      "histories": 256,
+      "first_growth_seed": 169945000,
+      "opening_counts_by_cycle_length": {
+        "0": 188,
+        "3": 43,
+        "4": 24
+      },
+      "charged_openings_by_cycle_length": {
+        "0": 0,
+        "3": 7,
+        "4": 10
+      },
+      "expected_charged_openings_with_local_counts": 15.0,
+      "charged_fraction_minus_local_permutation": 0.007843137254901962,
+      "paired_standard_error": 0.006359646148392129
+    },
+    {
+      "relationships": 64,
+      "histories": 256,
+      "first_growth_seed": 169977000,
+      "opening_counts_by_cycle_length": {
+        "0": 429,
+        "3": 119,
+        "4": 67
+      },
+      "charged_openings_by_cycle_length": {
+        "0": 0,
+        "3": 25,
+        "4": 27
+      },
+      "expected_charged_openings_with_local_counts": 47.0,
+      "charged_fraction_minus_local_permutation": 0.00813008130081301,
+      "paired_standard_error": 0.004148201973863979
+    }
+  ],
   "contact": [
     {
       "relationships": 64,
