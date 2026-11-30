@@ -442,9 +442,11 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
 
 - **When can two rewrite choices count as equivalent?** Two patches can
   give identical first-contact probabilities beside one neighbor yet allow
-  different interactions with another. A distinction that changes what a
-  neighbor can do must survive in a predictive description.
-  [Two-patch calculation](tools/rewrite_patch_composition.py).
+  different interactions with another. Changing which port a relationship
+  marks as its parent can reverse the initial trend of squared curvature
+  even when the face geometry and the rotations around every loop agree.
+  [Patch interactions](tools/rewrite_patch_composition.py) ·
+  [Curvature dynamics](tools/rewrite_face_curvature.py).
 
 - **How far must a loop reach to see a local change?** Two rewrites on
   three relationships can change the rotation measured around a loop while
