@@ -472,6 +472,14 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   [Replacement probabilities](tools/rewrite_vortex_replacement.py) ·
   [Vortex motion](tools/rewrite_vortex_motion.py).
 
+- **What brings two vortices back together?** A flip can shorten the
+  distance between the signs by changing which faces touch, even when
+  neither sign moves. A flip can also erase both signs while they are
+  still two edges apart. Even on the same ribbon with the same initial
+  winding, changing which ports are marked changes the probability of
+  contact. Predicting an encounter requires more than the pair's
+  separation. [First contact](tools/rewrite_vortex_first_contact.py).
+
 - **How far must a loop reach to see a local change?** Two rewrites on
   three relationships can change the rotation measured around a loop while
   every loop within a chosen radius gives the same reading as before.

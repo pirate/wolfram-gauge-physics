@@ -1,0 +1,2050 @@
+{
+  "growth_preparations": [
+    {
+      "relationships": 20,
+      "growth": [
+        [
+          0,
+          14
+        ],
+        [
+          3,
+          84
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          3,
+          72
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          7,
+          92
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          15,
+          98
+        ]
+      ],
+      "explored_shell_states": 4,
+      "closed_shell": true,
+      "initial_eligible_matches": 23,
+      "first_match_exit_rates": {
+        "annihilation": 10,
+        "both_signs_move": 2,
+        "contact_by_motion": 6,
+        "more_winding": 2
+      },
+      "first_boundary_probabilities_in_explored_shell": {
+        "annihilation": [
+          "8985701908100399/18014398509481984",
+          "4492850954050211/9007199254740992"
+        ],
+        "both_signs_move": [
+          "1805588130146093/18014398509481984",
+          "1805588130146115/18014398509481984"
+        ],
+        "contact_by_motion": [
+          "2708665676713301/9007199254740992",
+          "84645802397291/281474976710656"
+        ],
+        "more_winding": [
+          "1805777117808867/18014398509481984",
+          "1805777117808889/18014398509481984"
+        ]
+      },
+      "contact_before_loss_or_further_separation": [
+        "2708665676713301/9007199254740992",
+        "84645802397291/281474976710656"
+      ],
+      "annihilation_before_a_distance_change_or_loss_of_identity": [
+        "8985701908100399/18014398509481984",
+        "4492850954050211/9007199254740992"
+      ],
+      "direct_annihilation_witness": {
+        "removed_atom_in_canonical_preparation": 1,
+        "kind": "neutral",
+        "inverse_removed_atom": 30,
+        "initial_sign_distances_to_incident_faces": [
+          0,
+          1
+        ]
+      },
+      "exact_exit_probabilities": {
+        "annihilation": "95093/190641",
+        "both_signs_move": "19108/190641",
+        "contact_by_motion": "19110/63547",
+        "more_winding": "6370/63547"
+      },
+      "exact_mean_time_to_first_boundary": "3185/63547",
+      "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+        "22785108574726069/72057594037927936",
+        "22785108574726381/72057594037927936"
+      ],
+      "same_ribbon_single_patch_variants": [
+        {
+          "growth_step": 0,
+          "replacement_rule": 14,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 23,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8985701908100399/18014398509481984",
+              "4492850954050211/9007199254740992"
+            ],
+            "both_signs_move": [
+              "1805588130146093/18014398509481984",
+              "1805588130146115/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "2708665676713301/9007199254740992",
+              "84645802397291/281474976710656"
+            ],
+            "more_winding": [
+              "1805777117808867/18014398509481984",
+              "1805777117808889/18014398509481984"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "2708665676713301/9007199254740992",
+            "84645802397291/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8985701908100399/18014398509481984",
+            "4492850954050211/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "95093/190641",
+            "both_signs_move": "19108/190641",
+            "contact_by_motion": "19110/63547",
+            "more_winding": "6370/63547"
+          },
+          "exact_mean_time_to_first_boundary": "3185/63547",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "22785108574726069/72057594037927936",
+            "22785108574726381/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 0,
+          "replacement_rule": 23,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 23,
+          "first_match_exit_rates": {
+            "annihilation": 11,
+            "both_signs_move": 1,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "4944200512355311/9007199254740992",
+              "9888401024710759/18014398509481984"
+            ],
+            "both_signs_move": [
+              "903040564501655/18014398509481984",
+              "28220017640681/562949953421312"
+            ],
+            "contact_by_motion": [
+              "5417217690202177/18014398509481984",
+              "2708608845101157/9007199254740992"
+            ],
+            "more_winding": [
+              "28214675469803/281474976710656",
+              "1805739230067529/18014398509481984"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5417217690202177/18014398509481984",
+            "2708608845101157/9007199254740992"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "4944200512355311/9007199254740992",
+            "9888401024710759/18014398509481984"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "115688/210757",
+            "both_signs_move": "10565/210757",
+            "contact_by_motion": "126/419",
+            "more_winding": "42/419"
+          },
+          "exact_mean_time_to_first_boundary": "21/419",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "11092398127556815/36028797018963968",
+            "2773099531889293/9007199254740992"
+          ]
+        },
+        {
+          "growth_step": 1,
+          "replacement_rule": 82,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 23,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8985701908100399/18014398509481984",
+              "4492850954050211/9007199254740992"
+            ],
+            "both_signs_move": [
+              "1805588130146093/18014398509481984",
+              "1805588130146115/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "2708665676713301/9007199254740992",
+              "84645802397291/281474976710656"
+            ],
+            "more_winding": [
+              "1805777117808867/18014398509481984",
+              "1805777117808889/18014398509481984"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "2708665676713301/9007199254740992",
+            "84645802397291/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8985701908100399/18014398509481984",
+            "4492850954050211/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 7,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              1,
+              0
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "95093/190641",
+            "both_signs_move": "19108/190641",
+            "contact_by_motion": "19110/63547",
+            "more_winding": "6370/63547"
+          },
+          "exact_mean_time_to_first_boundary": "3185/63547",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "22785108574726069/72057594037927936",
+            "22785108574726381/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 1,
+          "replacement_rule": 83,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 23,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8985701908100399/18014398509481984",
+              "4492850954050211/9007199254740992"
+            ],
+            "both_signs_move": [
+              "1805588130146093/18014398509481984",
+              "1805588130146115/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "2708665676713301/9007199254740992",
+              "84645802397291/281474976710656"
+            ],
+            "more_winding": [
+              "1805777117808867/18014398509481984",
+              "1805777117808889/18014398509481984"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "2708665676713301/9007199254740992",
+            "84645802397291/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8985701908100399/18014398509481984",
+            "4492850954050211/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 7,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              1,
+              0
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "95093/190641",
+            "both_signs_move": "19108/190641",
+            "contact_by_motion": "19110/63547",
+            "more_winding": "6370/63547"
+          },
+          "exact_mean_time_to_first_boundary": "3185/63547",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "22785108574726069/72057594037927936",
+            "22785108574726381/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 2,
+          "replacement_rule": 72,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 23,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "9007281303213395/18014398509481984",
+              "9007281303213445/18014398509481984"
+            ],
+            "both_signs_move": [
+              "900646081848911/9007199254740992",
+              "112580760231117/1125899906842624"
+            ],
+            "contact_by_motion": [
+              "5404368781928037/18014398509481984",
+              "5404368781928087/18014398509481984"
+            ],
+            "more_winding": [
+              "900728130321339/9007199254740992",
+              "225182032580341/2251799813685248"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5404368781928037/18014398509481984",
+            "5404368781928087/18014398509481984"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "9007281303213395/18014398509481984",
+            "9007281303213445/18014398509481984"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "54890/109779",
+            "both_signs_move": "3659/36593",
+            "contact_by_motion": "10978/36593",
+            "more_winding": "10978/109779"
+          },
+          "exact_mean_time_to_first_boundary": "5489/109779",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "10950517324212691/36028797018963968",
+            "10950517324212889/36028797018963968"
+          ]
+        },
+        {
+          "growth_step": 2,
+          "replacement_rule": 73,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 22,
+          "first_match_exit_rates": {
+            "annihilation": 9,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "1069492095878551/2251799813685248",
+              "8555936767028629/18014398509481984"
+            ],
+            "both_signs_move": [
+              "945777246323585/9007199254740992",
+              "1891554492647391/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "2837590218677319/9007199254740992",
+              "2837590218677429/9007199254740992"
+            ],
+            "more_winding": [
+              "1891726812451545/18014398509481984",
+              "945863406225883/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "2837590218677319/9007199254740992",
+            "2837590218677429/9007199254740992"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "1069492095878551/2251799813685248",
+            "8555936767028629/18014398509481984"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "237/499",
+            "both_signs_move": "21954/209081",
+            "contact_by_motion": "132/419",
+            "more_winding": "44/419"
+          },
+          "exact_mean_time_to_first_boundary": "22/419",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "11092398127556815/36028797018963968",
+            "2773099531889293/9007199254740992"
+          ]
+        },
+        {
+          "growth_step": 2,
+          "replacement_rule": 89,
+          "explored_shell_states": 12,
+          "closed_shell": true,
+          "initial_eligible_matches": 22,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 1,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "9459536086449855/18014398509481984",
+              "9459536086449871/18014398509481984"
+            ],
+            "both_signs_move": [
+              "246808388468057/4503599627370496",
+              "246808388468061/4503599627370496"
+            ],
+            "contact_by_motion": [
+              "5675721651869913/18014398509481984",
+              "5675721651869929/18014398509481984"
+            ],
+            "more_winding": [
+              "945953608644985/9007199254740992",
+              "945953608644993/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5675721651869913/18014398509481984",
+            "5675721651869929/18014398509481984"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "9459536086449855/18014398509481984",
+            "9459536086449871/18014398509481984"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "2036862897683000/3878928058702561",
+            "both_signs_move": "212574842873161/3878928058702561",
+            "contact_by_motion": "1222117738609800/3878928058702561",
+            "more_winding": "407372579536600/3878928058702561"
+          },
+          "exact_mean_time_to_first_boundary": "203686289768300/3878928058702561",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "34177740002160613/108086391056891904",
+            "22785160001440771/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 2,
+          "replacement_rule": 90,
+          "explored_shell_states": 12,
+          "closed_shell": true,
+          "initial_eligible_matches": 22,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 1,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "9459536086449855/18014398509481984",
+              "9459536086449871/18014398509481984"
+            ],
+            "both_signs_move": [
+              "246808388468057/4503599627370496",
+              "246808388468061/4503599627370496"
+            ],
+            "contact_by_motion": [
+              "5675721651869913/18014398509481984",
+              "5675721651869929/18014398509481984"
+            ],
+            "more_winding": [
+              "945953608644985/9007199254740992",
+              "945953608644993/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5675721651869913/18014398509481984",
+            "5675721651869929/18014398509481984"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "9459536086449855/18014398509481984",
+            "9459536086449871/18014398509481984"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "2036862897683000/3878928058702561",
+            "both_signs_move": "212574842873161/3878928058702561",
+            "contact_by_motion": "1222117738609800/3878928058702561",
+            "more_winding": "407372579536600/3878928058702561"
+          },
+          "exact_mean_time_to_first_boundary": "203686289768300/3878928058702561",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "34177740002160613/108086391056891904",
+            "22785160001440771/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 2,
+          "replacement_rule": 91,
+          "explored_shell_states": 12,
+          "closed_shell": true,
+          "initial_eligible_matches": 22,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 1,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "9459536086449855/18014398509481984",
+              "9459536086449871/18014398509481984"
+            ],
+            "both_signs_move": [
+              "246808388468057/4503599627370496",
+              "246808388468061/4503599627370496"
+            ],
+            "contact_by_motion": [
+              "5675721651869913/18014398509481984",
+              "5675721651869929/18014398509481984"
+            ],
+            "more_winding": [
+              "945953608644985/9007199254740992",
+              "945953608644993/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5675721651869913/18014398509481984",
+            "5675721651869929/18014398509481984"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "9459536086449855/18014398509481984",
+            "9459536086449871/18014398509481984"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "2036862897683000/3878928058702561",
+            "both_signs_move": "212574842873161/3878928058702561",
+            "contact_by_motion": "1222117738609800/3878928058702561",
+            "more_winding": "407372579536600/3878928058702561"
+          },
+          "exact_mean_time_to_first_boundary": "203686289768300/3878928058702561",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "34177740002160613/108086391056891904",
+            "22785160001440771/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 3,
+          "replacement_rule": 89,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 23,
+          "first_match_exit_rates": {
+            "annihilation": 11,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 1
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "9888590467004833/18014398509481984",
+              "9888590467004855/18014398509481984"
+            ],
+            "both_signs_move": [
+              "1805588130146093/18014398509481984",
+              "1805588130146115/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "2708665676713301/9007199254740992",
+              "84645802397291/281474976710656"
+            ],
+            "more_winding": [
+              "902888558904433/18014398509481984",
+              "902888558904455/18014398509481984"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "2708665676713301/9007199254740992",
+            "84645802397291/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "9888590467004833/18014398509481984",
+            "9888590467004855/18014398509481984"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "104648/190641",
+            "both_signs_move": "19108/190641",
+            "contact_by_motion": "19110/63547",
+            "more_winding": "3185/63547"
+          },
+          "exact_mean_time_to_first_boundary": "3185/63547",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "22785108574726069/72057594037927936",
+            "22785108574726381/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 5,
+          "replacement_rule": 6,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 22,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 5,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "9458759041813501/18014398509481984",
+              "1182344880226691/2251799813685248"
+            ],
+            "both_signs_move": [
+              "950537092247219/9007199254740992",
+              "1901074184494465/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "4753260916552869/18014398509481984",
+              "74269701821139/281474976710656"
+            ],
+            "more_winding": [
+              "1901304366621147/18014398509481984",
+              "950652183310587/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "4753260916552869/18014398509481984",
+            "74269701821139/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "9458759041813501/18014398509481984",
+            "1182344880226691/2251799813685248"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "82185/156523",
+            "both_signs_move": "16518/156523",
+            "contact_by_motion": "41300/156523",
+            "more_winding": "16520/156523"
+          },
+          "exact_mean_time_to_first_boundary": "8260/156523",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "10022705252251937/36028797018963968",
+            "20045410504504257/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 5,
+          "replacement_rule": 14,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 21,
+          "first_match_exit_rates": {
+            "annihilation": 9,
+            "both_signs_move": 2,
+            "contact_by_motion": 5,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8980784349977061/18014398509481984",
+              "8980784349977081/18014398509481984"
+            ],
+            "both_signs_move": [
+              "2007249492301837/18014398509481984",
+              "2007249492301857/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "5018831905145047/18014398509481984",
+              "2509415952572533/9007199254740992"
+            ],
+            "more_winding": [
+              "1003766381029009/9007199254740992",
+              "1003766381029019/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5018831905145047/18014398509481984",
+            "2509415952572533/9007199254740992"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8980784349977061/18014398509481984",
+            "8980784349977081/18014398509481984"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "63408/127189",
+            "both_signs_move": "14172/127189",
+            "contact_by_motion": "35435/127189",
+            "more_winding": "14174/127189"
+          },
+          "exact_mean_time_to_first_boundary": "7087/127189",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "10614117764119339/36028797018963968",
+            "10614117764119475/36028797018963968"
+          ]
+        },
+        {
+          "growth_step": 5,
+          "replacement_rule": 15,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 21,
+          "first_match_exit_rates": {
+            "annihilation": 9,
+            "both_signs_move": 2,
+            "contact_by_motion": 5,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8980784349977061/18014398509481984",
+              "8980784349977081/18014398509481984"
+            ],
+            "both_signs_move": [
+              "2007249492301837/18014398509481984",
+              "2007249492301857/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "5018831905145047/18014398509481984",
+              "2509415952572533/9007199254740992"
+            ],
+            "more_winding": [
+              "1003766381029009/9007199254740992",
+              "1003766381029019/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5018831905145047/18014398509481984",
+            "2509415952572533/9007199254740992"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8980784349977061/18014398509481984",
+            "8980784349977081/18014398509481984"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "63408/127189",
+            "both_signs_move": "14172/127189",
+            "contact_by_motion": "35435/127189",
+            "more_winding": "14174/127189"
+          },
+          "exact_mean_time_to_first_boundary": "7087/127189",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "10614117764119339/36028797018963968",
+            "10614117764119475/36028797018963968"
+          ]
+        },
+        {
+          "growth_step": 5,
+          "replacement_rule": 20,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 21,
+          "first_match_exit_rates": {
+            "annihilation": 8,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "1994254492237013/4503599627370496",
+              "7977017968948071/18014398509481984"
+            ],
+            "both_signs_move": [
+              "2007249492301837/18014398509481984",
+              "2007249492301857/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "752824785771757/2251799813685248",
+              "1505649571543519/4503599627370496"
+            ],
+            "more_winding": [
+              "1003766381029009/9007199254740992",
+              "1003766381029019/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "752824785771757/2251799813685248",
+            "1505649571543519/4503599627370496"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "1994254492237013/4503599627370496",
+            "7977017968948071/18014398509481984"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "56321/127189",
+            "both_signs_move": "14172/127189",
+            "contact_by_motion": "42522/127189",
+            "more_winding": "14174/127189"
+          },
+          "exact_mean_time_to_first_boundary": "7087/127189",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "12736941316943207/36028797018963968",
+            "12736941316943343/36028797018963968"
+          ]
+        },
+        {
+          "growth_step": 5,
+          "replacement_rule": 23,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 23,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8985701908100399/18014398509481984",
+              "4492850954050211/9007199254740992"
+            ],
+            "both_signs_move": [
+              "1805588130146093/18014398509481984",
+              "1805588130146115/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "2708665676713301/9007199254740992",
+              "84645802397291/281474976710656"
+            ],
+            "more_winding": [
+              "1805777117808867/18014398509481984",
+              "1805777117808889/18014398509481984"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "2708665676713301/9007199254740992",
+            "84645802397291/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8985701908100399/18014398509481984",
+            "4492850954050211/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "95093/190641",
+            "both_signs_move": "19108/190641",
+            "contact_by_motion": "19110/63547",
+            "more_winding": "6370/63547"
+          },
+          "exact_mean_time_to_first_boundary": "3185/63547",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "22785108574726069/72057594037927936",
+            "22785108574726381/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 6,
+          "replacement_rule": 78,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 24,
+          "first_match_exit_rates": {
+            "annihilation": 11,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "4708756323069907/9007199254740992",
+              "4708756323069919/9007199254740992"
+            ],
+            "both_signs_move": [
+              "859625937090371/9007199254740992",
+              "1719251874180765/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "5158225491871053/18014398509481984",
+              "1289556372967769/4503599627370496"
+            ],
+            "more_winding": [
+              "859704248645175/9007199254740992",
+              "859704248645187/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5158225491871053/18014398509481984",
+            "1289556372967769/4503599627370496"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "4708756323069907/9007199254740992",
+            "4708756323069919/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "120257/230035",
+            "both_signs_move": "21954/230035",
+            "contact_by_motion": "65868/230035",
+            "more_winding": "21956/230035"
+          },
+          "exact_mean_time_to_first_boundary": "10978/230035",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "21643121024463805/72057594037927936",
+            "10821560512232067/36028797018963968"
+          ]
+        },
+        {
+          "growth_step": 6,
+          "replacement_rule": 81,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 24,
+          "first_match_exit_rates": {
+            "annihilation": 11,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "4708756323069907/9007199254740992",
+              "4708756323069919/9007199254740992"
+            ],
+            "both_signs_move": [
+              "859625937090371/9007199254740992",
+              "1719251874180765/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "5158225491871053/18014398509481984",
+              "1289556372967769/4503599627370496"
+            ],
+            "more_winding": [
+              "859704248645175/9007199254740992",
+              "859704248645187/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5158225491871053/18014398509481984",
+            "1289556372967769/4503599627370496"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "4708756323069907/9007199254740992",
+            "4708756323069919/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "120257/230035",
+            "both_signs_move": "21954/230035",
+            "contact_by_motion": "65868/230035",
+            "more_winding": "21956/230035"
+          },
+          "exact_mean_time_to_first_boundary": "10978/230035",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "21643121024463805/72057594037927936",
+            "10821560512232067/36028797018963968"
+          ]
+        },
+        {
+          "growth_step": 6,
+          "replacement_rule": 86,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 22,
+          "first_match_exit_rates": {
+            "annihilation": 9,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "531756678656433/1125899906842624",
+              "4254053429251477/9007199254740992"
+            ],
+            "both_signs_move": [
+              "950537092247219/9007199254740992",
+              "1901074184494465/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "5703913099863443/18014398509481984",
+              "2851956549931735/9007199254740992"
+            ],
+            "more_winding": [
+              "1901304366621147/18014398509481984",
+              "950652183310587/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5703913099863443/18014398509481984",
+            "2851956549931735/9007199254740992"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "531756678656433/1125899906842624",
+            "4254053429251477/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "73925/156523",
+            "both_signs_move": "16518/156523",
+            "contact_by_motion": "49560/156523",
+            "more_winding": "16520/156523"
+          },
+          "exact_mean_time_to_first_boundary": "8260/156523",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "24054492605404649/72057594037927936",
+            "24054492605405033/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 6,
+          "replacement_rule": 87,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 24,
+          "first_match_exit_rates": {
+            "annihilation": 11,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "4708756323069907/9007199254740992",
+              "4708756323069919/9007199254740992"
+            ],
+            "both_signs_move": [
+              "859625937090371/9007199254740992",
+              "1719251874180765/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "5158225491871053/18014398509481984",
+              "1289556372967769/4503599627370496"
+            ],
+            "more_winding": [
+              "859704248645175/9007199254740992",
+              "859704248645187/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "5158225491871053/18014398509481984",
+            "1289556372967769/4503599627370496"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "4708756323069907/9007199254740992",
+            "4708756323069919/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "120257/230035",
+            "both_signs_move": "21954/230035",
+            "contact_by_motion": "65868/230035",
+            "more_winding": "21956/230035"
+          },
+          "exact_mean_time_to_first_boundary": "10978/230035",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "21643121024463805/72057594037927936",
+            "10821560512232067/36028797018963968"
+          ]
+        },
+        {
+          "growth_step": 6,
+          "replacement_rule": 95,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 23,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8985701908100399/18014398509481984",
+              "4492850954050211/9007199254740992"
+            ],
+            "both_signs_move": [
+              "1805588130146093/18014398509481984",
+              "1805588130146115/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "2708665676713301/9007199254740992",
+              "84645802397291/281474976710656"
+            ],
+            "more_winding": [
+              "1805777117808867/18014398509481984",
+              "1805777117808889/18014398509481984"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "2708665676713301/9007199254740992",
+            "84645802397291/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8985701908100399/18014398509481984",
+            "4492850954050211/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "95093/190641",
+            "both_signs_move": "19108/190641",
+            "contact_by_motion": "19110/63547",
+            "more_winding": "6370/63547"
+          },
+          "exact_mean_time_to_first_boundary": "3185/63547",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "22785108574726069/72057594037927936",
+            "22785108574726381/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 7,
+          "replacement_rule": 6,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 24,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 7,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8557808397494639/18014398509481984",
+              "4278904198747331/9007199254740992"
+            ],
+            "both_signs_move": [
+              "859625937090371/9007199254740992",
+              "1719251874180765/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "1504482435129057/4503599627370496",
+              "1504482435129063/4503599627370496"
+            ],
+            "more_winding": [
+              "859704248645175/9007199254740992",
+              "859704248645187/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "1504482435129057/4503599627370496",
+            "1504482435129063/4503599627370496"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8557808397494639/18014398509481984",
+            "4278904198747331/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "109279/230035",
+            "both_signs_move": "21954/230035",
+            "contact_by_motion": "76846/230035",
+            "more_winding": "21956/230035"
+          },
+          "exact_mean_time_to_first_boundary": "10978/230035",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "25250307861874439/72057594037927936",
+            "25250307861874769/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 7,
+          "replacement_rule": 9,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 24,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 7,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8557808397494639/18014398509481984",
+              "4278904198747331/9007199254740992"
+            ],
+            "both_signs_move": [
+              "859625937090371/9007199254740992",
+              "1719251874180765/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "1504482435129057/4503599627370496",
+              "1504482435129063/4503599627370496"
+            ],
+            "more_winding": [
+              "859704248645175/9007199254740992",
+              "859704248645187/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "1504482435129057/4503599627370496",
+            "1504482435129063/4503599627370496"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8557808397494639/18014398509481984",
+            "4278904198747331/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "109279/230035",
+            "both_signs_move": "21954/230035",
+            "contact_by_motion": "76846/230035",
+            "more_winding": "21956/230035"
+          },
+          "exact_mean_time_to_first_boundary": "10978/230035",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "25250307861874439/72057594037927936",
+            "25250307861874769/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 7,
+          "replacement_rule": 15,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 23,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8985701908100399/18014398509481984",
+              "4492850954050211/9007199254740992"
+            ],
+            "both_signs_move": [
+              "1805588130146093/18014398509481984",
+              "1805588130146115/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "2708665676713301/9007199254740992",
+              "84645802397291/281474976710656"
+            ],
+            "more_winding": [
+              "1805777117808867/18014398509481984",
+              "1805777117808889/18014398509481984"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "2708665676713301/9007199254740992",
+            "84645802397291/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8985701908100399/18014398509481984",
+            "4492850954050211/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "95093/190641",
+            "both_signs_move": "19108/190641",
+            "contact_by_motion": "19110/63547",
+            "more_winding": "6370/63547"
+          },
+          "exact_mean_time_to_first_boundary": "3185/63547",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "22785108574726069/72057594037927936",
+            "22785108574726381/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 7,
+          "replacement_rule": 20,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 22,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 5,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "9458759041813501/18014398509481984",
+              "1182344880226691/2251799813685248"
+            ],
+            "both_signs_move": [
+              "950537092247219/9007199254740992",
+              "1901074184494465/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "4753260916552869/18014398509481984",
+              "74269701821139/281474976710656"
+            ],
+            "more_winding": [
+              "1901304366621147/18014398509481984",
+              "950652183310587/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "4753260916552869/18014398509481984",
+            "74269701821139/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "9458759041813501/18014398509481984",
+            "1182344880226691/2251799813685248"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "82185/156523",
+            "both_signs_move": "16518/156523",
+            "contact_by_motion": "41300/156523",
+            "more_winding": "16520/156523"
+          },
+          "exact_mean_time_to_first_boundary": "8260/156523",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "10022705252251937/36028797018963968",
+            "20045410504504257/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 7,
+          "replacement_rule": 23,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 24,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 7,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8557808397494639/18014398509481984",
+              "4278904198747331/9007199254740992"
+            ],
+            "both_signs_move": [
+              "859625937090371/9007199254740992",
+              "1719251874180765/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "1504482435129057/4503599627370496",
+              "1504482435129063/4503599627370496"
+            ],
+            "more_winding": [
+              "859704248645175/9007199254740992",
+              "859704248645187/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "1504482435129057/4503599627370496",
+            "1504482435129063/4503599627370496"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8557808397494639/18014398509481984",
+            "4278904198747331/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "109279/230035",
+            "both_signs_move": "21954/230035",
+            "contact_by_motion": "76846/230035",
+            "more_winding": "21956/230035"
+          },
+          "exact_mean_time_to_first_boundary": "10978/230035",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "25250307861874439/72057594037927936",
+            "25250307861874769/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 8,
+          "replacement_rule": 96,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 23,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 6,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "8985701908100399/18014398509481984",
+              "4492850954050211/9007199254740992"
+            ],
+            "both_signs_move": [
+              "1805588130146093/18014398509481984",
+              "1805588130146115/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "2708665676713301/9007199254740992",
+              "84645802397291/281474976710656"
+            ],
+            "more_winding": [
+              "1805777117808867/18014398509481984",
+              "1805777117808889/18014398509481984"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "2708665676713301/9007199254740992",
+            "84645802397291/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "8985701908100399/18014398509481984",
+            "4492850954050211/9007199254740992"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "95093/190641",
+            "both_signs_move": "19108/190641",
+            "contact_by_motion": "19110/63547",
+            "more_winding": "6370/63547"
+          },
+          "exact_mean_time_to_first_boundary": "3185/63547",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "22785108574726069/72057594037927936",
+            "22785108574726381/72057594037927936"
+          ]
+        },
+        {
+          "growth_step": 8,
+          "replacement_rule": 97,
+          "explored_shell_states": 4,
+          "closed_shell": true,
+          "initial_eligible_matches": 22,
+          "first_match_exit_rates": {
+            "annihilation": 10,
+            "both_signs_move": 2,
+            "contact_by_motion": 5,
+            "more_winding": 2
+          },
+          "first_boundary_probabilities_in_explored_shell": {
+            "annihilation": [
+              "9458759041813501/18014398509481984",
+              "1182344880226691/2251799813685248"
+            ],
+            "both_signs_move": [
+              "950537092247219/9007199254740992",
+              "1901074184494465/18014398509481984"
+            ],
+            "contact_by_motion": [
+              "4753260916552869/18014398509481984",
+              "74269701821139/281474976710656"
+            ],
+            "more_winding": [
+              "1901304366621147/18014398509481984",
+              "950652183310587/9007199254740992"
+            ]
+          },
+          "contact_before_loss_or_further_separation": [
+            "4753260916552869/18014398509481984",
+            "74269701821139/281474976710656"
+          ],
+          "annihilation_before_a_distance_change_or_loss_of_identity": [
+            "9458759041813501/18014398509481984",
+            "1182344880226691/2251799813685248"
+          ],
+          "direct_annihilation_witness": {
+            "removed_atom_in_canonical_preparation": 1,
+            "kind": "neutral",
+            "inverse_removed_atom": 30,
+            "initial_sign_distances_to_incident_faces": [
+              0,
+              1
+            ]
+          },
+          "exact_exit_probabilities": {
+            "annihilation": "82185/156523",
+            "both_signs_move": "16518/156523",
+            "contact_by_motion": "41300/156523",
+            "more_winding": "16520/156523"
+          },
+          "exact_mean_time_to_first_boundary": "8260/156523",
+          "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+            "10022705252251937/36028797018963968",
+            "20045410504504257/72057594037927936"
+          ]
+        }
+      ]
+    },
+    {
+      "relationships": 24,
+      "growth": [
+        [
+          0,
+          82
+        ],
+        [
+          3,
+          122
+        ],
+        [
+          3,
+          96
+        ],
+        [
+          4,
+          81
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          23
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          120
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          18,
+          90
+        ],
+        [
+          4,
+          82
+        ]
+      ],
+      "explored_shell_states": 1024,
+      "closed_shell": false,
+      "initial_eligible_matches": 25,
+      "first_match_exit_rates": {
+        "annihilation": 18,
+        "contact_by_motion": 2,
+        "more_winding": 1
+      },
+      "first_boundary_probabilities_in_explored_shell": {
+        "annihilation": [
+          "15435554000965773/18014398509481984",
+          "7717777000482917/9007199254740992"
+        ],
+        "contact_by_motion": [
+          "429806181544897/4503599627370496",
+          "859612363089825/9007199254740992"
+        ],
+        "frontier": [
+          "3709623383/9007199254740992",
+          "1854811707/4503599627370496"
+        ],
+        "more_winding": [
+          "429806181544897/9007199254740992",
+          "13431443173279/281474976710656"
+        ]
+      },
+      "contact_before_loss_or_further_separation": [
+        "429806181544897/4503599627370496",
+        "859616072713239/9007199254740992"
+      ],
+      "annihilation_before_a_distance_change_or_loss_of_identity": [
+        "15435554000965773/18014398509481984",
+        "7717780710106331/9007199254740992"
+      ],
+      "direct_annihilation_witness": {
+        "removed_atom_in_canonical_preparation": 1,
+        "kind": "neutral",
+        "inverse_removed_atom": 36,
+        "initial_sign_distances_to_incident_faces": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "relationships": 24,
+      "growth": [
+        [
+          1,
+          97
+        ],
+        [
+          1,
+          97
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          9,
+          141
+        ],
+        [
+          9,
+          72
+        ],
+        [
+          11,
+          86
+        ],
+        [
+          7,
+          120
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          1,
+          132
+        ],
+        [
+          6,
+          95
+        ]
+      ],
+      "explored_shell_states": 306,
+      "closed_shell": true,
+      "initial_eligible_matches": 24,
+      "first_match_exit_rates": {
+        "annihilation": 5,
+        "both_signs_move": 1,
+        "contact_by_motion": 13
+      },
+      "first_boundary_probabilities_in_explored_shell": {
+        "annihilation": [
+          "4718972329379297/18014398509481984",
+          "4718972329379485/18014398509481984"
+        ],
+        "both_signs_move": [
+          "943794465875859/18014398509481984",
+          "943794465876047/18014398509481984"
+        ],
+        "contact_by_motion": [
+          "771976982139165/1125899906842624",
+          "12351631714226827/18014398509481984"
+        ]
+      },
+      "contact_before_loss_or_further_separation": [
+        "771976982139165/1125899906842624",
+        "12351631714226827/18014398509481984"
+      ],
+      "annihilation_before_a_distance_change_or_loss_of_identity": [
+        "4718972329379297/18014398509481984",
+        "4718972329379485/18014398509481984"
+      ],
+      "direct_annihilation_witness": {
+        "removed_atom_in_canonical_preparation": 17,
+        "kind": "parent_parent",
+        "inverse_removed_atom": 36,
+        "initial_sign_distances_to_incident_faces": [
+          0,
+          0
+        ]
+      },
+      "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+        "7068569792438931433/9991235773321445376",
+        "6283173148834629093/8881098465174618112"
+      ]
+    },
+    {
+      "relationships": 32,
+      "growth": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          3,
+          78
+        ],
+        [
+          2,
+          98
+        ],
+        [
+          7,
+          92
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          1,
+          74
+        ],
+        [
+          13,
+          86
+        ],
+        [
+          15,
+          95
+        ],
+        [
+          0,
+          86
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          11,
+          98
+        ],
+        [
+          3,
+          75
+        ],
+        [
+          9,
+          78
+        ],
+        [
+          22,
+          6
+        ]
+      ],
+      "explored_shell_states": 60,
+      "closed_shell": true,
+      "initial_eligible_matches": 35,
+      "first_match_exit_rates": {
+        "annihilation": 25,
+        "contact_by_motion": 3,
+        "more_winding": 2
+      },
+      "first_boundary_probabilities_in_explored_shell": {
+        "annihilation": [
+          "1877200617459675/2251799813685248",
+          "7508802469838747/9007199254740992"
+        ],
+        "contact_by_motion": [
+          "899038070941347/9007199254740992",
+          "449519035470697/4503599627370496"
+        ],
+        "more_winding": [
+          "299679356980449/4503599627370496",
+          "599358713960945/9007199254740992"
+        ]
+      },
+      "contact_before_loss_or_further_separation": [
+        "899038070941347/9007199254740992",
+        "449519035470697/4503599627370496"
+      ],
+      "annihilation_before_a_distance_change_or_loss_of_identity": [
+        "1877200617459675/2251799813685248",
+        "7508802469838747/9007199254740992"
+      ],
+      "direct_annihilation_witness": {
+        "removed_atom_in_canonical_preparation": 1,
+        "kind": "child_child",
+        "inverse_removed_atom": 48,
+        "initial_sign_distances_to_incident_faces": [
+          1,
+          1
+        ]
+      },
+      "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+        "3511542123028753/36028797018963968",
+        "3511542123028911/36028797018963968"
+      ]
+    }
+  ],
+  "published_motion_history": {
+    "after_flip": 64,
+    "explored_shell_states": 3,
+    "closed_shell": true,
+    "initial_eligible_matches": 25,
+    "first_match_exit_rates": {
+      "annihilation": 13,
+      "both_signs_move": 9,
+      "contact_by_geometry": 1,
+      "more_winding": 1
+    },
+    "first_boundary_probabilities_in_explored_shell": {
+      "annihilation": [
+        "9879624313446245/18014398509481984",
+        "4939812156723145/9007199254740992"
+      ],
+      "both_signs_move": [
+        "6594275894177731/18014398509481984",
+        "412142243386111/1125899906842624"
+      ],
+      "contact_by_geometry": [
+        "721781092112025/18014398509481984",
+        "360890546056035/9007199254740992"
+      ],
+      "contact_by_motion": [
+        "32748688389835/18014398509481984",
+        "4093586048735/2251799813685248"
+      ],
+      "more_winding": [
+        "392984260678051/9007199254740992",
+        "196492130339037/4503599627370496"
+      ]
+    },
+    "contact_before_loss_or_further_separation": [
+      "188632445125465/4503599627370496",
+      "377264890250975/9007199254740992"
+    ],
+    "annihilation_before_a_distance_change_or_loss_of_identity": [
+      "9879624313446245/18014398509481984",
+      "4939812156723145/9007199254740992"
+    ],
+    "direct_annihilation_witness": {
+      "removed_atom_in_canonical_preparation": 1,
+      "kind": "child_child",
+      "inverse_removed_atom": 30,
+      "initial_sign_distances_to_incident_faces": [
+        1,
+        1
+      ]
+    },
+    "exact_exit_probabilities": {
+      "annihilation": "419/764",
+      "both_signs_move": "839/2292",
+      "contact_by_geometry": "551/13752",
+      "contact_by_motion": "25/13752",
+      "more_winding": "25/573"
+    },
+    "exact_mean_time_to_first_boundary": "575/13752",
+    "contact_before_loss_or_further_separation_after_stationary_entry_from_contact": [
+      "1202531837674835/18014398509481984",
+      "601265918837543/9007199254740992"
+    ]
+  }
+}
