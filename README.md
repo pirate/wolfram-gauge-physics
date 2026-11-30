@@ -490,10 +490,14 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   the rest, many more rotation assignments can put the signs on certain
   pairs of faces. Accounting for that difference explains the observed
   excess of contact in the two sizes studied. Contact alone therefore
-  gives little evidence of attraction here.
+  gives little evidence of attraction here. Following the same faces
+  through time, their winding loses memory while much of their boundary
+  order persists. The rotation changes visible to each face account for
+  most of that early loss.
   [Available face pairs](tools/rewrite_vortex_contact.py) ·
   [Winding correlations](tools/rewrite_vortex_correlations.py) ·
-  [Winding constraints](tools/rewrite_vortex_winding_constraints.py).
+  [Winding constraints](tools/rewrite_vortex_winding_constraints.py) ·
+  [Winding through time](tools/rewrite_vortex_time_correlations.py).
 
 - **How far must a loop reach to see a local change?** Two rewrites on
   three relationships can change the rotation measured around a loop while
