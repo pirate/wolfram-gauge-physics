@@ -478,7 +478,19 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   still two edges apart. Even on the same ribbon with the same initial
   winding, changing which ports are marked changes the probability of
   contact. Predicting an encounter requires more than the pair's
-  separation. [First contact](tools/rewrite_vortex_first_contact.py).
+  separation. Among graphs that allow either outcome, the signs touch
+  more often than a passive pair with the same face perimeters and
+  enough connecting paths to carry the winding.
+  [First contact](tools/rewrite_vortex_first_contact.py) ·
+  [Available face pairs](tools/rewrite_vortex_contact.py).
+
+- **Which winding correlations can geometry explain?** Shuffling the
+  observed face rotations gives an exact reference on each ribbon. Its
+  signed winding correlations vanish beyond two face-to-face steps.
+  Keeping the rotations visible to each face also accounts for most of
+  the excess squared winding in the larger runs. This gives a way to
+  look for collective behavior after accounting for what each face can
+  measure locally. [Winding correlations](tools/rewrite_vortex_correlations.py).
 
 - **How far must a loop reach to see a local change?** Two rewrites on
   three relationships can change the rotation measured around a loop while

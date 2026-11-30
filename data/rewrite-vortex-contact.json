@@ -1,0 +1,518 @@
+[
+  {
+    "relationships": 16,
+    "histories": 768,
+    "first_growth_seed": 79116000,
+    "observations": [
+      {
+        "atom_proposals": 0,
+        "total_positive_winding": {
+          "0": 734,
+          "1": 31,
+          "2": 3
+        },
+        "single_pair_graphs": 31,
+        "separations": {
+          "1": 31
+        },
+        "reference_pairs": {
+          "all_faces": {
+            "mean_reference_contact_probability": 0.3271889400921659,
+            "only_one_pair": 0,
+            "observed_minus_reference_contact": {
+              "graphs": 31,
+              "mean": 0.6728110599078341,
+              "standard_error": 0.006848139208958144
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 31,
+              "mean": 0.6728110599078341,
+              "standard_error": 0.006848139208958144
+            }
+          },
+          "eligible_faces": {
+            "mean_reference_contact_probability": 0.978494623655914,
+            "only_one_pair": 22,
+            "observed_minus_reference_contact": {
+              "graphs": 31,
+              "mean": 0.021505376344086023,
+              "standard_error": 0.01495100617535069
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 2,
+              "mean": 0.33333333333333337,
+              "standard_error": 0.0
+            }
+          },
+          "eligible_faces_with_matched_perimeters": {
+            "mean_reference_contact_probability": 1.0,
+            "only_one_pair": 31,
+            "observed_minus_reference_contact": {
+              "graphs": 31,
+              "mean": 0.0,
+              "standard_error": 0.0
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 0,
+              "mean": null,
+              "standard_error": null
+            }
+          }
+        }
+      },
+      {
+        "atom_proposals": 96,
+        "total_positive_winding": {
+          "0": 635,
+          "1": 116,
+          "2": 16,
+          "3": 1
+        },
+        "single_pair_graphs": 116,
+        "separations": {
+          "1": 116
+        },
+        "reference_pairs": {
+          "all_faces": {
+            "mean_reference_contact_probability": 0.3793103448275862,
+            "only_one_pair": 0,
+            "observed_minus_reference_contact": {
+              "graphs": 116,
+              "mean": 0.6206896551724138,
+              "standard_error": 0.006132417842139314
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 116,
+              "mean": 0.6206896551724138,
+              "standard_error": 0.006132417842139314
+            }
+          },
+          "eligible_faces": {
+            "mean_reference_contact_probability": 0.978448275862069,
+            "only_one_pair": 76,
+            "observed_minus_reference_contact": {
+              "graphs": 116,
+              "mean": 0.021551724137931036,
+              "standard_error": 0.007506500157762962
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 8,
+              "mean": 0.3125,
+              "standard_error": 0.020833333333333343
+            }
+          },
+          "eligible_faces_with_matched_perimeters": {
+            "mean_reference_contact_probability": 1.0,
+            "only_one_pair": 115,
+            "observed_minus_reference_contact": {
+              "graphs": 116,
+              "mean": 0.0,
+              "standard_error": 0.0
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 0,
+              "mean": null,
+              "standard_error": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "relationships": 32,
+    "histories": 768,
+    "first_growth_seed": 79132000,
+    "observations": [
+      {
+        "atom_proposals": 0,
+        "total_positive_winding": {
+          "0": 619,
+          "1": 131,
+          "2": 17,
+          "3": 1
+        },
+        "single_pair_graphs": 131,
+        "separations": {
+          "1": 131
+        },
+        "reference_pairs": {
+          "all_faces": {
+            "mean_reference_contact_probability": 0.15826972010178117,
+            "only_one_pair": 0,
+            "observed_minus_reference_contact": {
+              "graphs": 131,
+              "mean": 0.8417302798982188,
+              "standard_error": 0.0012497020692972514
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 131,
+              "mean": 0.8417302798982188,
+              "standard_error": 0.0012497020692972514
+            }
+          },
+          "eligible_faces": {
+            "mean_reference_contact_probability": 0.9287531806615776,
+            "only_one_pair": 74,
+            "observed_minus_reference_contact": {
+              "graphs": 131,
+              "mean": 0.0712468193384224,
+              "standard_error": 0.012872052856295103
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 26,
+              "mean": 0.35897435897435903,
+              "standard_error": 0.014477532526659596
+            }
+          },
+          "eligible_faces_with_matched_perimeters": {
+            "mean_reference_contact_probability": 0.9961832061068703,
+            "only_one_pair": 128,
+            "observed_minus_reference_contact": {
+              "graphs": 131,
+              "mean": 0.003816793893129771,
+              "standard_error": 0.003816793893129771
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 1,
+              "mean": 0.5,
+              "standard_error": null
+            }
+          }
+        }
+      },
+      {
+        "atom_proposals": 192,
+        "total_positive_winding": {
+          "0": 449,
+          "1": 243,
+          "2": 66,
+          "3": 10
+        },
+        "single_pair_graphs": 243,
+        "separations": {
+          "1": 236,
+          "2": 7
+        },
+        "reference_pairs": {
+          "all_faces": {
+            "mean_reference_contact_probability": 0.18367626886145405,
+            "only_one_pair": 0,
+            "observed_minus_reference_contact": {
+              "graphs": 243,
+              "mean": 0.787517146776406,
+              "standard_error": 0.011145109033444147
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 243,
+              "mean": 0.787517146776406,
+              "standard_error": 0.011145109033444147
+            }
+          },
+          "eligible_faces": {
+            "mean_reference_contact_probability": 0.9123456790123456,
+            "only_one_pair": 90,
+            "observed_minus_reference_contact": {
+              "graphs": 243,
+              "mean": 0.05884773662551441,
+              "standard_error": 0.01248490238404956
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 70,
+              "mean": 0.2042857142857143,
+              "standard_error": 0.03830381993797756
+            }
+          },
+          "eligible_faces_with_matched_perimeters": {
+            "mean_reference_contact_probability": 0.9657064471879286,
+            "only_one_pair": 229,
+            "observed_minus_reference_contact": {
+              "graphs": 243,
+              "mean": 0.005486968449931413,
+              "standard_error": 0.005656524968221338
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 6,
+              "mean": 0.22222222222222224,
+              "standard_error": 0.2304049039258636
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "relationships": 64,
+    "histories": 768,
+    "first_growth_seed": 79164000,
+    "observations": [
+      {
+        "atom_proposals": 0,
+        "total_positive_winding": {
+          "0": 438,
+          "1": 239,
+          "2": 78,
+          "3": 12,
+          "4": 1
+        },
+        "single_pair_graphs": 239,
+        "separations": {
+          "1": 225,
+          "2": 14
+        },
+        "reference_pairs": {
+          "all_faces": {
+            "mean_reference_contact_probability": 0.07947260089080847,
+            "only_one_pair": 0,
+            "observed_minus_reference_contact": {
+              "graphs": 239,
+              "mean": 0.8619499932514509,
+              "standard_error": 0.015246680540883918
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 239,
+              "mean": 0.8619499932514509,
+              "standard_error": 0.015246680540883918
+            }
+          },
+          "eligible_faces": {
+            "mean_reference_contact_probability": 0.7522912930862722,
+            "only_one_pair": 51,
+            "observed_minus_reference_contact": {
+              "graphs": 239,
+              "mean": 0.18913130105598727,
+              "standard_error": 0.01775184268036305
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 153,
+              "mean": 0.2954403983815749,
+              "standard_error": 0.023751669637736766
+            }
+          },
+          "eligible_faces_with_matched_perimeters": {
+            "mean_reference_contact_probability": 0.9267782426778243,
+            "only_one_pair": 223,
+            "observed_minus_reference_contact": {
+              "graphs": 239,
+              "mean": 0.014644351464435146,
+              "standard_error": 0.006217273616726755
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 9,
+              "mean": 0.3888888888888889,
+              "standard_error": 0.1111111111111111
+            }
+          }
+        }
+      },
+      {
+        "atom_proposals": 384,
+        "total_positive_winding": {
+          "0": 217,
+          "1": 303,
+          "2": 166,
+          "3": 54,
+          "4": 27,
+          "5": 1
+        },
+        "single_pair_graphs": 303,
+        "separations": {
+          "1": 272,
+          "2": 30,
+          "3": 1
+        },
+        "reference_pairs": {
+          "all_faces": {
+            "mean_reference_contact_probability": 0.08925529649739168,
+            "only_one_pair": 0,
+            "observed_minus_reference_contact": {
+              "graphs": 303,
+              "mean": 0.8084344724795061,
+              "standard_error": 0.017495348215809465
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 303,
+              "mean": 0.8084344724795061,
+              "standard_error": 0.017495348215809465
+            }
+          },
+          "eligible_faces": {
+            "mean_reference_contact_probability": 0.6965267955366965,
+            "only_one_pair": 30,
+            "observed_minus_reference_contact": {
+              "graphs": 303,
+              "mean": 0.20116297344020118,
+              "standard_error": 0.018605890404605408
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 236,
+              "mean": 0.25827280064568203,
+              "standard_error": 0.022547977483258066
+            }
+          },
+          "eligible_faces_with_matched_perimeters": {
+            "mean_reference_contact_probability": 0.8773377337733773,
+            "only_one_pair": 278,
+            "observed_minus_reference_contact": {
+              "graphs": 303,
+              "mean": 0.02035203520352035,
+              "standard_error": 0.006668311351031811
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 16,
+              "mean": 0.3854166666666667,
+              "standard_error": 0.08702749405918926
+            }
+          }
+        }
+      }
+    ],
+    "held_out_after_four_proposals_per_atom": {
+      "first_seed": 202500000,
+      "growths": 3646,
+      "graphs_allowing_both_distances": 64,
+      "contacts": 49,
+      "expected_contacts_for_passive_pairs": 30.6,
+      "upper_tail_probability_under_passive_pair_reference": 1.6250019793582191e-06
+    }
+  },
+  {
+    "relationships": 128,
+    "histories": 768,
+    "first_growth_seed": 79228000,
+    "observations": [
+      {
+        "atom_proposals": 0,
+        "total_positive_winding": {
+          "0": 202,
+          "1": 264,
+          "2": 205,
+          "3": 76,
+          "4": 16,
+          "5": 3,
+          "6": 2
+        },
+        "single_pair_graphs": 264,
+        "separations": {
+          "1": 239,
+          "2": 23,
+          "3": 2
+        },
+        "reference_pairs": {
+          "all_faces": {
+            "mean_reference_contact_probability": 0.039240996272246274,
+            "only_one_pair": 0,
+            "observed_minus_reference_contact": {
+              "graphs": 264,
+              "mean": 0.8660620340307841,
+              "standard_error": 0.01807295945056778
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 264,
+              "mean": 0.8660620340307841,
+              "standard_error": 0.01807295945056778
+            }
+          },
+          "eligible_faces": {
+            "mean_reference_contact_probability": 0.545373604482842,
+            "only_one_pair": 14,
+            "observed_minus_reference_contact": {
+              "graphs": 264,
+              "mean": 0.3599294258201883,
+              "standard_error": 0.02059807259795603
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 237,
+              "mean": 0.40093404395160215,
+              "standard_error": 0.02137814849172751
+            }
+          },
+          "eligible_faces_with_matched_perimeters": {
+            "mean_reference_contact_probability": 0.8920454545454546,
+            "only_one_pair": 240,
+            "observed_minus_reference_contact": {
+              "graphs": 264,
+              "mean": 0.013257575757575758,
+              "standard_error": 0.005633605021903066
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 9,
+              "mean": 0.3888888888888889,
+              "standard_error": 0.1111111111111111
+            }
+          }
+        }
+      },
+      {
+        "atom_proposals": 768,
+        "total_positive_winding": {
+          "0": 44,
+          "1": 163,
+          "2": 214,
+          "3": 166,
+          "4": 109,
+          "5": 58,
+          "6": 11,
+          "7": 3
+        },
+        "single_pair_graphs": 163,
+        "separations": {
+          "1": 136,
+          "2": 27
+        },
+        "reference_pairs": {
+          "all_faces": {
+            "mean_reference_contact_probability": 0.04370252702307917,
+            "only_one_pair": 0,
+            "observed_minus_reference_contact": {
+              "graphs": 163,
+              "mean": 0.7906533011977798,
+              "standard_error": 0.02925171773595443
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 163,
+              "mean": 0.7906533011977798,
+              "standard_error": 0.02925171773595443
+            }
+          },
+          "eligible_faces": {
+            "mean_reference_contact_probability": 0.4781234784302269,
+            "only_one_pair": 2,
+            "observed_minus_reference_contact": {
+              "graphs": 163,
+              "mean": 0.356232349790632,
+              "standard_error": 0.03052225969059352
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 160,
+              "mean": 0.3629117063492064,
+              "standard_error": 0.030850246338979707
+            }
+          },
+          "eligible_faces_with_matched_perimeters": {
+            "mean_reference_contact_probability": 0.8098159509202454,
+            "only_one_pair": 140,
+            "observed_minus_reference_contact": {
+              "graphs": 163,
+              "mean": 0.024539877300613498,
+              "standard_error": 0.010482996931990252
+            },
+            "among_graphs_allowing_both_distances": {
+              "graphs": 12,
+              "mean": 0.3333333333333333,
+              "standard_error": 0.11236664374387369
+            }
+          }
+        }
+      }
+    ],
+    "held_out_after_four_proposals_per_atom": {
+      "first_seed": 208900000,
+      "growths": 3652,
+      "graphs_allowing_both_distances": 64,
+      "contacts": 53,
+      "expected_contacts_for_passive_pairs": 30.25,
+      "upper_tail_probability_under_passive_pair_reference": 2.362349899094135e-09
+    }
+  }
+]

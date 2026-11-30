@@ -1,0 +1,502 @@
+[
+  {
+    "relationships": 16,
+    "histories": 768,
+    "first_seed": 79116000,
+    "observations": [
+      {
+        "atom_proposals": 0,
+        "raw": {
+          "mean_sum_of_squared_winding": 0.09895833333333333,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_vertex_phases": {
+          "mean_sum_of_squared_winding": 0.6545417906746032,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_face_holonomies": {
+          "mean_sum_of_squared_winding": 0.10100446428571429,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_2": {
+          "fraction_difference": 0.0,
+          "standard_error": 0.0
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_3": {
+          "fraction_difference": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_sum_of_squared_winding_local_holonomy_permutation": 0.10787760416666667,
+        "squared_winding_differences": {
+          "raw_minus_global": {
+            "mean": -0.002046130952380955,
+            "standard_error": 0.015652294649619036
+          },
+          "local_minus_global": {
+            "mean": 0.006873139880952379,
+            "standard_error": 0.006750125132636399
+          },
+          "raw_minus_local": {
+            "mean": -0.008919270833333333,
+            "standard_error": 0.011959056674392872
+          }
+        }
+      },
+      {
+        "atom_proposals": 96,
+        "raw": {
+          "mean_sum_of_squared_winding": 0.4166666666666667,
+          "compensation_at_distance_at_least_2": {
+            "fraction": -0.012499999999999999,
+            "standard_error": 0.012291779457934611
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_vertex_phases": {
+          "mean_sum_of_squared_winding": 1.2156839037698413,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_face_holonomies": {
+          "mean_sum_of_squared_winding": 0.35119047619047616,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.014124293785310734,
+            "standard_error": 0.00573864145376578
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_2": {
+          "fraction_difference": -0.026624293785310733,
+          "standard_error": 0.012048567311074742
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_3": {
+          "fraction_difference": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_sum_of_squared_winding_local_holonomy_permutation": 0.37269655257936507,
+        "squared_winding_differences": {
+          "raw_minus_global": {
+            "mean": 0.06547619047619047,
+            "standard_error": 0.029978253555932602
+          },
+          "local_minus_global": {
+            "mean": 0.02150607638888889,
+            "standard_error": 0.011763151321173629
+          },
+          "raw_minus_local": {
+            "mean": 0.04397011408730159,
+            "standard_error": 0.023206174051626942
+          }
+        }
+      }
+    ]
+  },
+  {
+    "relationships": 32,
+    "histories": 768,
+    "first_seed": 79132000,
+    "observations": [
+      {
+        "atom_proposals": 0,
+        "raw": {
+          "mean_sum_of_squared_winding": 0.4791666666666667,
+          "compensation_at_distance_at_least_2": {
+            "fraction": -0.03260869565217391,
+            "standard_error": 0.014201211323245313
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_vertex_phases": {
+          "mean_sum_of_squared_winding": 1.8468235467069893,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_face_holonomies": {
+          "mean_sum_of_squared_winding": 0.37131696428571426,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0020205056273586482,
+            "standard_error": 0.002258412608756265
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_2": {
+          "fraction_difference": -0.03462920127953256,
+          "standard_error": 0.01421212185654632
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_3": {
+          "fraction_difference": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_sum_of_squared_winding_local_holonomy_permutation": 0.43152897088443964,
+        "squared_winding_differences": {
+          "raw_minus_global": {
+            "mean": 0.10784970238095239,
+            "standard_error": 0.03701272255548941
+          },
+          "local_minus_global": {
+            "mean": 0.06021200659872536,
+            "standard_error": 0.012397560757245378
+          },
+          "raw_minus_local": {
+            "mean": 0.04763769578222703,
+            "standard_error": 0.030725114802157203
+          }
+        }
+      },
+      {
+        "atom_proposals": 192,
+        "raw": {
+          "mean_sum_of_squared_winding": 1.1640625,
+          "compensation_at_distance_at_least_2": {
+            "fraction": -0.0044742729306487695,
+            "standard_error": 0.01757055061819365
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": -0.0044742729306487695,
+            "standard_error": 0.0031368332080803653
+          }
+        },
+        "permuted_vertex_phases": {
+          "mean_sum_of_squared_winding": 3.016938984094982,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_face_holonomies": {
+          "mean_sum_of_squared_winding": 0.9609964037698413,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.007910213272512009,
+            "standard_error": 0.0034566911162945426
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_2": {
+          "fraction_difference": -0.012384486203160778,
+          "standard_error": 0.01735301053785112
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_3": {
+          "fraction_difference": -0.0044742729306487695,
+          "standard_error": 0.0031368332080803653
+        },
+        "mean_sum_of_squared_winding_local_holonomy_permutation": 1.0824933060284623,
+        "squared_winding_differences": {
+          "raw_minus_global": {
+            "mean": 0.20306609623015873,
+            "standard_error": 0.05503175775091061
+          },
+          "local_minus_global": {
+            "mean": 0.12149690225862102,
+            "standard_error": 0.02120262833162811
+          },
+          "raw_minus_local": {
+            "mean": 0.08156919397153772,
+            "standard_error": 0.04436201392421905
+          }
+        }
+      }
+    ]
+  },
+  {
+    "relationships": 64,
+    "histories": 768,
+    "first_seed": 79164000,
+    "observations": [
+      {
+        "atom_proposals": 0,
+        "raw": {
+          "mean_sum_of_squared_winding": 1.2604166666666667,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.012396694214876032,
+            "standard_error": 0.01665765501556614
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": -0.008264462809917354,
+            "standard_error": 0.004091699784856147
+          }
+        },
+        "permuted_vertex_phases": {
+          "mean_sum_of_squared_winding": 4.68802740875416,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_face_holonomies": {
+          "mean_sum_of_squared_winding": 0.972457787298387,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.002951473811248931,
+            "standard_error": 0.0014830976777569624
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_2": {
+          "fraction_difference": 0.009445220403627101,
+          "standard_error": 0.016566396735326103
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_3": {
+          "fraction_difference": -0.008264462809917354,
+          "standard_error": 0.004091699784856147
+        },
+        "mean_sum_of_squared_winding_local_holonomy_permutation": 1.2164766833693585,
+        "squared_winding_differences": {
+          "raw_minus_global": {
+            "mean": 0.2879588793682796,
+            "standard_error": 0.06026776426871604
+          },
+          "local_minus_global": {
+            "mean": 0.24401889607097155,
+            "standard_error": 0.022389114751832098
+          },
+          "raw_minus_local": {
+            "mean": 0.04393998329730802,
+            "standard_error": 0.049877050030148924
+          }
+        }
+      },
+      {
+        "atom_proposals": 384,
+        "raw": {
+          "mean_sum_of_squared_winding": 2.7994791666666665,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.01674418604651163,
+            "standard_error": 0.020429302611200975
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0018604651162790697,
+            "standard_error": 0.007675690551459531
+          }
+        },
+        "permuted_vertex_phases": {
+          "mean_sum_of_squared_winding": 6.845315975222414,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_face_holonomies": {
+          "mean_sum_of_squared_winding": 2.340031011984767,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.009787932614101677,
+            "standard_error": 0.0025567993661223874
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_2": {
+          "fraction_difference": 0.006956253432409952,
+          "standard_error": 0.020252853847927917
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_3": {
+          "fraction_difference": 0.0018604651162790697,
+          "standard_error": 0.007675690551459531
+        },
+        "mean_sum_of_squared_winding_local_holonomy_permutation": 2.7640062674718906,
+        "squared_winding_differences": {
+          "raw_minus_global": {
+            "mean": 0.45944815468189965,
+            "standard_error": 0.09975539242651217
+          },
+          "local_minus_global": {
+            "mean": 0.4239752554871234,
+            "standard_error": 0.036020186791116765
+          },
+          "raw_minus_local": {
+            "mean": 0.03547289919477625,
+            "standard_error": 0.0855018198906126
+          }
+        }
+      }
+    ]
+  },
+  {
+    "relationships": 128,
+    "histories": 768,
+    "first_seed": 79228000,
+    "observations": [
+      {
+        "atom_proposals": 0,
+        "raw": {
+          "mean_sum_of_squared_winding": 3.0390625,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.010282776349614395,
+            "standard_error": 0.019545812116639236
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": -0.0008568980291345329,
+            "standard_error": 0.0098904864475168
+          }
+        },
+        "permuted_vertex_phases": {
+          "mean_sum_of_squared_winding": 10.208442770947578,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_face_holonomies": {
+          "mean_sum_of_squared_winding": 2.194082462944295,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.003064726964357479,
+            "standard_error": 0.0012227574922934203
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_2": {
+          "fraction_difference": 0.007218049385256916,
+          "standard_error": 0.019509036263370333
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_3": {
+          "fraction_difference": -0.0008568980291345329,
+          "standard_error": 0.0098904864475168
+        },
+        "mean_sum_of_squared_winding_local_holonomy_permutation": 2.840040946325731,
+        "squared_winding_differences": {
+          "raw_minus_global": {
+            "mean": 0.8449800370557049,
+            "standard_error": 0.10050723200305361
+          },
+          "local_minus_global": {
+            "mean": 0.6459584833814358,
+            "standard_error": 0.03436925421453287
+          },
+          "raw_minus_local": {
+            "mean": 0.1990215536742691,
+            "standard_error": 0.08691774369369874
+          }
+        }
+      },
+      {
+        "atom_proposals": 768,
+        "raw": {
+          "mean_sum_of_squared_winding": 6.010416666666667,
+          "compensation_at_distance_at_least_2": {
+            "fraction": -0.004766031195840554,
+            "standard_error": 0.017312580188135907
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": -0.002599653379549393,
+            "standard_error": 0.00945879200182098
+          }
+        },
+        "permuted_vertex_phases": {
+          "mean_sum_of_squared_winding": 14.383887469388592,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "permuted_face_holonomies": {
+          "mean_sum_of_squared_winding": 5.002213141641065,
+          "compensation_at_distance_at_least_2": {
+            "fraction": 0.005199523127210704,
+            "standard_error": 0.0015228749907382347
+          },
+          "compensation_at_distance_at_least_3": {
+            "fraction": 0.0,
+            "standard_error": 0.0
+          }
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_2": {
+          "fraction_difference": -0.009965554323051257,
+          "standard_error": 0.017249247575315745
+        },
+        "raw_minus_permuted_holonomies_at_distance_at_least_3": {
+          "fraction_difference": -0.002599653379549393,
+          "standard_error": 0.00945879200182098
+        },
+        "mean_sum_of_squared_winding_local_holonomy_permutation": 5.992190864126971,
+        "squared_winding_differences": {
+          "raw_minus_global": {
+            "mean": 1.0082035250256016,
+            "standard_error": 0.14455726015351458
+          },
+          "local_minus_global": {
+            "mean": 0.9899777224859058,
+            "standard_error": 0.05088009720105858
+          },
+          "raw_minus_local": {
+            "mean": 0.018225802539695878,
+            "standard_error": 0.12799812366092947
+          }
+        }
+      }
+    ]
+  }
+]
