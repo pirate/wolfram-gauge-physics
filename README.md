@@ -464,8 +464,10 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   boundary of any region gives the total vortex winding inside. On a
   grown graph a flip can create a $+1,-1$ pair on neighboring faces.
   A subsequent flip can move one sign a face farther away while the other
-  stays in place. This gives us a way to follow defects as the graph changes.
-  [Vortex winding and pair dynamics](tools/rewrite_face_vortices.py).
+  stays in place. Following the original relationship occurrences tells us
+  whether the winding has moved away from them or survived their replacement.
+  [Pair dynamics](tools/rewrite_face_vortices.py) ·
+  [Vortex lifetimes](tools/rewrite_vortex_survival.py).
 
 - **How far must a loop reach to see a local change?** Two rewrites on
   three relationships can change the rotation measured around a loop while

@@ -20,13 +20,16 @@ def patch_sectors():
     return {tuple(row['parent_boundary_atoms']): row['outputs'] for row in local_completion()}
 
 
-def flips(state):
+def flips(state, *, atom=None):
     occurrences = {}
     for v, row in enumerate(state):
-        for p, atom in enumerate(row):
-            occurrences.setdefault(atom, []).append((v, p))
+        for p, label in enumerate(row):
+            occurrences.setdefault(label, []).append((v, p))
     fresh = max(occurrences)+1
-    for removed, (a, b) in sorted(occurrences.items()):
+    # Selecting a single atom lets a Poisson proposal clock use the very same
+    # raw matches as full enumeration, including a null proposal when blocked.
+    candidates = sorted(occurrences.items()) if atom is None else [(atom, occurrences[atom])]
+    for removed, (a, b) in candidates:
         i, j = sorted((a[0], b[0]))
         if i == j:
             continue
@@ -52,9 +55,9 @@ def flips(state):
             target = tuple(state[v] for v in remaining)+tuple(tuple(names[x] for x in row) for row in output)
             dart_map = {(v,p):(r,p) for r,v in enumerate(remaining) for p in range(3)}
             for r,row in enumerate(output):
-                for p,atom in enumerate(row):
-                    if atom < 4:
-                        dart_map[ordered[atom]] = len(remaining)+r,p
+                for p,label in enumerate(row):
+                    if label < 4:
+                        dart_map[ordered[label]] = len(remaining)+r,p
             kind = 'parent_parent' if a[1] == b[1] == 0 else 'child_child' if a[1] and b[1] else 'neutral'
             yield {'consumed_vertices': (i,j), 'removed_atom': removed, 'fresh_atom': fresh,
                    'kind': kind, 'target': target, 'dart_map': dart_map}

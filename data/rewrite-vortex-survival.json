@@ -1,0 +1,157 @@
+[
+  {
+    "rule_bank": "full",
+    "gamma": 0,
+    "initial_positive_winding": 0,
+    "distinct_preparations": 36,
+    "trials_per_preparation": 16,
+    "runs": 576,
+    "exits": {
+      "annihilation": 564,
+      "more_winding": 12
+    },
+    "surviving_after_time": {
+      "0.01": 277,
+      "0.05": 21,
+      "0.1": 1,
+      "0.5": 0
+    },
+    "mean_time_restricted_to_one": 0.014619246012805454,
+    "median_observed_time": 0.009486866688083309,
+    "survived_contact": 321,
+    "moved_sign": 23,
+    "maximum_dual_distance_counts": {
+      "1": 575,
+      "2": 1
+    },
+    "all_initial_rows_consumed": {
+      "positive": 0,
+      "negative": 0
+    },
+    "lost_overlap_with_initial_rows": {
+      "positive": 5,
+      "negative": 4
+    },
+    "longest_observed": {
+      "seed": 73111010,
+      "time": 0.14361907488344008,
+      "exit": "annihilation",
+      "survived_flips": 33,
+      "survived_flips_touching_a_charged_face": 12,
+      "flips_moving_a_sign": 3,
+      "maximum_dual_distance": 1,
+      "all_initial_rows_consumed": [
+        false,
+        false
+      ],
+      "lost_overlap_with_initial_rows": [
+        true,
+        false
+      ],
+      "birth_removed_atom": 127
+    }
+  },
+  {
+    "rule_bank": "full",
+    "gamma": 1,
+    "initial_positive_winding": 1,
+    "distinct_preparations": 1,
+    "trials_per_preparation": 256,
+    "runs": 256,
+    "exits": {
+      "annihilation": 22,
+      "more_winding": 234
+    },
+    "surviving_after_time": {
+      "0.01": 140,
+      "0.05": 16,
+      "0.1": 0,
+      "0.5": 0
+    },
+    "mean_time_restricted_to_one": 0.016921968487587417,
+    "median_observed_time": 0.012019605285785495,
+    "survived_contact": 93,
+    "moved_sign": 94,
+    "maximum_dual_distance_counts": {
+      "2": 256
+    },
+    "all_initial_rows_consumed": {
+      "positive": 0,
+      "negative": 0
+    },
+    "lost_overlap_with_initial_rows": {
+      "positive": 4,
+      "negative": 19
+    },
+    "longest_observed": {
+      "seed": 74100177,
+      "time": 0.08690792909329938,
+      "exit": "annihilation",
+      "survived_flips": 11,
+      "survived_flips_touching_a_charged_face": 1,
+      "flips_moving_a_sign": 1,
+      "maximum_dual_distance": 2,
+      "all_initial_rows_consumed": [
+        false,
+        false
+      ],
+      "lost_overlap_with_initial_rows": [
+        false,
+        false
+      ],
+      "birth_removed_atom": null
+    }
+  },
+  {
+    "rule_bank": "full",
+    "gamma": 10,
+    "initial_positive_winding": 1,
+    "distinct_preparations": 1,
+    "trials_per_preparation": 256,
+    "runs": 256,
+    "exits": {
+      "annihilation": 234,
+      "more_winding": 22
+    },
+    "surviving_after_time": {
+      "0.01": 150,
+      "0.05": 13,
+      "0.1": 1,
+      "0.5": 0
+    },
+    "mean_time_restricted_to_one": 0.017567126811718434,
+    "median_observed_time": 0.011998951053954019,
+    "survived_contact": 196,
+    "moved_sign": 137,
+    "maximum_dual_distance_counts": {
+      "1": 229,
+      "2": 27
+    },
+    "all_initial_rows_consumed": {
+      "positive": 0,
+      "negative": 0
+    },
+    "lost_overlap_with_initial_rows": {
+      "positive": 0,
+      "negative": 114
+    },
+    "longest_observed": {
+      "seed": 75100213,
+      "time": 0.10325638833416981,
+      "exit": "annihilation",
+      "survived_flips": 25,
+      "survived_flips_touching_a_charged_face": 16,
+      "flips_moving_a_sign": 6,
+      "maximum_dual_distance": 1,
+      "all_initial_rows_consumed": [
+        false,
+        false
+      ],
+      "lost_overlap_with_initial_rows": [
+        false,
+        true
+      ],
+      "birth_removed_atom": null
+    }
+  }
+]
