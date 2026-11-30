@@ -459,6 +459,14 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   [Face response](tools/rewrite_curvature_response.py) ·
   [Winding and reflection](tools/rewrite_face_chirality.py).
 
+- **Can the rewrites produce vortices?** The three face rotations meeting
+  at a vertex determine a cyclic phase there. Its winding around the
+  boundary of any region gives the total vortex winding inside. On a
+  grown graph a flip can create a $+1,-1$ pair on neighboring faces.
+  A subsequent flip can move one sign a face farther away while the other
+  stays in place. This gives us a way to follow defects as the graph changes.
+  [Vortex winding and pair dynamics](tools/rewrite_face_vortices.py).
+
 - **How far must a loop reach to see a local change?** Two rewrites on
   three relationships can change the rotation measured around a loop while
   every loop within a chosen radius gives the same reading as before.

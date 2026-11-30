@@ -46,7 +46,7 @@ from rewrite_face_curvature import aligned_faces, canonical_order, faces, flip_c
 from rewrite_shared_incidence import ribbon
 
 
-def face_windings(state, transported_holonomy=None):
+def face_transport(state):
     cycles = ribbon(state)['boundary_dart_cycles']
     ends = defaultdict(list)
     for v, row in enumerate(state):
@@ -59,6 +59,11 @@ def face_windings(state, transported_holonomy=None):
     owner = {dart: f for f, path in enumerate(paths) for dart in path}
     holonomy = [sum(twin[d][1]-d[1] for d in path) % 3 for path in paths]
     assert all(h == -len(path) % 3 for h, path in zip(holonomy, paths))
+    return paths, twin, owner, holonomy
+
+
+def face_windings(state, transported_holonomy=None):
+    paths, twin, owner, holonomy = face_transport(state)
     if transported_holonomy is not None:
         assert len(transported_holonomy) == len(paths)
         holonomy = transported_holonomy

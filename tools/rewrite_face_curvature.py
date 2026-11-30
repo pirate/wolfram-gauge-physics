@@ -58,14 +58,19 @@ def faces(state):
     return owner, curvature
 
 
-def aligned_faces(owner, event):
-    target_owner, target_curvature = faces(event['target'])
+def transported_face_labels(owner, event, target_owner):
     labels = {}
     for old, new in event['dart_map'].items():
         face = owner[old]
         mapped = target_owner[new]
         assert labels.setdefault(face, mapped) == mapped
-    assert sorted(labels.values()) == list(range(len(target_curvature)))
+    assert set(labels) == set(owner.values()) and sorted(labels.values()) == sorted(set(target_owner.values()))
+    return labels
+
+
+def aligned_faces(owner, event):
+    target_owner, target_curvature = faces(event['target'])
+    labels = transported_face_labels(owner, event, target_owner)
     return [target_curvature[labels[f]] for f in range(len(target_curvature))]
 
 
