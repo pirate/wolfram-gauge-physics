@@ -1,0 +1,378 @@
+{
+  "relationships": 32,
+  "growth_seed": 834320282,
+  "proposal_seed": 834321089,
+  "atom_proposals": 192,
+  "preparation_removed_atom": 150,
+  "events": [
+    {
+      "removed_atom": 185,
+      "fresh_atom": 186,
+      "readings": [
+        {
+          "before": {
+            "radius": 0,
+            "relationships": 6,
+            "winding": 0
+          },
+          "after": {
+            "radius": 3,
+            "relationships": 14,
+            "winding": 1
+          },
+          "before_root": [
+            [
+              155,
+              42,
+              40
+            ],
+            0
+          ],
+          "after_root": [
+            [
+              155,
+              42,
+              40
+            ],
+            0
+          ]
+        },
+        {
+          "before": {
+            "radius": 0,
+            "relationships": 2,
+            "winding": 0
+          },
+          "after": {
+            "radius": 3,
+            "relationships": 14,
+            "winding": -1
+          },
+          "before_root": [
+            [
+              155,
+              42,
+              40
+            ],
+            1
+          ],
+          "after_root": [
+            [
+              155,
+              42,
+              40
+            ],
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "removed_atom": 116,
+      "fresh_atom": 187,
+      "readings": [
+        {
+          "before": {
+            "radius": 2,
+            "relationships": 16,
+            "winding": 0
+          },
+          "after": {
+            "radius": 2,
+            "relationships": 17,
+            "winding": -1
+          },
+          "before_root": [
+            [
+              135,
+              105,
+              111
+            ],
+            2
+          ],
+          "after_root": [
+            [
+              135,
+              105,
+              111
+            ],
+            2
+          ]
+        },
+        {
+          "before": {
+            "radius": 3,
+            "relationships": 14,
+            "winding": 1
+          },
+          "after": {
+            "radius": 3,
+            "relationships": 15,
+            "winding": 1
+          },
+          "before_root": [
+            [
+              155,
+              42,
+              40
+            ],
+            0
+          ],
+          "after_root": [
+            [
+              155,
+              42,
+              40
+            ],
+            0
+          ]
+        },
+        {
+          "before": {
+            "radius": 3,
+            "relationships": 14,
+            "winding": -1
+          },
+          "after": {
+            "radius": 3,
+            "relationships": 15,
+            "winding": 0
+          },
+          "before_root": [
+            [
+              155,
+              42,
+              40
+            ],
+            1
+          ],
+          "after_root": [
+            [
+              155,
+              42,
+              40
+            ],
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "removed_atom": 181,
+      "fresh_atom": 188,
+      "readings": [
+        {
+          "before": {
+            "radius": 2,
+            "relationships": 17,
+            "winding": -1
+          },
+          "after": {
+            "radius": 2,
+            "relationships": 17,
+            "winding": 0
+          },
+          "before_root": [
+            [
+              135,
+              105,
+              111
+            ],
+            2
+          ],
+          "after_root": [
+            [
+              135,
+              105,
+              111
+            ],
+            2
+          ]
+        },
+        {
+          "before": {
+            "radius": 3,
+            "relationships": 15,
+            "winding": 1
+          },
+          "after": {
+            "radius": 2,
+            "relationships": 10,
+            "winding": 0
+          },
+          "before_root": [
+            [
+              155,
+              42,
+              40
+            ],
+            0
+          ],
+          "after_root": [
+            [
+              155,
+              42,
+              40
+            ],
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "outside_row": 0,
+  "exterior_growth_replays": [
+    0,
+    32,
+    256
+  ],
+  "atoms_on_protected_rows": [
+    28,
+    28,
+    28
+  ],
+  "exterior_replay_seed": 10519937,
+  "exterior_flips_before_each_event": [
+    151,
+    163,
+    163
+  ],
+  "local_sequence_probability_lower_bound": "1/21952",
+  "three_proposals": {
+    "atoms": 48,
+    "ordered_proposal_counts": [
+      1,
+      1,
+      1
+    ],
+    "unconditional_probabilities": [
+      "1/48",
+      "1/2304",
+      "1/110592"
+    ],
+    "move_next_given_observed_birth": "1/48",
+    "erase_next_given_birth_and_move": "1/48"
+  },
+  "triangular_readout_survey": [
+    {
+      "rule_bank": "all_transparent",
+      "relationships": 64,
+      "histories": 160,
+      "first_growth_seed": 573277000,
+      "atom_proposals": 0,
+      "triangles": 468,
+      "charged_triangles": 20,
+      "locally_certified_at_radius_three": 0,
+      "fraction_of_charged_triangles": 0.0,
+      "cluster_standard_error": null
+    },
+    {
+      "rule_bank": "all_transparent",
+      "relationships": 64,
+      "histories": 160,
+      "first_growth_seed": 573277000,
+      "atom_proposals": 384,
+      "triangles": 528,
+      "charged_triangles": 29,
+      "locally_certified_at_radius_three": 0,
+      "fraction_of_charged_triangles": 0.0,
+      "cluster_standard_error": null
+    },
+    {
+      "rule_bank": "all_transparent",
+      "relationships": 256,
+      "histories": 160,
+      "first_growth_seed": 573469000,
+      "atom_proposals": 0,
+      "triangles": 1888,
+      "charged_triangles": 56,
+      "locally_certified_at_radius_three": 0,
+      "fraction_of_charged_triangles": 0.0,
+      "cluster_standard_error": null
+    },
+    {
+      "rule_bank": "all_transparent",
+      "relationships": 256,
+      "histories": 160,
+      "first_growth_seed": 573469000,
+      "atom_proposals": 1536,
+      "triangles": 2228,
+      "charged_triangles": 170,
+      "locally_certified_at_radius_three": 8,
+      "fraction_of_charged_triangles": 0.047058823529411764,
+      "cluster_standard_error": 0.018536952923542738
+    },
+    {
+      "rule_bank": "all_transparent",
+      "relationships": 1024,
+      "histories": 160,
+      "first_growth_seed": 574237000,
+      "atom_proposals": 0,
+      "triangles": 7514,
+      "charged_triangles": 292,
+      "locally_certified_at_radius_three": 7,
+      "fraction_of_charged_triangles": 0.023972602739726026,
+      "cluster_standard_error": 0.011245456740927709
+    },
+    {
+      "rule_bank": "triangular_new_face",
+      "relationships": 64,
+      "histories": 160,
+      "first_growth_seed": 583277000,
+      "atom_proposals": 0,
+      "triangles": 2043,
+      "charged_triangles": 430,
+      "locally_certified_at_radius_three": 30,
+      "fraction_of_charged_triangles": 0.06976744186046512,
+      "cluster_standard_error": 0.012261199452900738
+    },
+    {
+      "rule_bank": "triangular_new_face",
+      "relationships": 64,
+      "histories": 160,
+      "first_growth_seed": 583277000,
+      "atom_proposals": 384,
+      "triangles": 532,
+      "charged_triangles": 63,
+      "locally_certified_at_radius_three": 5,
+      "fraction_of_charged_triangles": 0.07936507936507936,
+      "cluster_standard_error": 0.03368230552895815
+    },
+    {
+      "rule_bank": "triangular_new_face",
+      "relationships": 256,
+      "histories": 160,
+      "first_growth_seed": 583469000,
+      "atom_proposals": 0,
+      "triangles": 8171,
+      "charged_triangles": 1822,
+      "locally_certified_at_radius_three": 157,
+      "fraction_of_charged_triangles": 0.08616904500548847,
+      "cluster_standard_error": 0.0062041442680134656
+    },
+    {
+      "rule_bank": "triangular_new_face",
+      "relationships": 256,
+      "histories": 160,
+      "first_growth_seed": 583469000,
+      "atom_proposals": 1536,
+      "triangles": 2241,
+      "charged_triangles": 335,
+      "locally_certified_at_radius_three": 20,
+      "fraction_of_charged_triangles": 0.05970149253731343,
+      "cluster_standard_error": 0.01365010801880277
+    },
+    {
+      "rule_bank": "triangular_new_face",
+      "relationships": 1024,
+      "histories": 160,
+      "first_growth_seed": 584237000,
+      "atom_proposals": 0,
+      "triangles": 32644,
+      "charged_triangles": 7422,
+      "locally_certified_at_radius_three": 649,
+      "fraction_of_charged_triangles": 0.08744273780652115,
+      "cluster_standard_error": 0.003152783733790593
+    }
+  ]
+}

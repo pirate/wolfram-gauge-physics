@@ -486,9 +486,13 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   number of opposite-sign pairs on triangular faces in a family of grown
   graphs. Each triangle reads the rotation of the same long face. The
   relationships around a triangle can stay identical out to an arbitrarily
-  large distance while its winding changes. Interpreting a winding as a
-  local defect therefore requires controlling the extent of the faces
-  used to measure it. [Construction](tools/rewrite_vortex_locality.py).
+  large distance while its winding changes. To detect local motion, an
+  observer can leave every unfinished face rotation unknown and keep
+  readings that are fixed for every completion. This recovers a pair
+  appearing, one sign crossing a surviving edge, and the pair disappearing
+  while rewrites elsewhere remain free.
+  [Shared face construction](tools/rewrite_vortex_locality.py) ·
+  [Local winding](tools/rewrite_vortex_local_readout.py).
 
 - **What brings two vortices back together?** A flip can shorten the
   distance between the signs by changing which faces touch, even when
