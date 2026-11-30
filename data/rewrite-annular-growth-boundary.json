@@ -1,0 +1,240 @@
+{
+  "scope": "Exact single growth from the stationary product of two two-vertex neutral annuli, with marked protected attachments. No growth equilibrium assumed.",
+  "source_states": [
+    [
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        5,
+        0
+      ],
+      [
+        5,
+        4,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        1,
+        0
+      ],
+      [
+        5,
+        5,
+        4
+      ]
+    ],
+    [
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        5,
+        5,
+        4
+      ]
+    ],
+    [
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        4,
+        5,
+        0
+      ],
+      [
+        5,
+        4,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        4,
+        1,
+        0
+      ],
+      [
+        5,
+        5,
+        4
+      ]
+    ],
+    [
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        5,
+        5,
+        4
+      ]
+    ],
+    [
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        4,
+        5,
+        0
+      ],
+      [
+        5,
+        4,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        4,
+        1,
+        0
+      ],
+      [
+        5,
+        5,
+        4
+      ]
+    ],
+    [
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        5,
+        5,
+        4
+      ]
+    ]
+  ],
+  "source_weights": "1/9",
+  "initial_means": {
+    "parent_loops": "4/3",
+    "equilibrium_parent_loops": "4/3",
+    "core_total": "8/3",
+    "equilibrium_core_total": "8/3"
+  },
+  "rule_banks": [
+    {
+      "rule_bank": "full",
+      "equally_weighted_growth_cases": 5472,
+      "post_growth_means": {
+        "parent_loops": "26/19",
+        "equilibrium_parent_loops": "1555/1197",
+        "core_total": "281/114",
+        "equilibrium_core_total": "8713/3420"
+      },
+      "post_growth_parent_loop_deviation": "83/1197",
+      "post_growth_core_total_deviation": "-283/3420",
+      "mean_loop_relaxation_correction": "-83/1197",
+      "mean_loop_increment_after_full_relaxation": "-41/1197"
+    },
+    {
+      "rule_bank": "transparent",
+      "equally_weighted_growth_cases": 1764,
+      "post_growth_means": {
+        "parent_loops": "75/49",
+        "equilibrium_parent_loops": "23582/15435",
+        "core_total": "437/147",
+        "equilibrium_core_total": "6523/2205"
+      },
+      "post_growth_parent_loop_deviation": "43/15435",
+      "post_growth_core_total_deviation": "32/2205",
+      "mean_loop_relaxation_correction": "-43/15435",
+      "mean_loop_increment_after_full_relaxation": "3002/15435"
+    }
+  ]
+}

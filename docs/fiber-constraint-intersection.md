@@ -245,3 +245,10 @@ precursors nevertheless remains suppressive.
 Apparatus and exact states:
 [intersection calculation](../tools/fiber_constraint_intersection.py),
 [matrices and transition records](../data/fiber-constraint-intersection.json).
+
+The [bulk raw-shift follow-up](fiber-bulk-symplectic.md) identifies the
+dual sparse form and its normalization against this intersection form.
+It also derives the absence of a common nonzero quadratic invariant and
+the exact $e^{16t}$ mean squared-mismatch growth in the unfolded elastic
+sector. The pairing is the same invariant in different coordinates, not
+an additional conserved charge.

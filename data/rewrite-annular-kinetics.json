@@ -1,0 +1,1570 @@
+{
+  "scope": "Exact reassociation kinetics in neutral annuli with marked protected attachments; no equilibrium measure for growing graphs assumed.",
+  "reassociation_loop_generator": "L_r L = 2 C_same_two - B_expandable_loop",
+  "raw_event_cases": 326,
+  "parent_loop_change_counts": {
+    "0": 296,
+    "-1": 14,
+    "1": 16
+  },
+  "one_sided_annulus_examples": [
+    {
+      "component_vertices": 1,
+      "state_count": 1,
+      "directed_raw_events": 0,
+      "core_length_counts": {
+        "1": 1
+      },
+      "all_raw_event_rates_one": true,
+      "stationary_measure": "uniform on protected-leaf-labelled component states",
+      "stationary_parent_loop_probability": "1/1",
+      "stationary_mean_core_length": "2/2",
+      "event_normalized_stationary_parent_loop_probability": null,
+      "core_holonomy_counts_mod_3": {
+        "0": 0,
+        "1": 1,
+        "2": 0
+      },
+      "numerical_generator_gap": null,
+      "core_length_nonclosure": null,
+      "fixed_host_rows": [
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "initial_moving_rows": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "states": [
+        [
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "component_vertices": 2,
+      "state_count": 3,
+      "directed_raw_events": 4,
+      "core_length_counts": {
+        "2": 1,
+        "1": 2
+      },
+      "all_raw_event_rates_one": true,
+      "stationary_measure": "uniform on protected-leaf-labelled component states",
+      "stationary_parent_loop_probability": "2/3",
+      "stationary_mean_core_length": "4/3",
+      "event_normalized_stationary_parent_loop_probability": "1/2",
+      "core_holonomy_counts_mod_3": {
+        "0": 0,
+        "1": 2,
+        "2": 1
+      },
+      "numerical_generator_gap": 1.0,
+      "core_length_nonclosure": null,
+      "fixed_host_rows": [
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "initial_moving_rows": [
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "states": [
+        [
+          [
+            2,
+            3,
+            0
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            3,
+            3,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "component_vertices": 3,
+      "state_count": 10,
+      "directed_raw_events": 24,
+      "core_length_counts": {
+        "3": 1,
+        "2": 3,
+        "1": 6
+      },
+      "all_raw_event_rates_one": true,
+      "stationary_measure": "uniform on protected-leaf-labelled component states",
+      "stationary_parent_loop_probability": "3/5",
+      "stationary_mean_core_length": "6/4",
+      "event_normalized_stationary_parent_loop_probability": "1/2",
+      "core_holonomy_counts_mod_3": {
+        "0": 1,
+        "1": 6,
+        "2": 3
+      },
+      "numerical_generator_gap": 0.6972243622680053,
+      "core_length_nonclosure": null,
+      "fixed_host_rows": [
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          7,
+          8,
+          1
+        ],
+        [
+          8,
+          6,
+          2
+        ]
+      ],
+      "initial_moving_rows": [
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "states": [
+        [
+          [
+            3,
+            4,
+            0
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            5,
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            5,
+            0
+          ],
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            2
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            4,
+            3,
+            2
+          ],
+          [
+            5,
+            5,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            5,
+            5,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            5,
+            5,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            4
+          ],
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            5,
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            2
+          ],
+          [
+            4,
+            3,
+            1
+          ],
+          [
+            5,
+            5,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            2
+          ],
+          [
+            4,
+            1,
+            3
+          ],
+          [
+            5,
+            5,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "component_vertices": 4,
+      "state_count": 35,
+      "directed_raw_events": 120,
+      "core_length_counts": {
+        "4": 1,
+        "3": 4,
+        "2": 10,
+        "1": 20
+      },
+      "all_raw_event_rates_one": true,
+      "stationary_measure": "uniform on protected-leaf-labelled component states",
+      "stationary_parent_loop_probability": "4/7",
+      "stationary_mean_core_length": "8/5",
+      "event_normalized_stationary_parent_loop_probability": "1/2",
+      "core_holonomy_counts_mod_3": {
+        "0": 4,
+        "1": 21,
+        "2": 10
+      },
+      "numerical_generator_gap": 0.4940403258408402,
+      "core_length_nonclosure": {
+        "same_core_length": 2,
+        "different_upward_rates": [
+          1,
+          2
+        ],
+        "representative_moving_rows": [
+          [
+            [
+              4,
+              1,
+              0
+            ],
+            [
+              5,
+              4,
+              3
+            ],
+            [
+              6,
+              7,
+              2
+            ],
+            [
+              7,
+              6,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              1,
+              0
+            ],
+            [
+              5,
+              3,
+              2
+            ],
+            [
+              6,
+              7,
+              4
+            ],
+            [
+              7,
+              6,
+              5
+            ]
+          ]
+        ]
+      },
+      "fixed_host_rows": [
+        [
+          8,
+          9,
+          0
+        ],
+        [
+          9,
+          10,
+          1
+        ],
+        [
+          10,
+          11,
+          2
+        ],
+        [
+          11,
+          8,
+          3
+        ]
+      ],
+      "initial_moving_rows": [
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          5,
+          6,
+          1
+        ],
+        [
+          6,
+          7,
+          2
+        ],
+        [
+          7,
+          4,
+          3
+        ]
+      ],
+      "states": [
+        [
+          [
+            4,
+            5,
+            0
+          ],
+          [
+            5,
+            6,
+            1
+          ],
+          [
+            6,
+            7,
+            2
+          ],
+          [
+            7,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            5,
+            6,
+            2
+          ],
+          [
+            6,
+            7,
+            3
+          ],
+          [
+            7,
+            5,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            5,
+            6,
+            0
+          ],
+          [
+            6,
+            7,
+            4
+          ],
+          [
+            7,
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            3,
+            2
+          ],
+          [
+            5,
+            6,
+            0
+          ],
+          [
+            6,
+            7,
+            1
+          ],
+          [
+            7,
+            5,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            6,
+            1
+          ],
+          [
+            6,
+            7,
+            2
+          ],
+          [
+            7,
+            5,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            5,
+            3,
+            2
+          ],
+          [
+            6,
+            7,
+            4
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            5,
+            4,
+            3
+          ],
+          [
+            6,
+            7,
+            2
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            6,
+            7,
+            3
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            5,
+            4,
+            0
+          ],
+          [
+            6,
+            7,
+            3
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            5,
+            3,
+            4
+          ],
+          [
+            6,
+            7,
+            0
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            6,
+            7,
+            4
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            3,
+            2
+          ],
+          [
+            5,
+            4,
+            1
+          ],
+          [
+            6,
+            7,
+            0
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            5
+          ],
+          [
+            5,
+            3,
+            2
+          ],
+          [
+            6,
+            7,
+            1
+          ],
+          [
+            7,
+            6,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            4,
+            2
+          ],
+          [
+            6,
+            7,
+            1
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            1,
+            4
+          ],
+          [
+            6,
+            7,
+            2
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            5,
+            3,
+            2
+          ],
+          [
+            6,
+            5,
+            4
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            5,
+            3,
+            2
+          ],
+          [
+            6,
+            4,
+            5
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            5,
+            4,
+            3
+          ],
+          [
+            6,
+            5,
+            2
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            5,
+            2,
+            6
+          ],
+          [
+            6,
+            4,
+            3
+          ],
+          [
+            7,
+            7,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            6,
+            5,
+            3
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            6,
+            3,
+            5
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            5,
+            4,
+            0
+          ],
+          [
+            6,
+            5,
+            3
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            5,
+            3,
+            6
+          ],
+          [
+            6,
+            4,
+            0
+          ],
+          [
+            7,
+            7,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            5,
+            3,
+            4
+          ],
+          [
+            6,
+            5,
+            0
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            5
+          ],
+          [
+            5,
+            3,
+            6
+          ],
+          [
+            6,
+            2,
+            1
+          ],
+          [
+            7,
+            7,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            6,
+            5,
+            4
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            6,
+            4,
+            5
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            3,
+            2
+          ],
+          [
+            5,
+            4,
+            1
+          ],
+          [
+            6,
+            5,
+            0
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            5
+          ],
+          [
+            5,
+            6,
+            1
+          ],
+          [
+            6,
+            3,
+            2
+          ],
+          [
+            7,
+            7,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            5
+          ],
+          [
+            5,
+            3,
+            2
+          ],
+          [
+            6,
+            4,
+            1
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            5
+          ],
+          [
+            5,
+            3,
+            2
+          ],
+          [
+            6,
+            1,
+            4
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            4,
+            2
+          ],
+          [
+            6,
+            5,
+            1
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            1,
+            6
+          ],
+          [
+            6,
+            4,
+            2
+          ],
+          [
+            7,
+            7,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            1,
+            4
+          ],
+          [
+            6,
+            5,
+            2
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            1,
+            4
+          ],
+          [
+            6,
+            2,
+            5
+          ],
+          [
+            7,
+            7,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "component_vertices": 5,
+      "state_count": 126,
+      "directed_raw_events": 560,
+      "core_length_counts": {
+        "5": 1,
+        "4": 5,
+        "3": 15,
+        "2": 35,
+        "1": 70
+      },
+      "all_raw_event_rates_one": true,
+      "stationary_measure": "uniform on protected-leaf-labelled component states",
+      "stationary_parent_loop_probability": "5/9",
+      "stationary_mean_core_length": "10/6",
+      "event_normalized_stationary_parent_loop_probability": "1/2",
+      "core_holonomy_counts_mod_3": {
+        "0": 15,
+        "1": 75,
+        "2": 36
+      },
+      "numerical_generator_gap": 0.3726702142042928,
+      "core_length_nonclosure": {
+        "same_core_length": 3,
+        "different_upward_rates": [
+          1,
+          2
+        ],
+        "representative_moving_rows": [
+          [
+            [
+              5,
+              1,
+              0
+            ],
+            [
+              6,
+              5,
+              4
+            ],
+            [
+              7,
+              8,
+              2
+            ],
+            [
+              8,
+              9,
+              3
+            ],
+            [
+              9,
+              7,
+              6
+            ]
+          ],
+          [
+            [
+              5,
+              1,
+              0
+            ],
+            [
+              6,
+              3,
+              2
+            ],
+            [
+              7,
+              8,
+              4
+            ],
+            [
+              8,
+              9,
+              5
+            ],
+            [
+              9,
+              7,
+              6
+            ]
+          ]
+        ]
+      },
+      "fixed_host_rows": [
+        [
+          10,
+          11,
+          0
+        ],
+        [
+          11,
+          12,
+          1
+        ],
+        [
+          12,
+          13,
+          2
+        ],
+        [
+          13,
+          14,
+          3
+        ],
+        [
+          14,
+          10,
+          4
+        ]
+      ],
+      "initial_moving_rows": [
+        [
+          5,
+          6,
+          0
+        ],
+        [
+          6,
+          7,
+          1
+        ],
+        [
+          7,
+          8,
+          2
+        ],
+        [
+          8,
+          9,
+          3
+        ],
+        [
+          9,
+          5,
+          4
+        ]
+      ],
+      "states": null
+    },
+    {
+      "component_vertices": 6,
+      "state_count": 462,
+      "directed_raw_events": 2520,
+      "core_length_counts": {
+        "6": 1,
+        "5": 6,
+        "4": 21,
+        "3": 56,
+        "2": 126,
+        "1": 252
+      },
+      "all_raw_event_rates_one": true,
+      "stationary_measure": "uniform on protected-leaf-labelled component states",
+      "stationary_parent_loop_probability": "6/11",
+      "stationary_mean_core_length": "12/7",
+      "event_normalized_stationary_parent_loop_probability": "1/2",
+      "core_holonomy_counts_mod_3": {
+        "0": 57,
+        "1": 273,
+        "2": 132
+      },
+      "numerical_generator_gap": 0.2954429919366479,
+      "core_length_nonclosure": {
+        "same_core_length": 4,
+        "different_upward_rates": [
+          1,
+          2
+        ],
+        "representative_moving_rows": [
+          [
+            [
+              6,
+              1,
+              0
+            ],
+            [
+              7,
+              6,
+              5
+            ],
+            [
+              8,
+              9,
+              2
+            ],
+            [
+              9,
+              10,
+              3
+            ],
+            [
+              10,
+              11,
+              4
+            ],
+            [
+              11,
+              8,
+              7
+            ]
+          ],
+          [
+            [
+              6,
+              1,
+              0
+            ],
+            [
+              7,
+              3,
+              2
+            ],
+            [
+              8,
+              9,
+              4
+            ],
+            [
+              9,
+              10,
+              5
+            ],
+            [
+              10,
+              11,
+              6
+            ],
+            [
+              11,
+              8,
+              7
+            ]
+          ]
+        ]
+      },
+      "fixed_host_rows": [
+        [
+          12,
+          13,
+          0
+        ],
+        [
+          13,
+          14,
+          1
+        ],
+        [
+          14,
+          15,
+          2
+        ],
+        [
+          15,
+          16,
+          3
+        ],
+        [
+          16,
+          17,
+          4
+        ],
+        [
+          17,
+          12,
+          5
+        ]
+      ],
+      "initial_moving_rows": [
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          7,
+          8,
+          1
+        ],
+        [
+          8,
+          9,
+          2
+        ],
+        [
+          9,
+          10,
+          3
+        ],
+        [
+          10,
+          11,
+          4
+        ],
+        [
+          11,
+          6,
+          5
+        ]
+      ],
+      "states": null
+    }
+  ],
+  "count_formula": "N(m,k)=m/(2m-k) binomial(2m-k,m)",
+  "total_formula": "N(m)=binomial(2m-1,m-1)",
+  "large_m_stationary_fixed_k_probability": "2^(-k)",
+  "large_m_one_sided_core_holonomy_probabilities_for_turn_1": {
+    "0": "1/7",
+    "1": "4/7",
+    "2": "2/7"
+  },
+  "coupled_full_catalogue_activity_generator": "(24 R+13 L)/19 + gamma (B_expandable_loop-2 C_same_two)",
+  "fast_reassociation_scope": "Averaging is justified only with timescale separation for the finite component; growing-size uniform mixing is not established."
+}

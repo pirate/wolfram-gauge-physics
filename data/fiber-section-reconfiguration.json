@@ -1,0 +1,4830 @@
+{
+  "scope": "Fixed-connection endpoint sections with single-fiber-edge section moves; supplied graph and radius, no gauge-dynamics modification",
+  "runs": [
+    {
+      "p": 17,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 1,
+      "radius": 1,
+      "section_count": 3402,
+      "reconfiguration_edges": 11808,
+      "component_count": 2,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 1701,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 5904,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "size": 1701,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 5904,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            6,
+            9,
+            7,
+            8,
+            6,
+            7,
+            7,
+            8
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          68
+        ],
+        [
+          4,
+          230
+        ],
+        [
+          5,
+          504
+        ],
+        [
+          6,
+          574
+        ],
+        [
+          7,
+          736
+        ],
+        [
+          8,
+          572
+        ],
+        [
+          9,
+          388
+        ],
+        [
+          10,
+          174
+        ],
+        [
+          11,
+          80
+        ],
+        [
+          12,
+          42
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          14,
+          6
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 3402,
+        "length_one": 23616,
+        "length_two": 176732
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              1701
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              1701
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              1701
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              1701
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          1
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 1,
+      "symmetry_fixed_sections": {
+        "identity": 3402,
+        "reverse_endpoints": 30,
+        "exchange_reflection_arms": 0,
+        "both": 0
+      },
+      "section_orbits_after_base_symmetry": 858
+    },
+    {
+      "p": 17,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 2,
+      "radius": 1,
+      "section_count": 2430,
+      "reconfiguration_edges": 7920,
+      "component_count": 2,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1218,
+          "component_sizes": [
+            1218
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1212,
+          "component_sizes": [
+            1212
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 1218,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 3964,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "size": 1212,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 3956,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            7,
+            9,
+            7,
+            8,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          3,
+          88
+        ],
+        [
+          4,
+          184
+        ],
+        [
+          5,
+          396
+        ],
+        [
+          6,
+          548
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          343
+        ],
+        [
+          9,
+          184
+        ],
+        [
+          10,
+          114
+        ],
+        [
+          11,
+          20
+        ],
+        [
+          12,
+          15
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 2430,
+        "length_one": 15840,
+        "length_two": 111380
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1218,
+          "component_sizes": [
+            1218
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1212,
+          "component_sizes": [
+            1212
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              1218
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              1212
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              1218
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              1212
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 2,
+      "symmetry_fixed_sections": {
+        "identity": 2430,
+        "reverse_endpoints": 30,
+        "exchange_reflection_arms": 6,
+        "both": 54
+      },
+      "section_orbits_after_base_symmetry": 630
+    },
+    {
+      "p": 17,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 3,
+      "radius": 1,
+      "section_count": 1350,
+      "reconfiguration_edges": 3936,
+      "component_count": 2,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 675,
+          "component_sizes": [
+            675
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 675,
+          "component_sizes": [
+            675
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 675,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 1968,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "size": 675,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 1968,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            7,
+            10,
+            8,
+            9,
+            6,
+            6,
+            8,
+            9
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          2,
+          16
+        ],
+        [
+          3,
+          72
+        ],
+        [
+          4,
+          200
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          6,
+          312
+        ],
+        [
+          7,
+          228
+        ],
+        [
+          8,
+          162
+        ],
+        [
+          9,
+          40
+        ],
+        [
+          10,
+          20
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 1350,
+        "length_one": 7872,
+        "length_two": 49424
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 675,
+          "component_sizes": [
+            675
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 675,
+          "component_sizes": [
+            675
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              675
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              675
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              675
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              675
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          1
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 1,
+      "symmetry_fixed_sections": {
+        "identity": 1350,
+        "reverse_endpoints": 18,
+        "exchange_reflection_arms": 0,
+        "both": 0
+      },
+      "section_orbits_after_base_symmetry": 342
+    },
+    {
+      "p": 17,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 4,
+      "radius": 1,
+      "section_count": 567,
+      "reconfiguration_edges": 1368,
+      "component_count": 2,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 285,
+          "component_sizes": [
+            285
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 282,
+          "component_sizes": [
+            282
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 285,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 684,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "size": 282,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 684,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            8,
+            10,
+            8,
+            9,
+            7,
+            6,
+            9,
+            10
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          3,
+          72
+        ],
+        [
+          4,
+          130
+        ],
+        [
+          5,
+          152
+        ],
+        [
+          6,
+          132
+        ],
+        [
+          7,
+          40
+        ],
+        [
+          8,
+          15
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 567,
+        "length_one": 2736,
+        "length_two": 14292
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 285,
+          "component_sizes": [
+            285
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 282,
+          "component_sizes": [
+            282
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              285
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              282
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              285
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              282
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 2,
+      "symmetry_fixed_sections": {
+        "identity": 567,
+        "reverse_endpoints": 15,
+        "exchange_reflection_arms": 3,
+        "both": 27
+      },
+      "section_orbits_after_base_symmetry": 153
+    },
+    {
+      "p": 17,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 5,
+      "radius": 1,
+      "section_count": 162,
+      "reconfiguration_edges": 288,
+      "component_count": 2,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 81,
+          "component_sizes": [
+            81
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 81,
+          "component_sizes": [
+            81
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 81,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 144,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            2,
+            0,
+            1,
+            0,
+            16,
+            1,
+            2
+          ]
+        },
+        {
+          "size": 81,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 144,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            8,
+            11,
+            9,
+            10,
+            7,
+            6,
+            9,
+            10
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          52
+        ],
+        [
+          4,
+          60
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 162,
+        "length_one": 576,
+        "length_two": 2228
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 81,
+          "component_sizes": [
+            81
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 81,
+          "component_sizes": [
+            81
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              81
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              81
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              81
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              81
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          1
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 1,
+      "symmetry_fixed_sections": {
+        "identity": 162,
+        "reverse_endpoints": 6,
+        "exchange_reflection_arms": 0,
+        "both": 0
+      },
+      "section_orbits_after_base_symmetry": 42
+    },
+    {
+      "p": 17,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 6,
+      "radius": 1,
+      "section_count": 27,
+      "reconfiguration_edges": 24,
+      "component_count": 7,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 14,
+          "component_sizes": [
+            1,
+            1,
+            6,
+            6
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 13,
+          "component_sizes": [
+            3,
+            3,
+            7
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 1,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 0,
+          "fixed_base_vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            0,
+            3,
+            1,
+            2,
+            16,
+            15,
+            1,
+            2
+          ]
+        },
+        {
+          "size": 6,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 6,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            16,
+            2,
+            3
+          ]
+        },
+        {
+          "size": 6,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 6,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            2,
+            1,
+            1,
+            0,
+            1,
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "size": 1,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 0,
+          "fixed_base_vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            3,
+            0,
+            2,
+            1,
+            2,
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "size": 3,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 2,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            9,
+            11,
+            9,
+            10,
+            8,
+            7,
+            10,
+            11
+          ]
+        },
+        {
+          "size": 7,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 8,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            10,
+            10,
+            9,
+            9,
+            9,
+            8,
+            11,
+            12
+          ]
+        },
+        {
+          "size": 3,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 2,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            11,
+            9,
+            10,
+            9,
+            10,
+            9,
+            12,
+            13
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 27,
+        "length_one": 48,
+        "length_two": 108
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 14,
+          "component_sizes": [
+            1,
+            1,
+            6,
+            6
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 13,
+          "component_sizes": [
+            3,
+            3,
+            7
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              14
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              13
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              14
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              13
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 4,
+      "symmetry_fixed_sections": {
+        "identity": 27,
+        "reverse_endpoints": 3,
+        "exchange_reflection_arms": 1,
+        "both": 9
+      },
+      "section_orbits_after_base_symmetry": 10
+    },
+    {
+      "p": 7,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 1,
+      "radius": 1,
+      "section_count": 3429,
+      "reconfiguration_edges": 11832,
+      "component_count": 9,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        },
+        {
+          "label": [
+            1,
+            0
+          ],
+          "total_sections": 14,
+          "component_sizes": [
+            1,
+            1,
+            6,
+            6
+          ]
+        },
+        {
+          "label": [
+            1,
+            1
+          ],
+          "total_sections": 13,
+          "component_sizes": [
+            3,
+            3,
+            7
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 1701,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 5904,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "size": 1,
+          "cohomology_label": [
+            1,
+            0
+          ],
+          "edges": 0,
+          "fixed_base_vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            0,
+            4,
+            6,
+            5,
+            1,
+            2,
+            6,
+            5
+          ]
+        },
+        {
+          "size": 3,
+          "cohomology_label": [
+            1,
+            1
+          ],
+          "edges": 2,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            1,
+            3,
+            1,
+            2,
+            2,
+            3,
+            0,
+            6
+          ]
+        },
+        {
+          "size": 1701,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 5904,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            1,
+            4,
+            2,
+            3,
+            1,
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "size": 7,
+          "cohomology_label": [
+            1,
+            1
+          ],
+          "edges": 8,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            2,
+            2,
+            1,
+            1,
+            3,
+            4,
+            1,
+            0
+          ]
+        },
+        {
+          "size": 3,
+          "cohomology_label": [
+            1,
+            1
+          ],
+          "edges": 2,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            3,
+            1,
+            2,
+            1,
+            4,
+            5,
+            2,
+            1
+          ]
+        },
+        {
+          "size": 1,
+          "cohomology_label": [
+            1,
+            0
+          ],
+          "edges": 0,
+          "fixed_base_vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            4,
+            0,
+            5,
+            6,
+            5,
+            6,
+            3,
+            2
+          ]
+        },
+        {
+          "size": 6,
+          "cohomology_label": [
+            1,
+            0
+          ],
+          "edges": 6,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            5,
+            6,
+            4,
+            5,
+            6,
+            0,
+            4,
+            3
+          ]
+        },
+        {
+          "size": 6,
+          "cohomology_label": [
+            1,
+            0
+          ],
+          "edges": 6,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            6,
+            5,
+            0,
+            6,
+            0,
+            1,
+            5,
+            4
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          3,
+          72
+        ],
+        [
+          4,
+          231
+        ],
+        [
+          5,
+          504
+        ],
+        [
+          6,
+          574
+        ],
+        [
+          7,
+          736
+        ],
+        [
+          8,
+          572
+        ],
+        [
+          9,
+          388
+        ],
+        [
+          10,
+          174
+        ],
+        [
+          11,
+          80
+        ],
+        [
+          12,
+          42
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          14,
+          6
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 3429,
+        "length_one": 23664,
+        "length_two": 176840
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        },
+        {
+          "label": [
+            1,
+            0
+          ],
+          "total_sections": 14,
+          "component_sizes": [
+            1,
+            1,
+            6,
+            6
+          ]
+        },
+        {
+          "label": [
+            1,
+            1
+          ],
+          "total_sections": 13,
+          "component_sizes": [
+            3,
+            3,
+            7
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              1701
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              1701
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              14
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              13
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              1701
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              1701
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              14
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              13
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 5,
+      "symmetry_fixed_sections": {
+        "identity": 3429,
+        "reverse_endpoints": 33,
+        "exchange_reflection_arms": 1,
+        "both": 9
+      },
+      "section_orbits_after_base_symmetry": 868
+    },
+    {
+      "p": 7,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 2,
+      "radius": 1,
+      "section_count": 2592,
+      "reconfiguration_edges": 8208,
+      "component_count": 4,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1218,
+          "component_sizes": [
+            1218
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1212,
+          "component_sizes": [
+            1212
+          ]
+        },
+        {
+          "label": [
+            1,
+            0
+          ],
+          "total_sections": 81,
+          "component_sizes": [
+            81
+          ]
+        },
+        {
+          "label": [
+            1,
+            1
+          ],
+          "total_sections": 81,
+          "component_sizes": [
+            81
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 1218,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 3964,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "size": 81,
+          "cohomology_label": [
+            1,
+            0
+          ],
+          "edges": 144,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            4,
+            6,
+            5,
+            1,
+            2,
+            0,
+            6
+          ]
+        },
+        {
+          "size": 81,
+          "cohomology_label": [
+            1,
+            1
+          ],
+          "edges": 144,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            1,
+            3,
+            1,
+            2,
+            2,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "size": 1212,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 3956,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            2,
+            4,
+            2,
+            3,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          42
+        ],
+        [
+          3,
+          140
+        ],
+        [
+          4,
+          244
+        ],
+        [
+          5,
+          416
+        ],
+        [
+          6,
+          554
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          343
+        ],
+        [
+          9,
+          184
+        ],
+        [
+          10,
+          114
+        ],
+        [
+          11,
+          20
+        ],
+        [
+          12,
+          15
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 2592,
+        "length_one": 16416,
+        "length_two": 113608
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1218,
+          "component_sizes": [
+            1218
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1212,
+          "component_sizes": [
+            1212
+          ]
+        },
+        {
+          "label": [
+            1,
+            0
+          ],
+          "total_sections": 81,
+          "component_sizes": [
+            81
+          ]
+        },
+        {
+          "label": [
+            1,
+            1
+          ],
+          "total_sections": 81,
+          "component_sizes": [
+            81
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              1218
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              1212
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              81
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              81
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              1218
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              1212
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              81
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              81
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 3,
+      "symmetry_fixed_sections": {
+        "identity": 2592,
+        "reverse_endpoints": 36,
+        "exchange_reflection_arms": 6,
+        "both": 54
+      },
+      "section_orbits_after_base_symmetry": 672
+    },
+    {
+      "p": 7,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 3,
+      "radius": 1,
+      "section_count": 1917,
+      "reconfiguration_edges": 5304,
+      "component_count": 4,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 675,
+          "component_sizes": [
+            675
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 675,
+          "component_sizes": [
+            675
+          ]
+        },
+        {
+          "label": [
+            1,
+            0
+          ],
+          "total_sections": 285,
+          "component_sizes": [
+            285
+          ]
+        },
+        {
+          "label": [
+            1,
+            1
+          ],
+          "total_sections": 282,
+          "component_sizes": [
+            282
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 675,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 1968,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "size": 285,
+          "cohomology_label": [
+            1,
+            0
+          ],
+          "edges": 684,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            4,
+            6,
+            5,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "size": 282,
+          "cohomology_label": [
+            1,
+            1
+          ],
+          "edges": 684,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            1,
+            3,
+            1,
+            2,
+            2,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "size": 675,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 1968,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            2,
+            5,
+            3,
+            4,
+            1,
+            1,
+            3,
+            4
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          3,
+          144
+        ],
+        [
+          4,
+          330
+        ],
+        [
+          5,
+          452
+        ],
+        [
+          6,
+          444
+        ],
+        [
+          7,
+          268
+        ],
+        [
+          8,
+          177
+        ],
+        [
+          9,
+          40
+        ],
+        [
+          10,
+          20
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 1917,
+        "length_one": 10608,
+        "length_two": 63716
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 675,
+          "component_sizes": [
+            675
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 675,
+          "component_sizes": [
+            675
+          ]
+        },
+        {
+          "label": [
+            1,
+            0
+          ],
+          "total_sections": 285,
+          "component_sizes": [
+            285
+          ]
+        },
+        {
+          "label": [
+            1,
+            1
+          ],
+          "total_sections": 282,
+          "component_sizes": [
+            282
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              675
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              675
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              285
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              282
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              675
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              675
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              285
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              282
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 3,
+      "symmetry_fixed_sections": {
+        "identity": 1917,
+        "reverse_endpoints": 33,
+        "exchange_reflection_arms": 3,
+        "both": 27
+      },
+      "section_orbits_after_base_symmetry": 495
+    },
+    {
+      "p": 31,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 1,
+      "radius": 1,
+      "section_count": 3402,
+      "reconfiguration_edges": 11808,
+      "component_count": 2,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 1701,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 5904,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "size": 1701,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 5904,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            13,
+            16,
+            14,
+            15,
+            13,
+            14,
+            14,
+            15
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          68
+        ],
+        [
+          4,
+          230
+        ],
+        [
+          5,
+          504
+        ],
+        [
+          6,
+          574
+        ],
+        [
+          7,
+          736
+        ],
+        [
+          8,
+          572
+        ],
+        [
+          9,
+          388
+        ],
+        [
+          10,
+          174
+        ],
+        [
+          11,
+          80
+        ],
+        [
+          12,
+          42
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          14,
+          6
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 3402,
+        "length_one": 23616,
+        "length_two": 176732
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1701,
+          "component_sizes": [
+            1701
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              1701
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              1701
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              1701
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              1701
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          1
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 1,
+      "symmetry_fixed_sections": {
+        "identity": 3402,
+        "reverse_endpoints": 30,
+        "exchange_reflection_arms": 0,
+        "both": 0
+      },
+      "section_orbits_after_base_symmetry": 858
+    },
+    {
+      "p": 31,
+      "arm_lengths": [
+        3,
+        3,
+        3
+      ],
+      "relative_reflection_shift": 6,
+      "radius": 1,
+      "section_count": 27,
+      "reconfiguration_edges": 24,
+      "component_count": 7,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 14,
+          "component_sizes": [
+            1,
+            1,
+            6,
+            6
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 13,
+          "component_sizes": [
+            3,
+            3,
+            7
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 1,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 0,
+          "fixed_base_vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            0,
+            3,
+            1,
+            2,
+            30,
+            29,
+            1,
+            2
+          ]
+        },
+        {
+          "size": 6,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 6,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            30,
+            2,
+            3
+          ]
+        },
+        {
+          "size": 6,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 6,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            2,
+            1,
+            1,
+            0,
+            1,
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "size": 1,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 0,
+          "fixed_base_vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            3,
+            0,
+            2,
+            1,
+            2,
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "size": 3,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 2,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            16,
+            18,
+            16,
+            17,
+            15,
+            14,
+            17,
+            18
+          ]
+        },
+        {
+          "size": 7,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 8,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            17,
+            17,
+            16,
+            16,
+            16,
+            15,
+            18,
+            19
+          ]
+        },
+        {
+          "size": 3,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 2,
+          "fixed_base_vertices": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            18,
+            16,
+            17,
+            16,
+            17,
+            16,
+            19,
+            20
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 27,
+        "length_one": 48,
+        "length_two": 108
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 14,
+          "component_sizes": [
+            1,
+            1,
+            6,
+            6
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 13,
+          "component_sizes": [
+            3,
+            3,
+            7
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              14
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              13
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              14
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              13
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 4,
+      "symmetry_fixed_sections": {
+        "identity": 27,
+        "reverse_endpoints": 3,
+        "exchange_reflection_arms": 1,
+        "both": 9
+      },
+      "section_orbits_after_base_symmetry": 10
+    },
+    {
+      "p": 19,
+      "arm_lengths": [
+        2,
+        3,
+        4
+      ],
+      "relative_reflection_shift": 2,
+      "radius": 1,
+      "section_count": 2394,
+      "reconfiguration_edges": 7904,
+      "component_count": 2,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1194,
+          "component_sizes": [
+            1194
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1200,
+          "component_sizes": [
+            1200
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 1194,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 3946,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "size": 1200,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 3958,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            8,
+            9,
+            8,
+            8,
+            9,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          75
+        ],
+        [
+          4,
+          206
+        ],
+        [
+          5,
+          376
+        ],
+        [
+          6,
+          466
+        ],
+        [
+          7,
+          541
+        ],
+        [
+          8,
+          373
+        ],
+        [
+          9,
+          182
+        ],
+        [
+          10,
+          110
+        ],
+        [
+          11,
+          26
+        ],
+        [
+          12,
+          21
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 2394,
+        "length_one": 15808,
+        "length_two": 112512
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 1194,
+          "component_sizes": [
+            1194
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 1200,
+          "component_sizes": [
+            1200
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              1194
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              1200
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 2,
+      "symmetry_fixed_sections": {
+        "identity": 2394,
+        "reverse_endpoints": 18
+      },
+      "section_orbits_after_base_symmetry": 1206
+    },
+    {
+      "p": 19,
+      "arm_lengths": [
+        2,
+        3,
+        4
+      ],
+      "relative_reflection_shift": 7,
+      "radius": 1,
+      "section_count": 9,
+      "reconfiguration_edges": 4,
+      "component_count": 5,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 4,
+          "component_sizes": [
+            2,
+            2
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 5,
+          "component_sizes": [
+            1,
+            1,
+            3
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 2,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 1,
+          "fixed_base_vertices": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            1,
+            2,
+            1,
+            0,
+            18,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "size": 2,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 1,
+          "fixed_base_vertices": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            2,
+            1,
+            1,
+            1,
+            0,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "size": 1,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 0,
+          "fixed_base_vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            10,
+            12,
+            11,
+            9,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "size": 3,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 2,
+          "fixed_base_vertices": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            11,
+            11,
+            10,
+            10,
+            9,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "size": 1,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 0,
+          "fixed_base_vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "representative_section": [
+            12,
+            10,
+            11,
+            11,
+            10,
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 9,
+        "length_one": 8,
+        "length_two": 10
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 4,
+          "component_sizes": [
+            2,
+            2
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 5,
+          "component_sizes": [
+            1,
+            1,
+            3
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              4
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              5
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 3,
+      "symmetry_fixed_sections": {
+        "identity": 9,
+        "reverse_endpoints": 3
+      },
+      "section_orbits_after_base_symmetry": 6
+    },
+    {
+      "p": 19,
+      "arm_lengths": [
+        2,
+        2,
+        2
+      ],
+      "relative_reflection_shift": 3,
+      "radius": 2,
+      "section_count": 1300,
+      "reconfiguration_edges": 3802,
+      "component_count": 2,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 650,
+          "component_sizes": [
+            650
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 650,
+          "component_sizes": [
+            650
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 650,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 1901,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "size": 650,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 1901,
+          "fixed_base_vertices": [],
+          "representative_section": [
+            7,
+            11,
+            9,
+            6,
+            9
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          64
+        ],
+        [
+          4,
+          220
+        ],
+        [
+          5,
+          220
+        ],
+        [
+          6,
+          392
+        ],
+        [
+          7,
+          80
+        ],
+        [
+          8,
+          264
+        ],
+        [
+          10,
+          36
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 1300,
+        "length_one": 7604,
+        "length_two": 48220
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 650,
+          "component_sizes": [
+            650
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 650,
+          "component_sizes": [
+            650
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              650
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              650
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              650
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              650
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          1
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 1,
+      "symmetry_fixed_sections": {
+        "identity": 1300,
+        "reverse_endpoints": 0,
+        "exchange_reflection_arms": 0,
+        "both": 0
+      },
+      "section_orbits_after_base_symmetry": 325
+    },
+    {
+      "p": 19,
+      "arm_lengths": [
+        2,
+        2,
+        2
+      ],
+      "relative_reflection_shift": 8,
+      "radius": 2,
+      "section_count": 25,
+      "reconfiguration_edges": 16,
+      "component_count": 9,
+      "components_by_cohomology": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 13,
+          "component_sizes": [
+            1,
+            1,
+            3,
+            3,
+            5
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 12,
+          "component_sizes": [
+            2,
+            2,
+            4,
+            4
+          ]
+        }
+      ],
+      "components": [
+        {
+          "size": 1,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 0,
+          "fixed_base_vertices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "representative_section": [
+            0,
+            4,
+            2,
+            17,
+            2
+          ]
+        },
+        {
+          "size": 3,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 2,
+          "fixed_base_vertices": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "representative_section": [
+            1,
+            3,
+            1,
+            18,
+            3
+          ]
+        },
+        {
+          "size": 5,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 4,
+          "fixed_base_vertices": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "representative_section": [
+            2,
+            2,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "size": 3,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 2,
+          "fixed_base_vertices": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "representative_section": [
+            3,
+            1,
+            1,
+            1,
+            5
+          ]
+        },
+        {
+          "size": 1,
+          "cohomology_label": [
+            0,
+            0
+          ],
+          "edges": 0,
+          "fixed_base_vertices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "representative_section": [
+            4,
+            0,
+            2,
+            2,
+            6
+          ]
+        },
+        {
+          "size": 2,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 1,
+          "fixed_base_vertices": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "representative_section": [
+            10,
+            13,
+            11,
+            8,
+            12
+          ]
+        },
+        {
+          "size": 4,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 3,
+          "fixed_base_vertices": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "representative_section": [
+            11,
+            12,
+            10,
+            9,
+            13
+          ]
+        },
+        {
+          "size": 4,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 3,
+          "fixed_base_vertices": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "representative_section": [
+            12,
+            11,
+            10,
+            10,
+            14
+          ]
+        },
+        {
+          "size": 2,
+          "cohomology_label": [
+            0,
+            1
+          ],
+          "edges": 1,
+          "fixed_base_vertices": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "representative_section": [
+            13,
+            10,
+            11,
+            11,
+            15
+          ]
+        }
+      ],
+      "degree_histogram": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "changing_histories_from_all_sections": {
+        "length_zero": 25,
+        "length_one": 32,
+        "length_two": 50
+      },
+      "closed_formula_components": [
+        {
+          "label": [
+            0,
+            0
+          ],
+          "total_sections": 13,
+          "component_sizes": [
+            1,
+            1,
+            3,
+            3,
+            5
+          ]
+        },
+        {
+          "label": [
+            0,
+            1
+          ],
+          "total_sections": 12,
+          "component_sizes": [
+            2,
+            2,
+            4,
+            4
+          ]
+        }
+      ],
+      "base_symmetry_maps": [
+        {
+          "name": "reverse_endpoints",
+          "component_map": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              13
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              12
+            ]
+          ]
+        },
+        {
+          "name": "exchange_reflection_arms",
+          "component_map": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "label_map_counts": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              13
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              12
+            ]
+          ]
+        }
+      ],
+      "component_orbits_after_base_symmetry": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "component_orbit_count_after_base_symmetry": 5,
+      "symmetry_fixed_sections": {
+        "identity": 25,
+        "reverse_endpoints": 5,
+        "exchange_reflection_arms": 1,
+        "both": 5
+      },
+      "section_orbits_after_base_symmetry": 9
+    }
+  ],
+  "identity_section_overlap": [
+    {
+      "p": 17,
+      "old_delta": 1,
+      "new_delta": 2,
+      "old_section_count": 3402,
+      "new_section_count": 2430,
+      "common_sections": 2025
+    },
+    {
+      "p": 17,
+      "old_delta": 2,
+      "new_delta": 3,
+      "old_section_count": 2430,
+      "new_section_count": 1350,
+      "common_sections": 1215
+    },
+    {
+      "p": 17,
+      "old_delta": 3,
+      "new_delta": 4,
+      "old_section_count": 1350,
+      "new_section_count": 567,
+      "common_sections": 540
+    },
+    {
+      "p": 17,
+      "old_delta": 4,
+      "new_delta": 5,
+      "old_section_count": 567,
+      "new_section_count": 162,
+      "common_sections": 162
+    },
+    {
+      "p": 17,
+      "old_delta": 5,
+      "new_delta": 6,
+      "old_section_count": 162,
+      "new_section_count": 27,
+      "common_sections": 27
+    }
+  ]
+}

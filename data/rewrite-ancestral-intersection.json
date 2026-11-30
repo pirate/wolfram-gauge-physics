@@ -1,0 +1,291 @@
+{
+  "scope": "Exact checks of the dual-edge intersection formula; the all-size bound is proved in the note.",
+  "unique_states_examined": 602,
+  "state_histogram": [
+    {
+      "genus": 1,
+      "flat_lines": 1,
+      "protected_lines": 1,
+      "states": 8
+    },
+    {
+      "genus": 1,
+      "flat_lines": 2,
+      "protected_lines": 0,
+      "states": 1
+    },
+    {
+      "genus": 1,
+      "flat_lines": 2,
+      "protected_lines": 1,
+      "states": 8
+    },
+    {
+      "genus": 1,
+      "flat_lines": 2,
+      "protected_lines": 2,
+      "states": 5
+    },
+    {
+      "genus": 1,
+      "flat_lines": 3,
+      "protected_lines": 1,
+      "states": 50
+    },
+    {
+      "genus": 1,
+      "flat_lines": 3,
+      "protected_lines": 2,
+      "states": 221
+    },
+    {
+      "genus": 1,
+      "flat_lines": 3,
+      "protected_lines": 3,
+      "states": 305
+    },
+    {
+      "genus": 2,
+      "flat_lines": 4,
+      "protected_lines": 0,
+      "states": 1
+    },
+    {
+      "genus": 2,
+      "flat_lines": 9,
+      "protected_lines": 4,
+      "states": 1
+    },
+    {
+      "genus": 3,
+      "flat_lines": 6,
+      "protected_lines": 0,
+      "states": 1
+    },
+    {
+      "genus": 3,
+      "flat_lines": 15,
+      "protected_lines": 6,
+      "states": 1
+    }
+  ],
+  "dual_pairing_histogram": {
+    "0": 8542,
+    "1": 2044,
+    "-1": 2640
+  },
+  "growth_from_two_direction_state": {
+    "raw_event_count": 196,
+    "protected_line_counts": {
+      "2": 185,
+      "3": 11
+    }
+  },
+  "three_direction_witness": {
+    "source": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        2
+      ]
+    ],
+    "occurrence": 2,
+    "rule_index": 26,
+    "rhs": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        4,
+        1,
+        3
+      ],
+      [
+        4,
+        5,
+        5
+      ]
+    ],
+    "target_certificate": {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          3,
+          6,
+          5
+        ],
+        [
+          7,
+          4,
+          6
+        ],
+        [
+          7,
+          8,
+          8
+        ]
+      ],
+      "genus": 1,
+      "flat_edges": [
+        {
+          "atom": 0,
+          "face": 0,
+          "covector": [
+            0,
+            0
+          ],
+          "protected": true
+        },
+        {
+          "atom": 2,
+          "face": 0,
+          "covector": [
+            1,
+            -1
+          ],
+          "protected": true
+        },
+        {
+          "atom": 3,
+          "face": 0,
+          "covector": [
+            -1,
+            1
+          ],
+          "protected": false
+        },
+        {
+          "atom": 4,
+          "face": 0,
+          "covector": [
+            0,
+            -1
+          ],
+          "protected": false
+        },
+        {
+          "atom": 5,
+          "face": 0,
+          "covector": [
+            1,
+            0
+          ],
+          "protected": true
+        },
+        {
+          "atom": 6,
+          "face": 0,
+          "covector": [
+            0,
+            1
+          ],
+          "protected": true
+        },
+        {
+          "atom": 7,
+          "face": 0,
+          "covector": [
+            0,
+            0
+          ],
+          "protected": true
+        }
+      ],
+      "flat_line_count": 3,
+      "protected_line_count": 3,
+      "protected_lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "dual_pairing_histogram": {
+        "0": 13,
+        "1": 3,
+        "-1": 5
+      }
+    },
+    "forward_capped_transport": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "pulled_back_protected_lines": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "growth_from_three_direction_witness": {
+    "raw_event_count": 294,
+    "protected_line_counts": {
+      "3": 294
+    },
+    "all_flat_lines_pull_back_to_same_three": true
+  },
+  "universal_genus_one_comparison_bound": "|M[1,0]| <= 1 in the seed basis with ancestral covector (0,1)",
+  "excluded_matrix_at_every_transparent_growth_depth": [
+    [
+      2,
+      -3
+    ],
+    [
+      -3,
+      5
+    ]
+  ],
+  "exclusion_scope": "The displayed matrix is K squared. It cannot compare two seed histories to one endpoint under transparent growth and reassociation."
+}

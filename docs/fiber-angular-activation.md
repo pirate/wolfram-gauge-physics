@@ -173,6 +173,12 @@ activity, rather than merely visit them transiently. The two-point
 flat-edge count determines an instantaneous rate, not a closed evolution
 law: it does not replace the full joint constraints.
 
+The [released-activation follow-up](fiber-released-activation.md) follows
+these planes with all channels free to evolve, and proves the
+volume-independent activity bound $\lambda\le228r$. The bound excludes
+extensive reaction activity at subextensive inherited rank but does not
+exclude persistent localized objects.
+
 Apparatus and observations:
 [rank-three census](../tools/fiber_three_constraints.py),
 [complete census](../data/fiber-three-constraints.json),

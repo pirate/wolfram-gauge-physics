@@ -1,0 +1,703 @@
+{
+  "scope": "Exact outside-neighborhood intervention with equal zero immediate hazard. Chosen by exhaustive finite algebra, not by sampled future outcomes.",
+  "source_canonical_state_index": 94,
+  "target_canonical_state_index": 106,
+  "intervention": [
+    "parent_parent",
+    2,
+    3,
+    0
+  ],
+  "unchanged_core_vertices": [
+    0
+  ],
+  "unchanged_core_and_neighbor_vertices": [
+    0,
+    1
+  ],
+  "both_initial_hazards": 0,
+  "mean_lifetime_increase": "3420/8027",
+  "conditions": [
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "mean_remaining_lifetime": "24549/8027",
+      "survival_taylor_coefficients_through_order_5": [
+        "1",
+        "0",
+        "-1",
+        "7/3",
+        "-97/24",
+        "677/120"
+      ],
+      "shortest_escape": {
+        "minimum_event_count": 2,
+        "raw_shortest_history_count": 2,
+        "histories": [
+          [
+            {
+              "event": [
+                "neutral",
+                2,
+                1,
+                1
+              ],
+              "fresh_atom": 6,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  6,
+                  1,
+                  5
+                ],
+                [
+                  4,
+                  3,
+                  6
+                ],
+                [
+                  4,
+                  3,
+                  5
+                ]
+              ]
+            },
+            {
+              "event": [
+                "child_child",
+                0,
+                1,
+                1
+              ],
+              "fresh_atom": 7,
+              "target": [
+                [
+                  0,
+                  5,
+                  7
+                ],
+                [
+                  6,
+                  0,
+                  7
+                ],
+                [
+                  4,
+                  3,
+                  6
+                ],
+                [
+                  4,
+                  3,
+                  5
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "event": [
+                "child_child",
+                1,
+                3,
+                1
+              ],
+              "fresh_atom": 6,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  5,
+                  6
+                ],
+                [
+                  4,
+                  2,
+                  5
+                ],
+                [
+                  4,
+                  1,
+                  6
+                ]
+              ]
+            },
+            {
+              "event": [
+                "child_child",
+                0,
+                3,
+                1
+              ],
+              "fresh_atom": 7,
+              "target": [
+                [
+                  0,
+                  6,
+                  7
+                ],
+                [
+                  2,
+                  5,
+                  6
+                ],
+                [
+                  4,
+                  2,
+                  5
+                ],
+                [
+                  4,
+                  0,
+                  7
+                ]
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          6,
+          5,
+          3
+        ],
+        [
+          6,
+          5,
+          2
+        ]
+      ],
+      "mean_remaining_lifetime": "27969/8027",
+      "survival_taylor_coefficients_through_order_5": [
+        "1",
+        "0",
+        "0",
+        "-5/6",
+        "47/24",
+        "-44/15"
+      ],
+      "shortest_escape": {
+        "minimum_event_count": 3,
+        "raw_shortest_history_count": 5,
+        "histories": [
+          [
+            {
+              "event": [
+                "neutral",
+                3,
+                1,
+                2
+              ],
+              "fresh_atom": 7,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  7,
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  7,
+                  1
+                ]
+              ]
+            },
+            {
+              "event": [
+                "parent_parent",
+                2,
+                3,
+                0
+              ],
+              "fresh_atom": 8,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  7,
+                  5,
+                  3
+                ],
+                [
+                  8,
+                  3,
+                  7
+                ],
+                [
+                  8,
+                  1,
+                  5
+                ]
+              ]
+            },
+            {
+              "event": [
+                "child_child",
+                0,
+                3,
+                1
+              ],
+              "fresh_atom": 9,
+              "target": [
+                [
+                  0,
+                  5,
+                  9
+                ],
+                [
+                  7,
+                  5,
+                  3
+                ],
+                [
+                  8,
+                  3,
+                  7
+                ],
+                [
+                  8,
+                  0,
+                  9
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "event": [
+                "parent_parent",
+                2,
+                3,
+                0
+              ],
+              "fresh_atom": 7,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  3,
+                  5
+                ],
+                [
+                  7,
+                  2,
+                  5
+                ]
+              ]
+            },
+            {
+              "event": [
+                "neutral",
+                3,
+                1,
+                1
+              ],
+              "fresh_atom": 8,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1,
+                  5
+                ],
+                [
+                  7,
+                  3,
+                  5
+                ],
+                [
+                  7,
+                  3,
+                  8
+                ]
+              ]
+            },
+            {
+              "event": [
+                "child_child",
+                0,
+                1,
+                1
+              ],
+              "fresh_atom": 9,
+              "target": [
+                [
+                  0,
+                  5,
+                  9
+                ],
+                [
+                  8,
+                  0,
+                  9
+                ],
+                [
+                  7,
+                  3,
+                  5
+                ],
+                [
+                  7,
+                  3,
+                  8
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "event": [
+                "parent_parent",
+                2,
+                3,
+                0
+              ],
+              "fresh_atom": 7,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  3,
+                  5
+                ],
+                [
+                  7,
+                  2,
+                  5
+                ]
+              ]
+            },
+            {
+              "event": [
+                "child_child",
+                1,
+                2,
+                1
+              ],
+              "fresh_atom": 8,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  5,
+                  8
+                ],
+                [
+                  7,
+                  1,
+                  8
+                ],
+                [
+                  7,
+                  2,
+                  5
+                ]
+              ]
+            },
+            {
+              "event": [
+                "child_child",
+                0,
+                2,
+                1
+              ],
+              "fresh_atom": 9,
+              "target": [
+                [
+                  0,
+                  8,
+                  9
+                ],
+                [
+                  2,
+                  5,
+                  8
+                ],
+                [
+                  7,
+                  0,
+                  9
+                ],
+                [
+                  7,
+                  2,
+                  5
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "event": [
+                "child_child",
+                2,
+                3,
+                1
+              ],
+              "fresh_atom": 7,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  3,
+                  1
+                ],
+                [
+                  6,
+                  2,
+                  7
+                ],
+                [
+                  6,
+                  3,
+                  7
+                ]
+              ]
+            },
+            {
+              "event": [
+                "neutral",
+                2,
+                1,
+                1
+              ],
+              "fresh_atom": 8,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1,
+                  7
+                ],
+                [
+                  6,
+                  3,
+                  8
+                ],
+                [
+                  6,
+                  3,
+                  7
+                ]
+              ]
+            },
+            {
+              "event": [
+                "child_child",
+                0,
+                1,
+                1
+              ],
+              "fresh_atom": 9,
+              "target": [
+                [
+                  0,
+                  7,
+                  9
+                ],
+                [
+                  8,
+                  0,
+                  9
+                ],
+                [
+                  6,
+                  3,
+                  8
+                ],
+                [
+                  6,
+                  3,
+                  7
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "event": [
+                "child_child",
+                2,
+                3,
+                1
+              ],
+              "fresh_atom": 7,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  3,
+                  1
+                ],
+                [
+                  6,
+                  2,
+                  7
+                ],
+                [
+                  6,
+                  3,
+                  7
+                ]
+              ]
+            },
+            {
+              "event": [
+                "child_child",
+                1,
+                3,
+                1
+              ],
+              "fresh_atom": 8,
+              "target": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  7,
+                  8
+                ],
+                [
+                  6,
+                  2,
+                  7
+                ],
+                [
+                  6,
+                  1,
+                  8
+                ]
+              ]
+            },
+            {
+              "event": [
+                "child_child",
+                0,
+                3,
+                1
+              ],
+              "fresh_atom": 9,
+              "target": [
+                [
+                  0,
+                  8,
+                  9
+                ],
+                [
+                  2,
+                  7,
+                  8
+                ],
+                [
+                  6,
+                  2,
+                  7
+                ],
+                [
+                  6,
+                  0,
+                  9
+                ]
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,573 @@
+{
+  "direct_group_counts": [
+    {
+      "p": 3,
+      "faces": 4,
+      "k": 0,
+      "ordered_class_field_canonical_count": 960
+    },
+    {
+      "p": 3,
+      "faces": 4,
+      "k": 1,
+      "ordered_class_field_canonical_count": 216
+    },
+    {
+      "p": 3,
+      "faces": 6,
+      "k": 0,
+      "ordered_class_field_canonical_count": 8736
+    },
+    {
+      "p": 3,
+      "faces": 6,
+      "k": 1,
+      "ordered_class_field_canonical_count": 1944
+    },
+    {
+      "p": 3,
+      "faces": 6,
+      "k": 2,
+      "ordered_class_field_canonical_count": 432
+    },
+    {
+      "p": 5,
+      "faces": 4,
+      "k": 0,
+      "ordered_class_field_canonical_count": 12480
+    },
+    {
+      "p": 5,
+      "faces": 4,
+      "k": 1,
+      "ordered_class_field_canonical_count": 2000
+    },
+    {
+      "p": 5,
+      "faces": 6,
+      "k": 0,
+      "ordered_class_field_canonical_count": 312480
+    },
+    {
+      "p": 5,
+      "faces": 6,
+      "k": 1,
+      "ordered_class_field_canonical_count": 50000
+    },
+    {
+      "p": 5,
+      "faces": 6,
+      "k": 2,
+      "ordered_class_field_canonical_count": 8000
+    },
+    {
+      "p": 7,
+      "faces": 4,
+      "k": 0,
+      "ordered_class_field_canonical_count": 67200
+    },
+    {
+      "p": 7,
+      "faces": 4,
+      "k": 1,
+      "ordered_class_field_canonical_count": 8232
+    },
+    {
+      "p": 7,
+      "faces": 6,
+      "k": 0,
+      "ordered_class_field_canonical_count": 3294144
+    },
+    {
+      "p": 7,
+      "faces": 6,
+      "k": 1,
+      "ordered_class_field_canonical_count": 403368
+    },
+    {
+      "p": 7,
+      "faces": 6,
+      "k": 2,
+      "ordered_class_field_canonical_count": 49392
+    },
+    {
+      "p": 11,
+      "faces": 4,
+      "k": 0,
+      "ordered_class_field_canonical_count": 644160
+    },
+    {
+      "p": 11,
+      "faces": 4,
+      "k": 1,
+      "ordered_class_field_canonical_count": 53240
+    },
+    {
+      "p": 11,
+      "faces": 6,
+      "k": 0,
+      "ordered_class_field_canonical_count": 77948640
+    },
+    {
+      "p": 11,
+      "faces": 6,
+      "k": 1,
+      "ordered_class_field_canonical_count": 6442040
+    },
+    {
+      "p": 11,
+      "faces": 6,
+      "k": 2,
+      "ordered_class_field_canonical_count": 532400
+    }
+  ],
+  "dilute_limit": [
+    {
+      "faces": 32,
+      "p": 1031,
+      "target_zeta": 1,
+      "actual_F_squared_over_p": 0.9932104752667313,
+      "finite_mean": 0.6504182225557305,
+      "limiting_mean": 0.6977746579640083,
+      "population_TV_distance": 0.021894798489285706
+    },
+    {
+      "faces": 128,
+      "p": 16411,
+      "target_zeta": 1,
+      "actual_F_squared_over_p": 0.9983547620498446,
+      "finite_mean": 0.6854823661092756,
+      "limiting_mean": 0.6977746579640083,
+      "population_TV_distance": 0.005704027033785401
+    },
+    {
+      "faces": 512,
+      "p": 262147,
+      "target_zeta": 1,
+      "actual_F_squared_over_p": 0.9999885560391689,
+      "finite_mean": 0.6948740161203065,
+      "limiting_mean": 0.6977746579640083,
+      "population_TV_distance": 0.001372381757972367
+    },
+    {
+      "faces": 32,
+      "p": 257,
+      "target_zeta": 4,
+      "actual_F_squared_over_p": 3.9844357976653697,
+      "finite_mean": 1.5267751485171757,
+      "limiting_mean": 1.7270452220491008,
+      "population_TV_distance": 0.07729179927671143
+    },
+    {
+      "faces": 128,
+      "p": 4099,
+      "target_zeta": 4,
+      "actual_F_squared_over_p": 3.9970724566967553,
+      "finite_mean": 1.6732129448695765,
+      "limiting_mean": 1.7270452220491008,
+      "population_TV_distance": 0.019358793717620355
+    },
+    {
+      "faces": 512,
+      "p": 65537,
+      "target_zeta": 4,
+      "actual_F_squared_over_p": 3.9999389657750584,
+      "finite_mean": 1.7134825966730616,
+      "limiting_mean": 1.7270452220491008,
+      "population_TV_distance": 0.004889850172254431
+    },
+    {
+      "faces": 32,
+      "p": 67,
+      "target_zeta": 16,
+      "actual_F_squared_over_p": 15.283582089552239,
+      "finite_mean": 2.912409102951309,
+      "limiting_mean": 3.740941974117753,
+      "population_TV_distance": 0.25869654645102697
+    },
+    {
+      "faces": 128,
+      "p": 1031,
+      "target_zeta": 16,
+      "actual_F_squared_over_p": 15.891367604267701,
+      "finite_mean": 3.506535530861098,
+      "limiting_mean": 3.740941974117753,
+      "population_TV_distance": 0.06591224661202555
+    },
+    {
+      "faces": 512,
+      "p": 16411,
+      "target_zeta": 16,
+      "actual_F_squared_over_p": 15.973676192797514,
+      "finite_mean": 3.6799383594934163,
+      "limiting_mean": 3.740941974117753,
+      "population_TV_distance": 0.016467220164788843
+    }
+  ],
+  "stationary_flux": [
+    {
+      "faces": 32,
+      "p": 67,
+      "mean_forward_rate": 18.57051654941017,
+      "mean_backward_rate": 18.57051654941017,
+      "mean_total_rate": 37.14103309882034,
+      "normalized_count_autocorrelation_integral_lower_bound": 0.06902103486763991,
+      "finite_density": 0.09101278446722841,
+      "limiting_density": 0.09758830132795487,
+      "finite_variance_over_F": 0.04005488344584135,
+      "limiting_variance_over_F": 0.03927067410790172
+    },
+    {
+      "faces": 32,
+      "p": 257,
+      "mean_forward_rate": 6.622545206560158,
+      "mean_backward_rate": 6.622545206560158,
+      "mean_total_rate": 13.245090413120316,
+      "normalized_count_autocorrelation_integral_lower_bound": 0.12337316978671721,
+      "finite_density": 0.04771172339116174,
+      "limiting_density": 0.05536332179930796,
+      "finite_variance_over_F": 0.02553263731841114,
+      "limiting_variance_over_F": 0.024616563499000252
+    },
+    {
+      "faces": 128,
+      "p": 67,
+      "mean_forward_rate": 71.48439766457912,
+      "mean_backward_rate": 71.48439766457912,
+      "mean_total_rate": 142.96879532915824,
+      "normalized_count_autocorrelation_integral_lower_bound": 0.07060777229668029,
+      "finite_density": 0.09600018243116137,
+      "limiting_density": 0.09758830132795487,
+      "finite_variance_over_F": 0.03943245369582771,
+      "limiting_variance_over_F": 0.03927067410790172
+    },
+    {
+      "faces": 128,
+      "p": 257,
+      "mean_forward_rate": 25.42368273892622,
+      "mean_backward_rate": 25.42368273892622,
+      "mean_total_rate": 50.84736547785244,
+      "normalized_count_autocorrelation_integral_lower_bound": 0.12450867939843246,
+      "finite_density": 0.053593820872643375,
+      "limiting_density": 0.05536332179930796,
+      "finite_variance_over_F": 0.02473022783803458,
+      "limiting_variance_over_F": 0.024616563499000252
+    },
+    {
+      "faces": 512,
+      "p": 67,
+      "mean_forward_rate": 283.38443986841895,
+      "mean_backward_rate": 283.38443986841895,
+      "mean_total_rate": 566.7688797368379,
+      "normalized_count_autocorrelation_integral_lower_bound": 0.07102181068981112,
+      "finite_density": 0.09719433097669222,
+      "limiting_density": 0.09758830132795487,
+      "finite_variance_over_F": 0.03930952351713479,
+      "limiting_variance_over_F": 0.03927067410790172
+    },
+    {
+      "faces": 512,
+      "p": 257,
+      "mean_forward_rate": 100.77712094922984,
+      "mean_backward_rate": 100.77712094922984,
+      "mean_total_rate": 201.55424189845968,
+      "normalized_count_autocorrelation_integral_lower_bound": 0.1251920507486399,
+      "finite_density": 0.05492716263053111,
+      "limiting_density": 0.05536332179930796,
+      "finite_variance_over_F": 0.02464159070347227,
+      "limiting_variance_over_F": 0.024616563499000252
+    }
+  ],
+  "spatial_observations": [
+    {
+      "side": 4,
+      "faces": 32,
+      "p": 67,
+      "trials": 32,
+      "initial_condition": "Saved rank-four distance-two activator; extra initial local equalities excluded",
+      "clean_background": true,
+      "late_mean_k": 2.895833333333333,
+      "late_mean_k_SE": 0.12381833944450919,
+      "reference_mean_k": 2.912409102951309,
+      "late_EZ_contact_ratio": {
+        "estimate": 1.0355133614627285,
+        "trial_SE": 0.1078112839992619
+      },
+      "late_like_contact_ratio": {
+        "estimate": 1.2492537313432837,
+        "trial_SE": 0.12789884960680384
+      },
+      "late_charge_mode_ratio": {
+        "estimate": 1.0082434052757796,
+        "trial_SE": 0.053258447383151566
+      },
+      "early_late_reaction_center_overlap_ratio": {
+        "estimate": 1.000613237596823,
+        "trial_SE": 0.005048213193459687
+      },
+      "mean_total_reactions": 1179.71875,
+      "proposals": 1670373
+    },
+    {
+      "side": 4,
+      "faces": 32,
+      "p": 257,
+      "trials": 32,
+      "initial_condition": "Saved rank-four distance-two activator; extra initial local equalities excluded",
+      "clean_background": true,
+      "late_mean_k": 1.5416666666666667,
+      "late_mean_k_SE": 0.09786017015735159,
+      "reference_mean_k": 1.5267751485171757,
+      "late_EZ_contact_ratio": {
+        "estimate": 1.258547008547009,
+        "trial_SE": 0.2091654708962845
+      },
+      "late_like_contact_ratio": {
+        "estimate": 0.945121951219512,
+        "trial_SE": 0.21794171522439454
+      },
+      "late_charge_mode_ratio": {
+        "estimate": 0.8902027027027026,
+        "trial_SE": 0.043469936319854484
+      },
+      "early_late_reaction_center_overlap_ratio": {
+        "estimate": 1.002421001663123,
+        "trial_SE": 0.01741369449279321
+      },
+      "mean_total_reactions": 427.28125,
+      "proposals": 1670373
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "p": 67,
+      "trials": 32,
+      "initial_condition": "Saved rank-four distance-two activator; extra initial local equalities excluded",
+      "clean_background": true,
+      "late_mean_k": 12.552083333333334,
+      "late_mean_k_SE": 0.22078863160876339,
+      "reference_mean_k": 12.288023351188656,
+      "late_EZ_contact_ratio": {
+        "estimate": 1.02109731781051,
+        "trial_SE": 0.03600882463779031
+      },
+      "late_like_contact_ratio": {
+        "estimate": 0.9474968623622927,
+        "trial_SE": 0.06094257734854674
+      },
+      "late_charge_mode_ratio": {
+        "estimate": 1.0565082266382075,
+        "trial_SE": 0.05489290740558155
+      },
+      "early_late_reaction_center_overlap_ratio": {
+        "estimate": 0.9983427529976688,
+        "trial_SE": 0.0028436135014700452
+      },
+      "mean_total_reactions": 4566.40625,
+      "proposals": 6680202
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "p": 257,
+      "trials": 32,
+      "initial_condition": "Saved rank-four distance-two activator; extra initial local equalities excluded",
+      "clean_background": true,
+      "late_mean_k": 6.9375,
+      "late_mean_k_SE": 0.2311134320172269,
+      "reference_mean_k": 6.860009071698352,
+      "late_EZ_contact_ratio": {
+        "estimate": 1.0909767316017314,
+        "trial_SE": 0.06297346852689188
+      },
+      "late_like_contact_ratio": {
+        "estimate": 1.0727358047864852,
+        "trial_SE": 0.08985664785978811
+      },
+      "late_charge_mode_ratio": {
+        "estimate": 0.9881441940995142,
+        "trial_SE": 0.04030092553130518
+      },
+      "early_late_reaction_center_overlap_ratio": {
+        "estimate": 0.9981092774157461,
+        "trial_SE": 0.008798801356889114
+      },
+      "mean_total_reactions": 1622.875,
+      "proposals": 6680202
+    },
+    {
+      "side": 4,
+      "faces": 32,
+      "p": 67,
+      "trials": 32,
+      "initial_condition": "Uniform seeded affine plane conditional only on the intended rotation being nonidentity",
+      "clean_background": false,
+      "late_mean_k": 3.041666666666667,
+      "late_mean_k_SE": 0.12136285532373466,
+      "reference_mean_k": 2.912409102951309,
+      "late_EZ_contact_ratio": {
+        "estimate": 1.0696614583333333,
+        "trial_SE": 0.1087032943778977
+      },
+      "late_like_contact_ratio": {
+        "estimate": 1.0305100182149363,
+        "trial_SE": 0.12217397937010689
+      },
+      "late_charge_mode_ratio": {
+        "estimate": 1.0306792237442923,
+        "trial_SE": 0.049028941273832456
+      },
+      "early_late_reaction_center_overlap_ratio": {
+        "estimate": 0.9935258298691911,
+        "trial_SE": 0.0056373937152388994
+      },
+      "mean_total_reactions": 1181.9375,
+      "proposals": 1670373
+    },
+    {
+      "side": 4,
+      "faces": 32,
+      "p": 257,
+      "trials": 32,
+      "initial_condition": "Uniform seeded affine plane conditional only on the intended rotation being nonidentity",
+      "clean_background": false,
+      "late_mean_k": 1.6354166666666667,
+      "late_mean_k_SE": 0.11136109591233241,
+      "reference_mean_k": 1.5267751485171757,
+      "late_EZ_contact_ratio": {
+        "estimate": 1.2659069325735994,
+        "trial_SE": 0.18775891335097272
+      },
+      "late_like_contact_ratio": {
+        "estimate": 0.7989690721649485,
+        "trial_SE": 0.13151445820246696
+      },
+      "late_charge_mode_ratio": {
+        "estimate": 0.85973991507431,
+        "trial_SE": 0.04298490386387332
+      },
+      "early_late_reaction_center_overlap_ratio": {
+        "estimate": 0.9992552763857089,
+        "trial_SE": 0.017297959092430735
+      },
+      "mean_total_reactions": 435.375,
+      "proposals": 1670373
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "p": 67,
+      "trials": 32,
+      "initial_condition": "Uniform seeded affine plane conditional only on the intended rotation being nonidentity",
+      "clean_background": false,
+      "late_mean_k": 12.125,
+      "late_mean_k_SE": 0.19152636285966196,
+      "reference_mean_k": 12.288023351188656,
+      "late_EZ_contact_ratio": {
+        "estimate": 1.0062698084607966,
+        "trial_SE": 0.05248063811638114
+      },
+      "late_like_contact_ratio": {
+        "estimate": 0.998876404494382,
+        "trial_SE": 0.0464790046969269
+      },
+      "late_charge_mode_ratio": {
+        "estimate": 1.0963634236036814,
+        "trial_SE": 0.05766263929578195
+      },
+      "early_late_reaction_center_overlap_ratio": {
+        "estimate": 0.9980696212078662,
+        "trial_SE": 0.0028841240206693227
+      },
+      "mean_total_reactions": 4597.75,
+      "proposals": 6680202
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "p": 257,
+      "trials": 32,
+      "initial_condition": "Uniform seeded affine plane conditional only on the intended rotation being nonidentity",
+      "clean_background": false,
+      "late_mean_k": 6.760416666666666,
+      "late_mean_k_SE": 0.1727611361685576,
+      "reference_mean_k": 6.860009071698352,
+      "late_EZ_contact_ratio": {
+        "estimate": 0.8776091757498039,
+        "trial_SE": 0.06750232720082311
+      },
+      "late_like_contact_ratio": {
+        "estimate": 0.9349048800661703,
+        "trial_SE": 0.09232075363654166
+      },
+      "late_charge_mode_ratio": {
+        "estimate": 1.0184030866933296,
+        "trial_SE": 0.05074422507733907
+      },
+      "early_late_reaction_center_overlap_ratio": {
+        "estimate": 1.0025128469299294,
+        "trial_SE": 0.008640558553436853
+      },
+      "mean_total_reactions": 1611.78125,
+      "proposals": 6680202
+    },
+    {
+      "side": 16,
+      "faces": 512,
+      "p": 67,
+      "trials": 32,
+      "initial_condition": "Uniform seeded affine plane conditional only on the intended rotation being nonidentity",
+      "clean_background": false,
+      "late_mean_k": 48.958333333333336,
+      "late_mean_k_SE": 0.42141115978507004,
+      "reference_mean_k": 49.76349746006642,
+      "late_EZ_contact_ratio": {
+        "estimate": 1.0233870457590761,
+        "trial_SE": 0.01996288047326735
+      },
+      "late_like_contact_ratio": {
+        "estimate": 0.9980703082810922,
+        "trial_SE": 0.023311374852343875
+      },
+      "late_charge_mode_ratio": {
+        "estimate": 0.9365717747987822,
+        "trial_SE": 0.044245907818802846
+      },
+      "early_late_reaction_center_overlap_ratio": {
+        "estimate": 1.0005534342579918,
+        "trial_SE": 0.0014725127939049737
+      },
+      "mean_total_reactions": 17986.875,
+      "proposals": 26733137
+    },
+    {
+      "side": 16,
+      "faces": 512,
+      "p": 257,
+      "trials": 32,
+      "initial_condition": "Uniform seeded affine plane conditional only on the intended rotation being nonidentity",
+      "clean_background": false,
+      "late_mean_k": 28.729166666666664,
+      "late_mean_k_SE": 0.4239781886846147,
+      "reference_mean_k": 28.122707266831927,
+      "late_EZ_contact_ratio": {
+        "estimate": 1.061102579345421,
+        "trial_SE": 0.049214240504781244
+      },
+      "late_like_contact_ratio": {
+        "estimate": 1.050577454072953,
+        "trial_SE": 0.044073470492011387
+      },
+      "late_charge_mode_ratio": {
+        "estimate": 0.9814147150213458,
+        "trial_SE": 0.052956416020456906
+      },
+      "early_late_reaction_center_overlap_ratio": {
+        "estimate": 1.0012870555095383,
+        "trial_SE": 0.005889080578085661
+      },
+      "mean_total_reactions": 6390.0,
+      "proposals": 26733137
+    }
+  ]
+}

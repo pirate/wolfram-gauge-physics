@@ -1,0 +1,2525 @@
+{
+  "scope": "Neutral-graph homology pushforward under actual transparent growth, not capped ribbon homology or quantum amplitudes.",
+  "records": [
+    {
+      "catalogue_index": 0,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 1,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 2,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 3,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 4,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 5,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 6,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            2,
+            1,
+            0
+          ],
+          "replacement_core_length": 3
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 9,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            2,
+            1,
+            0
+          ],
+          "replacement_core_length": 3
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 10,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 11,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 12,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 14,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 15,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [
+        [
+          1,
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 17,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 18,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 19,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 20,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            2
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 23,
+      "rule": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [
+        [
+          1,
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 72,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 73,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 74,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 75,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 76,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 77,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 78,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            2,
+            1,
+            0
+          ],
+          "replacement_core_length": 3
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 81,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            2,
+            1,
+            0
+          ],
+          "replacement_core_length": 3
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 82,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            1
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 83,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 84,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 86,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            1
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 87,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [
+        [
+          1,
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 89,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            1
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 90,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 91,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 92,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            2
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 95,
+      "rule": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            1,
+            2
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            0
+          ],
+          "replacement_core_length": 1
+        }
+      },
+      "new_internal_cycles": [
+        [
+          1,
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 96,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 97,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 98,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 100,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            2,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 101,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            2,
+            1,
+            0
+          ],
+          "replacement_core_length": 3
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 120,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            2,
+            1,
+            0
+          ],
+          "replacement_core_length": 3
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            2,
+            1,
+            0
+          ],
+          "replacement_core_length": 3
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 122,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            2,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            2,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 124,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 125,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [
+        [
+          2
+        ]
+      ],
+      "internal_cycle_count": 1
+    },
+    {
+      "catalogue_index": 132,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            2,
+            1,
+            0
+          ],
+          "replacement_core_length": 3
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            2,
+            1,
+            0
+          ],
+          "replacement_core_length": 3
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 137,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": true,
+          "vertices": [
+            2,
+            1,
+            0
+          ],
+          "replacement_core_length": 3
+        },
+        "2": {
+          "survives": true,
+          "vertices": [
+            1,
+            0
+          ],
+          "replacement_core_length": 2
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 141,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            1
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    },
+    {
+      "catalogue_index": 149,
+      "rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "throughgoing_core": {
+        "1": {
+          "survives": false,
+          "visited_vertices": [
+            2
+          ],
+          "replacement_core_length": 0
+        },
+        "2": {
+          "survives": false,
+          "visited_vertices": [
+            1
+          ],
+          "replacement_core_length": 0
+        }
+      },
+      "new_internal_cycles": [],
+      "internal_cycle_count": 0
+    }
+  ],
+  "replacement_length_counts": {
+    "1": {
+      "1": 18,
+      "2": 14,
+      "3": 5,
+      "0": 12
+    },
+    "2": {
+      "2": 14,
+      "3": 5,
+      "0": 12,
+      "1": 18
+    }
+  },
+  "internal_cycle_counts": {
+    "0": 25,
+    "1": 24
+  },
+  "loss_probability_by_inlet": {
+    "1": "12/49",
+    "2": "12/49"
+  },
+  "mean_new_internal_cycles": "24/49",
+  "contextual_calculation": {
+    "scope": "Finite contextual calculations supporting the local all-size proof, including repeated boundary atoms at self-loops.",
+    "source_states": [
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          6,
+          1,
+          2
+        ],
+        [
+          6,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      [
+        [
+          0,
+          32,
+          31
+        ],
+        [
+          1,
+          31,
+          13
+        ],
+        [
+          4,
+          6,
+          39
+        ],
+        [
+          5,
+          5,
+          4
+        ],
+        [
+          7,
+          52,
+          6
+        ],
+        [
+          8,
+          36,
+          51
+        ],
+        [
+          11,
+          32,
+          38
+        ],
+        [
+          38,
+          7,
+          0
+        ],
+        [
+          14,
+          13,
+          11
+        ],
+        [
+          14,
+          15,
+          15
+        ],
+        [
+          17,
+          37,
+          33
+        ],
+        [
+          17,
+          18,
+          23
+        ],
+        [
+          26,
+          21,
+          8
+        ],
+        [
+          21,
+          26,
+          19
+        ],
+        [
+          23,
+          45,
+          18
+        ],
+        [
+          25,
+          24,
+          25
+        ],
+        [
+          37,
+          30,
+          28
+        ],
+        [
+          28,
+          19,
+          29
+        ],
+        [
+          33,
+          34,
+          29
+        ],
+        [
+          35,
+          34,
+          35
+        ],
+        [
+          39,
+          40,
+          1
+        ],
+        [
+          40,
+          41,
+          41
+        ],
+        [
+          51,
+          43,
+          30
+        ],
+        [
+          44,
+          44,
+          43
+        ],
+        [
+          45,
+          48,
+          49
+        ],
+        [
+          46,
+          47,
+          47
+        ],
+        [
+          48,
+          50,
+          50
+        ],
+        [
+          49,
+          46,
+          24
+        ],
+        [
+          52,
+          53,
+          54
+        ],
+        [
+          54,
+          53,
+          55
+        ],
+        [
+          56,
+          36,
+          57
+        ],
+        [
+          57,
+          55,
+          56
+        ]
+      ]
+    ],
+    "case_counts": {
+      "core_vertex": 784,
+      "off_core_vertex": 1274
+    },
+    "total_cases": 2058
+  },
+  "topology_witness": {
+    "catalogue_index": 83,
+    "source": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "target": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        4,
+        1,
+        3
+      ],
+      [
+        5,
+        4,
+        5
+      ]
+    ],
+    "source_atom_order": [
+      0,
+      1,
+      2
+    ],
+    "source_neutral_cycle": [
+      1,
+      -1,
+      0
+    ],
+    "target_atom_order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "transported_cycle_representative": [
+      -1,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ],
+    "capped_collapse_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "source_class_coordinates": [
+      -1,
+      0
+    ],
+    "target_class_coordinates": [
+      0,
+      -1
+    ],
+    "remaining_neutral_cycle_capped_class": [
+      0,
+      0
+    ],
+    "growth_projection": {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "occurrence": 0,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target_atom_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "chain_projection": [
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_cycle_basis_columns": [
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "homology_projection": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "new_boundary_chain_columns": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "capped_ranks_before_after": [
+        2,
+        2
+      ]
+    }
+  }
+}

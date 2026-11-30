@@ -1,0 +1,16 @@
+36 all on {34: 1, 35: -1}
+cap improvement 84 {}
+final {}
+37 all on {}
+final {}
+38 all on {32: -1, 35: 1}
+cap improvement 84 {}
+final {}
+39 all on {36: -1, 39: 1}
+cap improvement 105 {}
+final {}
+40 all on {35: -1, 40: 1}
+cap improvement 112 {}
+final {}
+41 all on {}
+final {}

@@ -1,0 +1,1082 @@
+{
+  "scope": "Graph-incidence nonlocality of a boundary observer, not physical superluminal propagation.",
+  "initial_state": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      2,
+      3,
+      0
+    ],
+    [
+      4,
+      3,
+      5
+    ],
+    [
+      5,
+      4,
+      2
+    ]
+  ],
+  "protected_probe_atom": 3,
+  "initial_state_forward_path_from_toroidal_seed": [
+    {
+      "kind": "growth",
+      "occurrence": 0,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "raw_target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "canonical_target": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "return_atom_map": {
+        "4": 0,
+        "5": 1,
+        "3": 2,
+        "2": 3,
+        "1": 4,
+        "0": 5
+      },
+      "return_occurrence_map": [
+        2,
+        3,
+        1,
+        0
+      ]
+    }
+  ],
+  "extension_patch": [
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      3,
+      1,
+      4
+    ],
+    [
+      4,
+      5,
+      5
+    ]
+  ],
+  "remote_surgery_patch": [
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      3,
+      1,
+      4
+    ],
+    [
+      4,
+      5,
+      5
+    ]
+  ],
+  "extension_patch_classification": {
+    "rhs": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        3,
+        1,
+        4
+      ],
+      [
+        4,
+        5,
+        5
+      ]
+    ],
+    "components": 1,
+    "boundary_signature": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "boundary_free_faces": 1,
+    "fresh_port_imbalances": [
+      -2,
+      0,
+      0
+    ],
+    "self_paired_fresh_atoms": 1,
+    "boundary_transparent": true
+  },
+  "surgery_patch_classification": {
+    "rhs": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        3,
+        1,
+        4
+      ],
+      [
+        4,
+        5,
+        5
+      ]
+    ],
+    "components": 1,
+    "boundary_signature": [
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "boundary_free_faces": 1,
+    "fresh_port_imbalances": [
+      -2,
+      0,
+      0
+    ],
+    "self_paired_fresh_atoms": 1,
+    "boundary_transparent": false
+  },
+  "family_formula": {
+    "relationships_before": "4+4n",
+    "distance": "n+1",
+    "faces_before": "2+2n",
+    "faces_after": "5+2n",
+    "genera_before_after": [
+      1,
+      0
+    ],
+    "probe_flux_after": [
+      -1,
+      1
+    ]
+  },
+  "snapshots": [
+    {
+      "extension_rounds": 0,
+      "remote_event_occurrence": 3,
+      "incidence_distance_to_probe_endpoints": 1,
+      "identical_ordered_triple_ball_radius": 0,
+      "before": {
+        "relationships": 4,
+        "edges": 6,
+        "faces": 2,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            2,
+            3,
+            0
+          ],
+          [
+            4,
+            3,
+            5
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 6,
+        "edges": 9,
+        "faces": 5,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            2,
+            3,
+            0
+          ],
+          [
+            4,
+            3,
+            5
+          ]
+        ]
+      },
+      "raw_source": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "raw_target": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          2,
+          6
+        ],
+        [
+          6,
+          4,
+          7
+        ],
+        [
+          7,
+          8,
+          8
+        ]
+      ]
+    },
+    {
+      "extension_rounds": 1,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 2,
+      "identical_ordered_triple_ball_radius": 0,
+      "before": {
+        "relationships": 8,
+        "edges": 12,
+        "faces": 4,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            6,
+            3,
+            7
+          ],
+          [
+            9,
+            3,
+            10
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 10,
+        "edges": 15,
+        "faces": 7,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            6,
+            3,
+            7
+          ],
+          [
+            9,
+            3,
+            10
+          ]
+        ]
+      },
+      "raw_source": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          5,
+          4,
+          2
+        ],
+        [
+          2,
+          6,
+          0
+        ],
+        [
+          6,
+          3,
+          7
+        ],
+        [
+          7,
+          8,
+          8
+        ],
+        [
+          4,
+          9,
+          5
+        ],
+        [
+          9,
+          3,
+          10
+        ],
+        [
+          10,
+          11,
+          11
+        ]
+      ],
+      "raw_target": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          6,
+          0
+        ],
+        [
+          6,
+          3,
+          7
+        ],
+        [
+          7,
+          8,
+          8
+        ],
+        [
+          4,
+          9,
+          5
+        ],
+        [
+          9,
+          3,
+          10
+        ],
+        [
+          10,
+          11,
+          11
+        ],
+        [
+          5,
+          2,
+          12
+        ],
+        [
+          12,
+          4,
+          13
+        ],
+        [
+          13,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "extension_rounds": 2,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 3,
+      "identical_ordered_triple_ball_radius": 1,
+      "before": {
+        "relationships": 12,
+        "edges": 18,
+        "faces": 6,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            12,
+            3,
+            13
+          ],
+          [
+            15,
+            3,
+            16
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 14,
+        "edges": 21,
+        "faces": 9,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            12,
+            3,
+            13
+          ],
+          [
+            15,
+            3,
+            16
+          ]
+        ]
+      },
+      "raw_source": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          5,
+          4,
+          2
+        ],
+        [
+          2,
+          6,
+          0
+        ],
+        [
+          7,
+          8,
+          8
+        ],
+        [
+          4,
+          9,
+          5
+        ],
+        [
+          10,
+          11,
+          11
+        ],
+        [
+          6,
+          12,
+          7
+        ],
+        [
+          12,
+          3,
+          13
+        ],
+        [
+          13,
+          14,
+          14
+        ],
+        [
+          9,
+          15,
+          10
+        ],
+        [
+          15,
+          3,
+          16
+        ],
+        [
+          16,
+          17,
+          17
+        ]
+      ],
+      "raw_target": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          6,
+          0
+        ],
+        [
+          7,
+          8,
+          8
+        ],
+        [
+          4,
+          9,
+          5
+        ],
+        [
+          10,
+          11,
+          11
+        ],
+        [
+          6,
+          12,
+          7
+        ],
+        [
+          12,
+          3,
+          13
+        ],
+        [
+          13,
+          14,
+          14
+        ],
+        [
+          9,
+          15,
+          10
+        ],
+        [
+          15,
+          3,
+          16
+        ],
+        [
+          16,
+          17,
+          17
+        ],
+        [
+          5,
+          2,
+          18
+        ],
+        [
+          18,
+          4,
+          19
+        ],
+        [
+          19,
+          20,
+          20
+        ]
+      ]
+    },
+    {
+      "extension_rounds": 4,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 5,
+      "identical_ordered_triple_ball_radius": 3,
+      "before": {
+        "relationships": 20,
+        "edges": 30,
+        "faces": 10,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            24,
+            3,
+            25
+          ],
+          [
+            27,
+            3,
+            28
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 22,
+        "edges": 33,
+        "faces": 13,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            24,
+            3,
+            25
+          ],
+          [
+            27,
+            3,
+            28
+          ]
+        ]
+      }
+    },
+    {
+      "extension_rounds": 8,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 9,
+      "identical_ordered_triple_ball_radius": 7,
+      "before": {
+        "relationships": 36,
+        "edges": 54,
+        "faces": 18,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            48,
+            3,
+            49
+          ],
+          [
+            51,
+            3,
+            52
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 38,
+        "edges": 57,
+        "faces": 21,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            48,
+            3,
+            49
+          ],
+          [
+            51,
+            3,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "extension_rounds": 16,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 17,
+      "identical_ordered_triple_ball_radius": 15,
+      "before": {
+        "relationships": 68,
+        "edges": 102,
+        "faces": 34,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            96,
+            3,
+            97
+          ],
+          [
+            99,
+            3,
+            100
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 70,
+        "edges": 105,
+        "faces": 37,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            96,
+            3,
+            97
+          ],
+          [
+            99,
+            3,
+            100
+          ]
+        ]
+      }
+    },
+    {
+      "extension_rounds": 32,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 33,
+      "identical_ordered_triple_ball_radius": 31,
+      "before": {
+        "relationships": 132,
+        "edges": 198,
+        "faces": 66,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            192,
+            3,
+            193
+          ],
+          [
+            195,
+            3,
+            196
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 134,
+        "edges": 201,
+        "faces": 69,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            192,
+            3,
+            193
+          ],
+          [
+            195,
+            3,
+            196
+          ]
+        ]
+      }
+    },
+    {
+      "extension_rounds": 64,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 65,
+      "identical_ordered_triple_ball_radius": 63,
+      "before": {
+        "relationships": 260,
+        "edges": 390,
+        "faces": 130,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            384,
+            3,
+            385
+          ],
+          [
+            387,
+            3,
+            388
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 262,
+        "edges": 393,
+        "faces": 133,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            384,
+            3,
+            385
+          ],
+          [
+            387,
+            3,
+            388
+          ]
+        ]
+      }
+    },
+    {
+      "extension_rounds": 128,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 129,
+      "identical_ordered_triple_ball_radius": 127,
+      "before": {
+        "relationships": 516,
+        "edges": 774,
+        "faces": 258,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            768,
+            3,
+            769
+          ],
+          [
+            771,
+            3,
+            772
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 518,
+        "edges": 777,
+        "faces": 261,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            768,
+            3,
+            769
+          ],
+          [
+            771,
+            3,
+            772
+          ]
+        ]
+      }
+    },
+    {
+      "extension_rounds": 256,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 257,
+      "identical_ordered_triple_ball_radius": 255,
+      "before": {
+        "relationships": 1028,
+        "edges": 1542,
+        "faces": 514,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            1536,
+            3,
+            1537
+          ],
+          [
+            1539,
+            3,
+            1540
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 1030,
+        "edges": 1545,
+        "faces": 517,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            1536,
+            3,
+            1537
+          ],
+          [
+            1539,
+            3,
+            1540
+          ]
+        ]
+      }
+    },
+    {
+      "extension_rounds": 512,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 513,
+      "identical_ordered_triple_ball_radius": 511,
+      "before": {
+        "relationships": 2052,
+        "edges": 3078,
+        "faces": 1026,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            3072,
+            3,
+            3073
+          ],
+          [
+            3075,
+            3,
+            3076
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 2054,
+        "edges": 3081,
+        "faces": 1029,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            3072,
+            3,
+            3073
+          ],
+          [
+            3075,
+            3,
+            3076
+          ]
+        ]
+      }
+    },
+    {
+      "extension_rounds": 1024,
+      "remote_event_occurrence": 1,
+      "incidence_distance_to_probe_endpoints": 1025,
+      "identical_ordered_triple_ball_radius": 1023,
+      "before": {
+        "relationships": 4100,
+        "edges": 6150,
+        "faces": 2050,
+        "genus": 1,
+        "probe_flux_nonzero": [],
+        "probe_endpoint_rows": [
+          [
+            6144,
+            3,
+            6145
+          ],
+          [
+            6147,
+            3,
+            6148
+          ]
+        ]
+      },
+      "after": {
+        "relationships": 4102,
+        "edges": 6153,
+        "faces": 2053,
+        "genus": 0,
+        "probe_flux_nonzero": [
+          -1,
+          1
+        ],
+        "probe_endpoint_rows": [
+          [
+            6144,
+            3,
+            6145
+          ],
+          [
+            6147,
+            3,
+            6148
+          ]
+        ]
+      }
+    }
+  ],
+  "full_first_growth_catalogue": {
+    "raw_events": 304,
+    "boundary_probe_outcomes": {
+      "flat": 138,
+      "unit_boundary_dipole": 166
+    },
+    "all_inherited_probes_equal_signed_original_edge_cochain": true,
+    "all_fresh_internal_cycle_evaluations_zero": true
+  }
+}

@@ -165,7 +165,9 @@ if(WGPHYSICS_BUILD_REWRITE_HARNESS)
     hypergraph_rewriting_engine
     GIT_REPOSITORY https://github.com/WolframInstitute/HypergraphRewritingEngine.git
     GIT_TAG 03fe60ddf338983060b6bb4b23e8b4b5d7ae7337
-    GIT_SHALLOW TRUE
+    # A shallow clone can lose this pinned commit as upstream branches advance.
+    # Keep the exact revision and fetch its history instead of silently updating it.
+    GIT_SHALLOW FALSE
     # The engine sources do not require its documentation-tool submodules.
     # Skipping them also avoids nested example remotes that use SSH-only URLs.
     GIT_SUBMODULES ""

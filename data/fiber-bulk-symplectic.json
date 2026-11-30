@@ -1,0 +1,442 @@
+{
+  "scope": "All-reflection elastic sector; rational/integer lift. Reactions and finite-prime wrapping are not governed by the real quadratic growth law.",
+  "structures": [
+    {
+      "side": 4,
+      "sign_seed": null,
+      "vertices": 16,
+      "edges": 48,
+      "faces": 32,
+      "rank_form": 32,
+      "rank_vertex_gauge": 16,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 96,
+      "zero_visible_pairings": 1032,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 4,
+      "sign_seed": "twist10",
+      "vertices": 16,
+      "edges": 48,
+      "faces": 32,
+      "rank_form": 32,
+      "rank_vertex_gauge": 16,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 96,
+      "zero_visible_pairings": 1032,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 4,
+      "sign_seed": "twist01",
+      "vertices": 16,
+      "edges": 48,
+      "faces": 32,
+      "rank_form": 32,
+      "rank_vertex_gauge": 16,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 96,
+      "zero_visible_pairings": 1032,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 4,
+      "sign_seed": "twist11",
+      "vertices": 16,
+      "edges": 48,
+      "faces": 32,
+      "rank_form": 32,
+      "rank_vertex_gauge": 16,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 96,
+      "zero_visible_pairings": 1032,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 4,
+      "sign_seed": 946001,
+      "vertices": 16,
+      "edges": 48,
+      "faces": 32,
+      "rank_form": 32,
+      "rank_vertex_gauge": 16,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 96,
+      "zero_visible_pairings": 1032,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 8,
+      "sign_seed": null,
+      "vertices": 64,
+      "edges": 192,
+      "faces": 128,
+      "rank_form": 128,
+      "rank_vertex_gauge": 64,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 384,
+      "zero_visible_pairings": 17952,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 8,
+      "sign_seed": "twist10",
+      "vertices": 64,
+      "edges": 192,
+      "faces": 128,
+      "rank_form": 128,
+      "rank_vertex_gauge": 64,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 384,
+      "zero_visible_pairings": 17952,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 8,
+      "sign_seed": "twist01",
+      "vertices": 64,
+      "edges": 192,
+      "faces": 128,
+      "rank_form": 128,
+      "rank_vertex_gauge": 64,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 384,
+      "zero_visible_pairings": 17952,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 8,
+      "sign_seed": "twist11",
+      "vertices": 64,
+      "edges": 192,
+      "faces": 128,
+      "rank_form": 128,
+      "rank_vertex_gauge": 64,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 384,
+      "zero_visible_pairings": 17952,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 8,
+      "sign_seed": 946001,
+      "vertices": 64,
+      "edges": 192,
+      "faces": 128,
+      "rank_form": 128,
+      "rank_vertex_gauge": 64,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 384,
+      "zero_visible_pairings": 17952,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 16,
+      "sign_seed": null,
+      "vertices": 256,
+      "edges": 768,
+      "faces": 512,
+      "rank_form": 512,
+      "rank_vertex_gauge": 256,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 1536,
+      "zero_visible_pairings": 292992,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 16,
+      "sign_seed": "twist10",
+      "vertices": 256,
+      "edges": 768,
+      "faces": 512,
+      "rank_form": 512,
+      "rank_vertex_gauge": 256,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 1536,
+      "zero_visible_pairings": 292992,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 16,
+      "sign_seed": "twist01",
+      "vertices": 256,
+      "edges": 768,
+      "faces": 512,
+      "rank_form": 512,
+      "rank_vertex_gauge": 256,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 1536,
+      "zero_visible_pairings": 292992,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 16,
+      "sign_seed": "twist11",
+      "vertices": 256,
+      "edges": 768,
+      "faces": 512,
+      "rank_form": 512,
+      "rank_vertex_gauge": 256,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 1536,
+      "zero_visible_pairings": 292992,
+      "nonzero_pairing_iff_shared_face": true
+    },
+    {
+      "side": 16,
+      "sign_seed": 946001,
+      "vertices": 256,
+      "edges": 768,
+      "faces": 512,
+      "rank_form": 512,
+      "rank_vertex_gauge": 256,
+      "gauge_kernel_exact": true,
+      "J_intersection_J_equals_4J": true,
+      "raw_shear_form_preservation": true,
+      "column_squared_norm": 4,
+      "quadratic_generator_eigenvalue": 16,
+      "nonzero_visible_pairings": 1536,
+      "zero_visible_pairings": 292992,
+      "nonzero_pairing_iff_shared_face": true
+    }
+  ],
+  "pair_transports": [
+    {
+      "side": 4,
+      "condition": "contact",
+      "initial_visible_edges": [
+        2,
+        3
+      ],
+      "initial_pairing": -1,
+      "elastic_slots": 2048,
+      "pairing_conserved_exactly": true,
+      "simultaneously_visible_samples": 11,
+      "final_support_sizes": [
+        48,
+        48
+      ],
+      "final_squared_norms": [
+        "104784305740580590487649317987265426429686870808111730768926",
+        "135990737092213278068823913754915284009839440448228852428142"
+      ]
+    },
+    {
+      "side": 4,
+      "condition": "near_disjoint",
+      "initial_visible_edges": [
+        2,
+        5
+      ],
+      "initial_pairing": 0,
+      "elastic_slots": 2048,
+      "pairing_conserved_exactly": true,
+      "simultaneously_visible_samples": 12,
+      "final_support_sizes": [
+        48,
+        48
+      ],
+      "final_squared_norms": [
+        "104784305740580590487649317987265426429686870808111730768926",
+        "59788053990210192428466561326349007452409088461216908773142"
+      ]
+    },
+    {
+      "side": 4,
+      "condition": "separated",
+      "initial_visible_edges": [
+        2,
+        14
+      ],
+      "initial_pairing": 0,
+      "elastic_slots": 2048,
+      "pairing_conserved_exactly": true,
+      "simultaneously_visible_samples": 12,
+      "final_support_sizes": [
+        48,
+        48
+      ],
+      "final_squared_norms": [
+        "104784305740580590487649317987265426429686870808111730768926",
+        "124451475138639802687010390024421386761403656390330148942394"
+      ]
+    },
+    {
+      "side": 8,
+      "condition": "contact",
+      "initial_visible_edges": [
+        2,
+        3
+      ],
+      "initial_pairing": -1,
+      "elastic_slots": 2048,
+      "pairing_conserved_exactly": true,
+      "simultaneously_visible_samples": 22,
+      "final_support_sizes": [
+        192,
+        192
+      ],
+      "final_squared_norms": [
+        "132584351471699994",
+        "12534107108888586"
+      ]
+    },
+    {
+      "side": 8,
+      "condition": "near_disjoint",
+      "initial_visible_edges": [
+        2,
+        5
+      ],
+      "initial_pairing": 0,
+      "elastic_slots": 2048,
+      "pairing_conserved_exactly": true,
+      "simultaneously_visible_samples": 22,
+      "final_support_sizes": [
+        192,
+        192
+      ],
+      "final_squared_norms": [
+        "132584351471699994",
+        "34768213851115230"
+      ]
+    },
+    {
+      "side": 8,
+      "condition": "separated",
+      "initial_visible_edges": [
+        2,
+        81
+      ],
+      "initial_pairing": 0,
+      "elastic_slots": 2048,
+      "pairing_conserved_exactly": true,
+      "simultaneously_visible_samples": 22,
+      "final_support_sizes": [
+        192,
+        192
+      ],
+      "final_squared_norms": [
+        "132584351471699994",
+        "1450652542046630"
+      ]
+    },
+    {
+      "side": 16,
+      "condition": "contact",
+      "initial_visible_edges": [
+        2,
+        3
+      ],
+      "initial_pairing": 1,
+      "elastic_slots": 2048,
+      "pairing_conserved_exactly": true,
+      "simultaneously_visible_samples": 56,
+      "final_support_sizes": [
+        22,
+        27
+      ],
+      "final_squared_norms": [
+        "178",
+        "466"
+      ]
+    },
+    {
+      "side": 16,
+      "condition": "near_disjoint",
+      "initial_visible_edges": [
+        2,
+        5
+      ],
+      "initial_pairing": 0,
+      "elastic_slots": 2048,
+      "pairing_conserved_exactly": true,
+      "simultaneously_visible_samples": 211,
+      "final_support_sizes": [
+        22,
+        17
+      ],
+      "final_squared_norms": [
+        "178",
+        "3126"
+      ]
+    },
+    {
+      "side": 16,
+      "condition": "separated",
+      "initial_visible_edges": [
+        2,
+        305
+      ],
+      "initial_pairing": 0,
+      "elastic_slots": 2048,
+      "pairing_conserved_exactly": true,
+      "simultaneously_visible_samples": 302,
+      "final_support_sizes": [
+        22,
+        21
+      ],
+      "final_squared_norms": [
+        "178",
+        "310"
+      ]
+    }
+  ]
+}

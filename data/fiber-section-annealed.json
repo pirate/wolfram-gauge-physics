@@ -1,0 +1,1421 @@
+{
+  "scope": "All-connections joint section/lift ensemble on fixed labeled bases; full-image conditioning shown separately; original charge sector not imposed",
+  "graph_counts": [
+    {
+      "graph": "theta_222",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "kind": "endpoint_sections",
+      "p": 5,
+      "row_sum": 3,
+      "unitary_gauge_microscopic_count": 46656,
+      "all_labeled_joint_count": 145800000,
+      "all_local_gauge_orbits": 1460,
+      "full_image_unitary_gauge_count": 26784,
+      "full_image_local_gauge_orbits": 837,
+      "full_image_fraction": "31/54",
+      "full_image_probability": 0.5740740740740741
+    },
+    {
+      "graph": "theta_222",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "kind": "endpoint_sections",
+      "p": 17,
+      "row_sum": 3,
+      "unitary_gauge_microscopic_count": 46656,
+      "all_labeled_joint_count": 66244848192,
+      "all_local_gauge_orbits": 1460,
+      "full_image_unitary_gauge_count": 26784,
+      "full_image_local_gauge_orbits": 837,
+      "full_image_fraction": "31/54",
+      "full_image_probability": 0.5740740740740741
+    },
+    {
+      "graph": "theta_222",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "kind": "endpoint_sections",
+      "p": 257,
+      "row_sum": 3,
+      "unitary_gauge_microscopic_count": 46656,
+      "all_labeled_joint_count": 52308602690467392,
+      "all_local_gauge_orbits": 1460,
+      "full_image_unitary_gauge_count": 26784,
+      "full_image_local_gauge_orbits": 837,
+      "full_image_fraction": "31/54",
+      "full_image_probability": 0.5740740740740741
+    },
+    {
+      "graph": "theta_222",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "kind": "decorated_lifts",
+      "p": 5,
+      "row_sum": 5,
+      "unitary_gauge_microscopic_count": 1000000,
+      "all_labeled_joint_count": 3125000000,
+      "all_local_gauge_orbits": 31252,
+      "full_image_unitary_gauge_count": 576000,
+      "full_image_local_gauge_orbits": 18000,
+      "full_image_fraction": "72/125",
+      "full_image_probability": 0.576
+    },
+    {
+      "graph": "theta_222",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "kind": "decorated_lifts",
+      "p": 17,
+      "row_sum": 5,
+      "unitary_gauge_microscopic_count": 1000000,
+      "all_labeled_joint_count": 1419857000000,
+      "all_local_gauge_orbits": 31252,
+      "full_image_unitary_gauge_count": 576000,
+      "full_image_local_gauge_orbits": 18000,
+      "full_image_fraction": "72/125",
+      "full_image_probability": 0.576
+    },
+    {
+      "graph": "theta_222",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "kind": "decorated_lifts",
+      "p": 257,
+      "row_sum": 5,
+      "unitary_gauge_microscopic_count": 1000000,
+      "all_labeled_joint_count": 1121154893057000000,
+      "all_local_gauge_orbits": 31252,
+      "full_image_unitary_gauge_count": 576000,
+      "full_image_local_gauge_orbits": 18000,
+      "full_image_fraction": "72/125",
+      "full_image_probability": 0.576
+    },
+    {
+      "graph": "two_triangles_shared_vertex",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "kind": "endpoint_sections",
+      "p": 5,
+      "row_sum": 3,
+      "unitary_gauge_microscopic_count": 46656,
+      "all_labeled_joint_count": 145800000,
+      "all_local_gauge_orbits": 1460,
+      "full_image_unitary_gauge_count": 26496,
+      "full_image_local_gauge_orbits": 828,
+      "full_image_fraction": "46/81",
+      "full_image_probability": 0.5679012345679012
+    },
+    {
+      "graph": "two_triangles_shared_vertex",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "kind": "endpoint_sections",
+      "p": 17,
+      "row_sum": 3,
+      "unitary_gauge_microscopic_count": 46656,
+      "all_labeled_joint_count": 66244848192,
+      "all_local_gauge_orbits": 1460,
+      "full_image_unitary_gauge_count": 26688,
+      "full_image_local_gauge_orbits": 834,
+      "full_image_fraction": "139/243",
+      "full_image_probability": 0.5720164609053497
+    },
+    {
+      "graph": "two_triangles_shared_vertex",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "kind": "endpoint_sections",
+      "p": 257,
+      "row_sum": 3,
+      "unitary_gauge_microscopic_count": 46656,
+      "all_labeled_joint_count": 52308602690467392,
+      "all_local_gauge_orbits": 1460,
+      "full_image_unitary_gauge_count": 26688,
+      "full_image_local_gauge_orbits": 834,
+      "full_image_fraction": "139/243",
+      "full_image_probability": 0.5720164609053497
+    },
+    {
+      "graph": "two_triangles_shared_vertex",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "kind": "decorated_lifts",
+      "p": 5,
+      "row_sum": 5,
+      "unitary_gauge_microscopic_count": 1000000,
+      "all_labeled_joint_count": 3125000000,
+      "all_local_gauge_orbits": 31252,
+      "full_image_unitary_gauge_count": 598400,
+      "full_image_local_gauge_orbits": 18700,
+      "full_image_fraction": "374/625",
+      "full_image_probability": 0.5984
+    },
+    {
+      "graph": "two_triangles_shared_vertex",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "kind": "decorated_lifts",
+      "p": 17,
+      "row_sum": 5,
+      "unitary_gauge_microscopic_count": 1000000,
+      "all_labeled_joint_count": 1419857000000,
+      "all_local_gauge_orbits": 31252,
+      "full_image_unitary_gauge_count": 604544,
+      "full_image_local_gauge_orbits": 18892,
+      "full_image_fraction": "9446/15625",
+      "full_image_probability": 0.604544
+    },
+    {
+      "graph": "two_triangles_shared_vertex",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "kind": "decorated_lifts",
+      "p": 257,
+      "row_sum": 5,
+      "unitary_gauge_microscopic_count": 1000000,
+      "all_labeled_joint_count": 1121154893057000000,
+      "all_local_gauge_orbits": 31252,
+      "full_image_unitary_gauge_count": 604544,
+      "full_image_local_gauge_orbits": 18892,
+      "full_image_fraction": "9446/15625",
+      "full_image_probability": 0.604544
+    }
+  ],
+  "loop_counts": [
+    {
+      "kind": "endpoint_sections",
+      "length": 4,
+      "p": 17,
+      "signed_shift_histogram": [
+        [
+          -1,
+          0,
+          152
+        ],
+        [
+          -1,
+          1,
+          128
+        ],
+        [
+          -1,
+          2,
+          80
+        ],
+        [
+          -1,
+          3,
+          32
+        ],
+        [
+          -1,
+          4,
+          8
+        ],
+        [
+          -1,
+          13,
+          8
+        ],
+        [
+          -1,
+          14,
+          32
+        ],
+        [
+          -1,
+          15,
+          80
+        ],
+        [
+          -1,
+          16,
+          128
+        ],
+        [
+          1,
+          0,
+          152
+        ],
+        [
+          1,
+          1,
+          128
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          3,
+          32
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          1,
+          13,
+          8
+        ],
+        [
+          1,
+          14,
+          32
+        ],
+        [
+          1,
+          15,
+          80
+        ],
+        [
+          1,
+          16,
+          128
+        ]
+      ],
+      "normalized_character_mean_from_histogram": 0.41586255092895974,
+      "normalized_character_perimeter_formula": 0.41586255092895963
+    },
+    {
+      "kind": "decorated_lifts",
+      "length": 4,
+      "p": 17,
+      "signed_shift_histogram": [
+        [
+          -1,
+          0,
+          1160
+        ],
+        [
+          -1,
+          1,
+          832
+        ],
+        [
+          -1,
+          2,
+          704
+        ],
+        [
+          -1,
+          3,
+          256
+        ],
+        [
+          -1,
+          4,
+          128
+        ],
+        [
+          -1,
+          13,
+          128
+        ],
+        [
+          -1,
+          14,
+          256
+        ],
+        [
+          -1,
+          15,
+          704
+        ],
+        [
+          -1,
+          16,
+          832
+        ],
+        [
+          1,
+          0,
+          1160
+        ],
+        [
+          1,
+          1,
+          832
+        ],
+        [
+          1,
+          2,
+          704
+        ],
+        [
+          1,
+          3,
+          256
+        ],
+        [
+          1,
+          4,
+          128
+        ],
+        [
+          1,
+          13,
+          128
+        ],
+        [
+          1,
+          14,
+          256
+        ],
+        [
+          1,
+          15,
+          704
+        ],
+        [
+          1,
+          16,
+          832
+        ]
+      ],
+      "normalized_character_mean_from_histogram": 0.4003997083355729,
+      "normalized_character_perimeter_formula": 0.4003997083355728
+    }
+  ],
+  "separated_reflection_loops": [
+    {
+      "kind": "endpoint_sections",
+      "loop_lengths": [
+        3,
+        3
+      ],
+      "connector_length": 0,
+      "p": 257,
+      "relative_zero_fraction_conditioned_on_reflections": "47/243",
+      "full_image_fraction": "139/243",
+      "full_image_probability": 0.5720164609053497
+    },
+    {
+      "kind": "endpoint_sections",
+      "loop_lengths": [
+        3,
+        3
+      ],
+      "connector_length": 1,
+      "p": 257,
+      "relative_zero_fraction_conditioned_on_reflections": "107/729",
+      "full_image_fraction": "851/1458",
+      "full_image_probability": 0.5836762688614541
+    },
+    {
+      "kind": "endpoint_sections",
+      "loop_lengths": [
+        3,
+        3
+      ],
+      "connector_length": 2,
+      "p": 257,
+      "relative_zero_fraction_conditioned_on_reflections": "275/2187",
+      "full_image_fraction": "1288/2187",
+      "full_image_probability": 0.5889346136259717
+    },
+    {
+      "kind": "endpoint_sections",
+      "loop_lengths": [
+        3,
+        3
+      ],
+      "connector_length": 4,
+      "p": 257,
+      "relative_zero_fraction_conditioned_on_reflections": "5987/59049",
+      "full_image_fraction": "70271/118098",
+      "full_image_probability": 0.5950227776931023
+    },
+    {
+      "kind": "endpoint_sections",
+      "loop_lengths": [
+        3,
+        3
+      ],
+      "connector_length": 8,
+      "p": 257,
+      "relative_zero_fraction_conditioned_on_reflections": "124301/1594323",
+      "full_image_fraction": "1915991/3188646",
+      "full_image_probability": 0.6008791819474473
+    },
+    {
+      "kind": "decorated_lifts",
+      "loop_lengths": [
+        3,
+        3
+      ],
+      "connector_length": 0,
+      "p": 257,
+      "relative_zero_fraction_conditioned_on_reflections": "2841/15625",
+      "full_image_fraction": "9446/15625",
+      "full_image_probability": 0.604544
+    },
+    {
+      "kind": "decorated_lifts",
+      "loop_lengths": [
+        3,
+        3
+      ],
+      "connector_length": 1,
+      "p": 257,
+      "relative_zero_fraction_conditioned_on_reflections": "10761/78125",
+      "full_image_fraction": "48091/78125",
+      "full_image_probability": 0.6155648
+    },
+    {
+      "kind": "decorated_lifts",
+      "loop_lengths": [
+        3,
+        3
+      ],
+      "connector_length": 2,
+      "p": 257,
+      "relative_zero_fraction_conditioned_on_reflections": "46401/390625",
+      "full_image_fraction": "242306/390625",
+      "full_image_probability": 0.62030336
+    },
+    {
+      "kind": "decorated_lifts",
+      "loop_lengths": [
+        3,
+        3
+      ],
+      "connector_length": 4,
+      "p": 257,
+      "relative_zero_fraction_conditioned_on_reflections": "187541/1953125",
+      "full_image_fraction": "1222646/1953125",
+      "full_image_probability": 0.625994752
+    },
+    {
+      "kind": "decorated_lifts",
+      "loop_lengths": [
+        3,
+        3
+      ],
+      "connector_length": 8,
+      "p": 257,
+      "relative_zero_fraction_conditioned_on_reflections": "18074529/244140625",
+      "full_image_fraction": "154172774/244140625",
+      "full_image_probability": 0.631491682304
+    }
+  ],
+  "signed_incidence_counts": [
+    {
+      "graph": "K4",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cycle_rank": 3,
+      "signed_incidence_cokernel_dimension": 2,
+      "kind": "endpoint_sections",
+      "p": 5,
+      "sign_sectors": [
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 45,
+          "full_image_residual_weight": 684
+        },
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        }
+      ],
+      "full_image_fraction": "22/27",
+      "full_image_unitary_gauge_count": 38016,
+      "full_image_local_gauge_orbits": 2376
+    },
+    {
+      "graph": "K4",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cycle_rank": 3,
+      "signed_incidence_cokernel_dimension": 2,
+      "kind": "decorated_lifts",
+      "p": 5,
+      "sign_sectors": [
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 985,
+          "full_image_residual_weight": 14640
+        },
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        }
+      ],
+      "full_image_fraction": "2601/3125",
+      "full_image_unitary_gauge_count": 832320,
+      "full_image_local_gauge_orbits": 52020
+    },
+    {
+      "graph": "K4",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cycle_rank": 3,
+      "signed_incidence_cokernel_dimension": 2,
+      "kind": "endpoint_sections",
+      "p": 7,
+      "sign_sectors": [
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 45,
+          "full_image_residual_weight": 684
+        },
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        }
+      ],
+      "full_image_fraction": "22/27",
+      "full_image_unitary_gauge_count": 38016,
+      "full_image_local_gauge_orbits": 2376
+    },
+    {
+      "graph": "K4",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cycle_rank": 3,
+      "signed_incidence_cokernel_dimension": 2,
+      "kind": "decorated_lifts",
+      "p": 7,
+      "sign_sectors": [
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 985,
+          "full_image_residual_weight": 14640
+        },
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        }
+      ],
+      "full_image_fraction": "2601/3125",
+      "full_image_unitary_gauge_count": 832320,
+      "full_image_local_gauge_orbits": 52020
+    },
+    {
+      "graph": "K4",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cycle_rank": 3,
+      "signed_incidence_cokernel_dimension": 2,
+      "kind": "endpoint_sections",
+      "p": 17,
+      "sign_sectors": [
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 45,
+          "full_image_residual_weight": 684
+        },
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        },
+        {
+          "chord_signs": [
+            1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 51,
+          "full_image_residual_weight": 678
+        }
+      ],
+      "full_image_fraction": "22/27",
+      "full_image_unitary_gauge_count": 38016,
+      "full_image_local_gauge_orbits": 2376
+    },
+    {
+      "graph": "K4",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cycle_rank": 3,
+      "signed_incidence_cokernel_dimension": 2,
+      "kind": "decorated_lifts",
+      "p": 17,
+      "sign_sectors": [
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 985,
+          "full_image_residual_weight": 14640
+        },
+        {
+          "chord_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            -1,
+            1,
+            1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            1,
+            -1,
+            1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        },
+        {
+          "chord_signs": [
+            1,
+            1,
+            -1
+          ],
+          "signed_incidence_image_weight": 725,
+          "full_image_residual_weight": 14900
+        }
+      ],
+      "full_image_fraction": "2601/3125",
+      "full_image_unitary_gauge_count": 832320,
+      "full_image_local_gauge_orbits": 52020
+    }
+  ]
+}

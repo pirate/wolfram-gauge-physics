@@ -1,0 +1,2383 @@
+{
+  "word_certificates": [
+    {
+      "side": 4,
+      "sign_seed": null,
+      "original_hurwitz_channels": 192,
+      "changing_raw_edges_per_channel": 1,
+      "each_edge_each_shear_sign_multiplicity": 2
+    },
+    {
+      "side": 4,
+      "sign_seed": 946001,
+      "original_hurwitz_channels": 192,
+      "changing_raw_edges_per_channel": 1,
+      "each_edge_each_shear_sign_multiplicity": 2
+    }
+  ],
+  "runs": [
+    {
+      "side": 4,
+      "faces": 32,
+      "sign_seed": null,
+      "depth": 0,
+      "layer_sizes": [
+        48
+      ],
+      "retained_hyperplanes": 48,
+      "visible_hyperplanes": 48,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 48
+      },
+      "first_exit_types": [],
+      "visible_green_average": 0.015625,
+      "source_slowdown_variational_coefficient": 4.0,
+      "exact_equitable_quotient": {
+        "classes": 1,
+        "class_sizes": [
+          48
+        ],
+        "matrix": [
+          [
+            64
+          ]
+        ],
+        "source": [
+          1
+        ],
+        "visible_green_average_exact": "1/64",
+        "slowdown_coefficient_exact": "4"
+      },
+      "linear_equation_residual": 0.0,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 4,
+      "faces": 32,
+      "sign_seed": null,
+      "depth": 1,
+      "layer_sizes": [
+        48,
+        192
+      ],
+      "retained_hyperplanes": 240,
+      "visible_hyperplanes": 48,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 48
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.016253869969040245,
+      "source_slowdown_variational_coefficient": 4.549295774647885,
+      "exact_equitable_quotient": {
+        "classes": 3,
+        "class_sizes": [
+          48,
+          96,
+          96
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8
+          ],
+          [
+            -4,
+            24,
+            0
+          ],
+          [
+            -4,
+            0,
+            28
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "21/1292",
+        "slowdown_coefficient_exact": "323/71"
+      },
+      "linear_equation_residual": 1.1102230246251565e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "sign_seed": null,
+      "depth": 1,
+      "layer_sizes": [
+        192,
+        768
+      ],
+      "retained_hyperplanes": 960,
+      "visible_hyperplanes": 192,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 192
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.01625386996904025,
+      "source_slowdown_variational_coefficient": 4.54929577464789,
+      "exact_equitable_quotient": {
+        "classes": 3,
+        "class_sizes": [
+          192,
+          384,
+          384
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8
+          ],
+          [
+            -4,
+            24,
+            0
+          ],
+          [
+            -4,
+            0,
+            28
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "21/1292",
+        "slowdown_coefficient_exact": "323/71"
+      },
+      "linear_equation_residual": 1.887379141862766e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "sign_seed": 946001,
+      "depth": 1,
+      "layer_sizes": [
+        192,
+        768
+      ],
+      "retained_hyperplanes": 960,
+      "visible_hyperplanes": 192,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 192
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.01625386996904025,
+      "source_slowdown_variational_coefficient": 4.54929577464789,
+      "exact_equitable_quotient": {
+        "classes": 3,
+        "class_sizes": [
+          192,
+          384,
+          384
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8
+          ],
+          [
+            -4,
+            24,
+            0
+          ],
+          [
+            -4,
+            0,
+            28
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "21/1292",
+        "slowdown_coefficient_exact": "323/71"
+      },
+      "linear_equation_residual": 1.2212453270876722e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "sign_seed": 946001,
+      "depth": 2,
+      "layer_sizes": [
+        192,
+        768,
+        5184
+      ],
+      "retained_hyperplanes": 6144,
+      "visible_hyperplanes": 192,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 192
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.016342786991547578,
+      "source_slowdown_variational_coefficient": 4.639376090938757,
+      "exact_equitable_quotient": {
+        "classes": 12,
+        "class_sizes": [
+          192,
+          384,
+          384,
+          192,
+          384,
+          768,
+          768,
+          768,
+          768,
+          384,
+          384,
+          768
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            24,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            0,
+            28,
+            0,
+            0,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          [
+            0,
+            -8,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -4,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "9535071947/583442221448",
+        "slowdown_coefficient_exact": "72930277681/15719845999"
+      },
+      "linear_equation_residual": 4.9960036108132044e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 4,
+      "faces": 32,
+      "sign_seed": null,
+      "depth": 2,
+      "layer_sizes": [
+        48,
+        192,
+        1296
+      ],
+      "retained_hyperplanes": 1536,
+      "visible_hyperplanes": 48,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 48
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.01634278699154759,
+      "source_slowdown_variational_coefficient": 4.639376090938767,
+      "exact_equitable_quotient": {
+        "classes": 12,
+        "class_sizes": [
+          48,
+          96,
+          96,
+          48,
+          96,
+          192,
+          192,
+          192,
+          192,
+          96,
+          96,
+          192
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            24,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            0,
+            28,
+            0,
+            0,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          [
+            0,
+            -8,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -4,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "9535071947/583442221448",
+        "slowdown_coefficient_exact": "72930277681/15719845999"
+      },
+      "linear_equation_residual": 2.886579864025407e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 4,
+      "faces": 32,
+      "sign_seed": "twist10",
+      "depth": 2,
+      "layer_sizes": [
+        48,
+        192,
+        1296
+      ],
+      "retained_hyperplanes": 1536,
+      "visible_hyperplanes": 48,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 48
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.016342786991547585,
+      "source_slowdown_variational_coefficient": 4.6393760909387645,
+      "exact_equitable_quotient": {
+        "classes": 12,
+        "class_sizes": [
+          48,
+          96,
+          96,
+          48,
+          96,
+          192,
+          192,
+          192,
+          192,
+          96,
+          96,
+          192
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            24,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            0,
+            28,
+            0,
+            0,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          [
+            0,
+            -8,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -4,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "9535071947/583442221448",
+        "slowdown_coefficient_exact": "72930277681/15719845999"
+      },
+      "linear_equation_residual": 1.4432899320127035e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 4,
+      "faces": 32,
+      "sign_seed": "twist01",
+      "depth": 2,
+      "layer_sizes": [
+        48,
+        192,
+        1296
+      ],
+      "retained_hyperplanes": 1536,
+      "visible_hyperplanes": 48,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 48
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.016342786991547585,
+      "source_slowdown_variational_coefficient": 4.6393760909387645,
+      "exact_equitable_quotient": {
+        "classes": 12,
+        "class_sizes": [
+          48,
+          96,
+          96,
+          48,
+          96,
+          192,
+          192,
+          192,
+          192,
+          96,
+          96,
+          192
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            24,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            0,
+            28,
+            0,
+            0,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          [
+            0,
+            -8,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -4,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "9535071947/583442221448",
+        "slowdown_coefficient_exact": "72930277681/15719845999"
+      },
+      "linear_equation_residual": 3.4416913763379853e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 4,
+      "faces": 32,
+      "sign_seed": "twist11",
+      "depth": 2,
+      "layer_sizes": [
+        48,
+        192,
+        1296
+      ],
+      "retained_hyperplanes": 1536,
+      "visible_hyperplanes": 48,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 48
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.01634278699154759,
+      "source_slowdown_variational_coefficient": 4.639376090938767,
+      "exact_equitable_quotient": {
+        "classes": 12,
+        "class_sizes": [
+          48,
+          96,
+          96,
+          48,
+          96,
+          192,
+          192,
+          192,
+          192,
+          96,
+          96,
+          192
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            24,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            0,
+            28,
+            0,
+            0,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          [
+            0,
+            -8,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -4,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "9535071947/583442221448",
+        "slowdown_coefficient_exact": "72930277681/15719845999"
+      },
+      "linear_equation_residual": 1.5543122344752192e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "sign_seed": null,
+      "depth": 2,
+      "layer_sizes": [
+        192,
+        768,
+        5184
+      ],
+      "retained_hyperplanes": 6144,
+      "visible_hyperplanes": 192,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 192
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.016342786991547575,
+      "source_slowdown_variational_coefficient": 4.639376090938753,
+      "exact_equitable_quotient": {
+        "classes": 12,
+        "class_sizes": [
+          192,
+          384,
+          384,
+          192,
+          384,
+          768,
+          768,
+          768,
+          768,
+          384,
+          384,
+          768
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            24,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            0,
+            28,
+            0,
+            0,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          [
+            0,
+            -8,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -4,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "9535071947/583442221448",
+        "slowdown_coefficient_exact": "72930277681/15719845999"
+      },
+      "linear_equation_residual": 8.326672684688674e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "sign_seed": "twist10",
+      "depth": 2,
+      "layer_sizes": [
+        192,
+        768,
+        5184
+      ],
+      "retained_hyperplanes": 6144,
+      "visible_hyperplanes": 192,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 192
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.016342786991547575,
+      "source_slowdown_variational_coefficient": 4.639376090938753,
+      "exact_equitable_quotient": {
+        "classes": 12,
+        "class_sizes": [
+          192,
+          384,
+          384,
+          192,
+          384,
+          768,
+          768,
+          768,
+          768,
+          384,
+          384,
+          768
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            24,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            0,
+            28,
+            0,
+            0,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          [
+            0,
+            -8,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -4,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "9535071947/583442221448",
+        "slowdown_coefficient_exact": "72930277681/15719845999"
+      },
+      "linear_equation_residual": 5.218048215738236e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "sign_seed": "twist01",
+      "depth": 2,
+      "layer_sizes": [
+        192,
+        768,
+        5184
+      ],
+      "retained_hyperplanes": 6144,
+      "visible_hyperplanes": 192,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 192
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.016342786991547575,
+      "source_slowdown_variational_coefficient": 4.639376090938753,
+      "exact_equitable_quotient": {
+        "classes": 12,
+        "class_sizes": [
+          192,
+          384,
+          384,
+          192,
+          384,
+          768,
+          768,
+          768,
+          768,
+          384,
+          384,
+          768
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            24,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            0,
+            28,
+            0,
+            0,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          [
+            0,
+            -8,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -4,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "9535071947/583442221448",
+        "slowdown_coefficient_exact": "72930277681/15719845999"
+      },
+      "linear_equation_residual": 5.218048215738236e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    },
+    {
+      "side": 8,
+      "faces": 128,
+      "sign_seed": "twist11",
+      "depth": 2,
+      "layer_sizes": [
+        192,
+        768,
+        5184
+      ],
+      "retained_hyperplanes": 6144,
+      "visible_hyperplanes": 192,
+      "visible_elastic_exit_rate_histogram": {
+        "16": 192
+      },
+      "first_exit_types": [
+        {
+          "support_edges": 6,
+          "total_elastic_rate": 24,
+          "visible_return_rate": 4,
+          "states": 4
+        },
+        {
+          "support_edges": 7,
+          "total_elastic_rate": 28,
+          "visible_return_rate": 4,
+          "states": 4
+        }
+      ],
+      "visible_green_average": 0.016342786991547575,
+      "source_slowdown_variational_coefficient": 4.639376090938753,
+      "exact_equitable_quotient": {
+        "classes": 12,
+        "class_sizes": [
+          192,
+          384,
+          384,
+          192,
+          384,
+          768,
+          768,
+          768,
+          768,
+          384,
+          384,
+          768
+        ],
+        "matrix": [
+          [
+            64,
+            -8,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            24,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          [
+            -4,
+            0,
+            28,
+            0,
+            0,
+            0,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          [
+            0,
+            -8,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -4,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -2,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -4,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            36
+          ]
+        ],
+        "source": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible_green_average_exact": "9535071947/583442221448",
+        "slowdown_coefficient_exact": "72930277681/15719845999"
+      },
+      "linear_equation_residual": 5.218048215738236e-15,
+      "scope": "Finite integer-hyperplane Dirichlet calculation in the specified fixed raw-sign sector; interpreting a large-p source bound requires the stated moment limit"
+    }
+  ]
+}

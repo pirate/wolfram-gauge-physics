@@ -156,6 +156,10 @@ within reaction range; uniformly placed pairs must generally search for
 one another. These five volumes do not by themselves prove an
 asymptotic scaling law for the uniform-start mean.
 
+The subsequent [Green-function derivation](fiber-encounter-recurrence.md)
+now establishes $\mathbb E_{\rm unif}T=\sqrt3 F\log F/(40\pi)+O(F)$
+and the resulting logarithmically broad newborn lifetime fluctuations.
+
 At the largest volume the unreduced position space has 67,100,672 states.
 The reduced calculation satisfies the mean-time equation to a maximum
 residual below $4\times10^{-11}$. The mean, occupation, and monotone

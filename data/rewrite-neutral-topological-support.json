@@ -1,0 +1,1117 @@
+{
+  "scope": "Intrinsic image rank of neutral-cycle homology in capped ribbon homology, not an energy or a physical gauge-group assignment.",
+  "ensembles": [
+    {
+      "relationships": 32,
+      "records": [
+        {
+          "preparation_seed": 109532000,
+          "neutral_cycle_count": 6,
+          "protected_dual_components": 7,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532001,
+          "neutral_cycle_count": 6,
+          "protected_dual_components": 6,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532002,
+          "neutral_cycle_count": 2,
+          "protected_dual_components": 3,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532003,
+          "neutral_cycle_count": 7,
+          "protected_dual_components": 8,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532004,
+          "neutral_cycle_count": 7,
+          "protected_dual_components": 7,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532005,
+          "neutral_cycle_count": 4,
+          "protected_dual_components": 5,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532006,
+          "neutral_cycle_count": 4,
+          "protected_dual_components": 5,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532007,
+          "neutral_cycle_count": 8,
+          "protected_dual_components": 8,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532008,
+          "neutral_cycle_count": 6,
+          "protected_dual_components": 7,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532009,
+          "neutral_cycle_count": 7,
+          "protected_dual_components": 8,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532010,
+          "neutral_cycle_count": 10,
+          "protected_dual_components": 10,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532011,
+          "neutral_cycle_count": 10,
+          "protected_dual_components": 10,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532012,
+          "neutral_cycle_count": 7,
+          "protected_dual_components": 8,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532013,
+          "neutral_cycle_count": 5,
+          "protected_dual_components": 6,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532014,
+          "neutral_cycle_count": 7,
+          "protected_dual_components": 7,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532015,
+          "neutral_cycle_count": 3,
+          "protected_dual_components": 4,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532016,
+          "neutral_cycle_count": 5,
+          "protected_dual_components": 5,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532017,
+          "neutral_cycle_count": 5,
+          "protected_dual_components": 6,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532018,
+          "neutral_cycle_count": 5,
+          "protected_dual_components": 6,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532019,
+          "neutral_cycle_count": 8,
+          "protected_dual_components": 8,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532020,
+          "neutral_cycle_count": 4,
+          "protected_dual_components": 5,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532021,
+          "neutral_cycle_count": 5,
+          "protected_dual_components": 6,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532022,
+          "neutral_cycle_count": 7,
+          "protected_dual_components": 8,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109532023,
+          "neutral_cycle_count": 10,
+          "protected_dual_components": 10,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        }
+      ],
+      "rank_counts": {
+        "0": 15,
+        "1": 9
+      },
+      "neutral_cycle_counts": [
+        6,
+        6,
+        2,
+        7,
+        7,
+        4,
+        4,
+        8,
+        6,
+        7,
+        10,
+        10,
+        7,
+        5,
+        7,
+        3,
+        5,
+        5,
+        5,
+        8,
+        4,
+        5,
+        7,
+        10
+      ]
+    },
+    {
+      "relationships": 128,
+      "records": [
+        {
+          "preparation_seed": 109628000,
+          "neutral_cycle_count": 20,
+          "protected_dual_components": 21,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628001,
+          "neutral_cycle_count": 27,
+          "protected_dual_components": 28,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628002,
+          "neutral_cycle_count": 26,
+          "protected_dual_components": 27,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628003,
+          "neutral_cycle_count": 25,
+          "protected_dual_components": 26,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628004,
+          "neutral_cycle_count": 29,
+          "protected_dual_components": 29,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628005,
+          "neutral_cycle_count": 32,
+          "protected_dual_components": 33,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628006,
+          "neutral_cycle_count": 25,
+          "protected_dual_components": 26,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628007,
+          "neutral_cycle_count": 33,
+          "protected_dual_components": 34,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628008,
+          "neutral_cycle_count": 26,
+          "protected_dual_components": 27,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628009,
+          "neutral_cycle_count": 25,
+          "protected_dual_components": 26,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628010,
+          "neutral_cycle_count": 28,
+          "protected_dual_components": 29,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628011,
+          "neutral_cycle_count": 22,
+          "protected_dual_components": 23,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628012,
+          "neutral_cycle_count": 23,
+          "protected_dual_components": 24,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628013,
+          "neutral_cycle_count": 28,
+          "protected_dual_components": 29,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628014,
+          "neutral_cycle_count": 25,
+          "protected_dual_components": 26,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628015,
+          "neutral_cycle_count": 25,
+          "protected_dual_components": 26,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628016,
+          "neutral_cycle_count": 29,
+          "protected_dual_components": 30,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628017,
+          "neutral_cycle_count": 26,
+          "protected_dual_components": 26,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628018,
+          "neutral_cycle_count": 23,
+          "protected_dual_components": 24,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628019,
+          "neutral_cycle_count": 22,
+          "protected_dual_components": 23,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628020,
+          "neutral_cycle_count": 30,
+          "protected_dual_components": 31,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628021,
+          "neutral_cycle_count": 27,
+          "protected_dual_components": 28,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628022,
+          "neutral_cycle_count": 27,
+          "protected_dual_components": 28,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 109628023,
+          "neutral_cycle_count": 24,
+          "protected_dual_components": 25,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        }
+      ],
+      "rank_counts": {
+        "0": 22,
+        "1": 2
+      },
+      "neutral_cycle_counts": [
+        20,
+        27,
+        26,
+        25,
+        29,
+        32,
+        25,
+        33,
+        26,
+        25,
+        28,
+        22,
+        23,
+        28,
+        25,
+        25,
+        29,
+        26,
+        23,
+        22,
+        30,
+        27,
+        27,
+        24
+      ]
+    },
+    {
+      "relationships": 512,
+      "records": [
+        {
+          "preparation_seed": 110012000,
+          "neutral_cycle_count": 90,
+          "protected_dual_components": 91,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012001,
+          "neutral_cycle_count": 109,
+          "protected_dual_components": 109,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012002,
+          "neutral_cycle_count": 104,
+          "protected_dual_components": 105,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012003,
+          "neutral_cycle_count": 105,
+          "protected_dual_components": 106,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012004,
+          "neutral_cycle_count": 91,
+          "protected_dual_components": 92,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012005,
+          "neutral_cycle_count": 89,
+          "protected_dual_components": 90,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012006,
+          "neutral_cycle_count": 122,
+          "protected_dual_components": 123,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012007,
+          "neutral_cycle_count": 104,
+          "protected_dual_components": 105,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012008,
+          "neutral_cycle_count": 93,
+          "protected_dual_components": 94,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012009,
+          "neutral_cycle_count": 98,
+          "protected_dual_components": 99,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012010,
+          "neutral_cycle_count": 112,
+          "protected_dual_components": 113,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012011,
+          "neutral_cycle_count": 103,
+          "protected_dual_components": 104,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012012,
+          "neutral_cycle_count": 93,
+          "protected_dual_components": 94,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012013,
+          "neutral_cycle_count": 104,
+          "protected_dual_components": 105,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012014,
+          "neutral_cycle_count": 111,
+          "protected_dual_components": 112,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012015,
+          "neutral_cycle_count": 107,
+          "protected_dual_components": 107,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 1,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012016,
+          "neutral_cycle_count": 109,
+          "protected_dual_components": 110,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012017,
+          "neutral_cycle_count": 108,
+          "protected_dual_components": 109,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012018,
+          "neutral_cycle_count": 110,
+          "protected_dual_components": 111,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012019,
+          "neutral_cycle_count": 108,
+          "protected_dual_components": 109,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012020,
+          "neutral_cycle_count": 92,
+          "protected_dual_components": 93,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012021,
+          "neutral_cycle_count": 103,
+          "protected_dual_components": 104,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012022,
+          "neutral_cycle_count": 114,
+          "protected_dual_components": 115,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        },
+        {
+          "preparation_seed": 110012023,
+          "neutral_cycle_count": 103,
+          "protected_dual_components": 104,
+          "raw_connected_components": 1,
+          "neutral_image_rank": 0,
+          "ribbon_genus": 1,
+          "capped_homology_rank": 2
+        }
+      ],
+      "rank_counts": {
+        "0": 22,
+        "1": 2
+      },
+      "neutral_cycle_counts": [
+        90,
+        109,
+        104,
+        105,
+        91,
+        89,
+        122,
+        104,
+        93,
+        98,
+        112,
+        103,
+        93,
+        104,
+        111,
+        107,
+        109,
+        108,
+        110,
+        108,
+        92,
+        103,
+        114,
+        103
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "neutral_cycle_count": 1,
+      "protected_dual_components": 1,
+      "raw_connected_components": 1,
+      "neutral_image_rank": 1,
+      "ribbon_genus": 1,
+      "capped_homology_rank": 2,
+      "exact_matrix_rank": 1
+    },
+    {
+      "state": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "neutral_cycle_count": 1,
+      "protected_dual_components": 2,
+      "raw_connected_components": 1,
+      "neutral_image_rank": 0,
+      "ribbon_genus": 1,
+      "capped_homology_rank": 2,
+      "exact_matrix_rank": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "neutral_cycle_count": 3,
+      "protected_dual_components": 4,
+      "raw_connected_components": 1,
+      "neutral_image_rank": 0,
+      "ribbon_genus": 0,
+      "capped_homology_rank": 0,
+      "exact_matrix_rank": 0
+    }
+  ],
+  "exact_seed_growth_matrix_comparisons": 98,
+  "restoration_witness": {
+    "initial_state": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        4,
+        1,
+        3
+      ],
+      [
+        5,
+        4,
+        5
+      ]
+    ],
+    "initial_atom_renaming": {
+      "1": 0,
+      "2": 1,
+      "0": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5
+    },
+    "shortest_event_count": 2,
+    "steps": [
+      {
+        "source": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            4,
+            5
+          ]
+        ],
+        "event": [
+          "neutral",
+          0,
+          1,
+          2
+        ],
+        "fresh_atom": 6,
+        "raw_target": [
+          [
+            0,
+            6,
+            1
+          ],
+          [
+            6,
+            1,
+            3
+          ],
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            4,
+            5
+          ]
+        ],
+        "target_atom_renaming": {
+          "0": 0,
+          "6": 1,
+          "1": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5
+        },
+        "normalized_target": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            4,
+            5
+          ]
+        ],
+        "neutral_image_rank": 0
+      },
+      {
+        "source": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            5,
+            4,
+            5
+          ]
+        ],
+        "event": [
+          "child_child",
+          1,
+          2,
+          2
+        ],
+        "fresh_atom": 6,
+        "raw_target": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            4,
+            6,
+            2
+          ],
+          [
+            5,
+            4,
+            5
+          ]
+        ],
+        "target_atom_renaming": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "6": 3,
+          "4": 4,
+          "5": 5
+        },
+        "normalized_target": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            0
+          ],
+          [
+            4,
+            3,
+            2
+          ],
+          [
+            5,
+            4,
+            5
+          ]
+        ],
+        "neutral_image_rank": 1
+      }
+    ]
+  },
+  "same_class_certificate": {
+    "scope": "The same transported topological class returns to neutral support; not a closed raw history, electric charge, or amplitude.",
+    "steps": [
+      {
+        "event_kind": "neutral",
+        "target_atom_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "transported_cycle": [
+          1,
+          -1,
+          0,
+          -1,
+          0,
+          0
+        ]
+      },
+      {
+        "event_kind": "child_child",
+        "target_atom_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "transported_cycle": [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "final_transported_class": [
+      -1,
+      0
+    ],
+    "final_neutral_core_classes": [
+      {
+        "core": [
+          0,
+          1
+        ],
+        "capped_class": [
+          -1,
+          0
+        ],
+        "same_transported_class_up_to_orientation": true
+      },
+      {
+        "core": [
+          3
+        ],
+        "capped_class": [
+          0,
+          0
+        ],
+        "same_transported_class_up_to_orientation": false
+      }
+    ]
+  }
+}
