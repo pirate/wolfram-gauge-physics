@@ -1,0 +1,23 @@
+README.md
+  s_33c6c7a35bd0ca::t_ec8c6cba1984e9 493-496,499-500
+data/rewrite-vortex-time-correlations.json
+  s_33c6c7a35bd0ca::t_0e02000afd735d 1-4817
+tools/rewrite_vortex_time_correlations.py
+  s_33c6c7a35bd0ca::t_44f4e7ca377fb8 1-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "10ad718a5503eb20365076d124cee2d02df9ab2d",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
