@@ -202,7 +202,8 @@
       },
       "first_passage": {
         "rows": {
-          "reachable_tagged_states": 65169,
+          "number_of_starts": 3,
+          "tagged_states_reachable_from_any_start": 65169,
           "iterations": 68,
           "bounds": [
             "16155762397925/72057594037927936",
@@ -210,7 +211,8 @@
           ]
         },
         "atoms": {
-          "reachable_tagged_states": 2826557,
+          "number_of_starts": 3,
+          "tagged_states_reachable_from_any_start": 2826557,
           "iterations": 69,
           "bounds": [
             "386517/72057594037927936",
@@ -635,7 +637,8 @@
       },
       "first_passage": {
         "rows": {
-          "reachable_tagged_states": 65169,
+          "number_of_starts": 3,
+          "tagged_states_reachable_from_any_start": 65169,
           "iterations": 68,
           "bounds": [
             "6793881172967/36028797018963968",
@@ -643,7 +646,8 @@
           ]
         },
         "atoms": {
-          "reachable_tagged_states": 2826557,
+          "number_of_starts": 3,
+          "tagged_states_reachable_from_any_start": 2826557,
           "iterations": 69,
           "bounds": [
             "68983/72057594037927936",
@@ -1078,7 +1082,8 @@
       },
       "first_passage": {
         "rows": {
-          "reachable_tagged_states": 65169,
+          "number_of_starts": 3,
+          "tagged_states_reachable_from_any_start": 65169,
           "iterations": 68,
           "bounds": [
             "3389847442115/18014398509481984",
@@ -1086,7 +1091,8 @@
           ]
         },
         "atoms": {
-          "reachable_tagged_states": 2826557,
+          "number_of_starts": 3,
+          "tagged_states_reachable_from_any_start": 2826557,
           "iterations": 69,
           "bounds": [
             "137221/36028797018963968",
@@ -1512,7 +1518,8 @@
       },
       "first_passage": {
         "rows": {
-          "reachable_tagged_states": 107711,
+          "number_of_starts": 1,
+          "tagged_states_reachable_from_any_start": 107711,
           "iterations": 59,
           "bounds": [
             "1605455361147/9007199254740992",
@@ -1520,7 +1527,8 @@
           ]
         },
         "atoms": {
-          "reachable_tagged_states": 5442500,
+          "number_of_starts": 1,
+          "tagged_states_reachable_from_any_start": 5442500,
           "iterations": 60,
           "bounds": [
             "129237/72057594037927936",

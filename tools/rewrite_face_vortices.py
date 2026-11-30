@@ -34,9 +34,14 @@ from rewrite_face_chirality import face_transport
 from rewrite_face_curvature import transported_face_labels
 
 
-def vortices(state):
+def vertex_phases(state):
     paths, twin, owner, holonomy = face_transport(state)
     phase = [sum(holonomy[owner[v, p]] for p in range(3)) % 3 for v in range(len(state))]
+    return paths, twin, owner, holonomy, phase
+
+
+def vortices(state):
+    paths, twin, owner, holonomy, phase = vertex_phases(state)
     winding, adjacency = [], []
     for path in paths:
         neighbors = [owner[twin[d]] for d in path]

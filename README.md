@@ -466,8 +466,8 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   In one 20-relationship history both signs remain trackable as every
   original atom and relationship is replaced. Each time a sign moves,
   it crosses a surviving edge while its partner stays on its face.
-  Such histories can be rare. In smaller graphs the pair count can
-  persist even when a single rewrite moves both signs at once.
+  Three domain walls connect the signs. The pair can move farther apart
+  even as the total number of edges between unlike phases falls.
   [Pair creation](tools/rewrite_face_vortices.py) ·
   [Replacement probabilities](tools/rewrite_vortex_replacement.py) ·
   [Vortex motion](tools/rewrite_vortex_motion.py).

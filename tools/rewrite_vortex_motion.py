@@ -23,7 +23,7 @@ from random import Random
 
 from rewrite_completed_transport import flips, patch_sectors
 from rewrite_face_curvature import transported_face_labels
-from rewrite_face_vortices import distance, vortices
+from rewrite_face_vortices import distance, vertex_phases, vortices
 from rewrite_growth_classification import substitute
 
 
@@ -50,6 +50,38 @@ def displacement(event, winding, owner):
     return moved, (new_winding, new_owner, adjacency, labels)
 
 
+def domain_walls(state, winding):
+    """Each of the three phase boundaries carries the entire signed winding.
+
+    Around a face the cyclic word of phases is closed. The net number of
+    crossings k -> k+1 minus k+1 -> k is the same for every k: entries and
+    exits balance at each residue. Summing all three gives 3*winding(f).
+    Orient each unlike-phase bond's dual edge by the positive crossing. Each
+    class is an integral flow with divergence exactly winding. For an isolated
+    unit pair each class must contain a directed path between the two signs.
+    Paths from different classes use disjoint edges. Their total length is
+    at least three times the dual distance. With several vortices, flow
+    decomposition gives the same bound with minimum total matching distance
+    between positive and negative units. Cycles can contribute extra length.
+    """
+    _, twin, owner, _, phase = vertex_phases(state)
+    adjacency = [[set() for _ in winding] for _ in range(3)]
+    balance = [[0]*len(winding) for _ in range(3)]
+    lengths = [0, 0, 0]
+    for dart, opposite in twin.items():
+        k = phase[dart[0]]
+        if (phase[opposite[0]]-k) % 3 == 1:
+            f, g = owner[dart], owner[opposite]
+            adjacency[k][f].add(g)
+            balance[k][f] += 1
+            balance[k][g] -= 1
+            lengths[k] += 1
+    assert all(divergence == winding for divergence in balance)
+    pair = winding.index(1), winding.index(-1)
+    return {'unlike_phase_edges': sum(lengths), 'edges_by_phase_boundary': lengths,
+            'shortest_directed_paths': [distance(graph, *pair) for graph in adjacency]}
+
+
 def witness(initial, seed):
     rng = Random(seed)
     state = initial
@@ -61,6 +93,8 @@ def witness(initial, seed):
     initial_reading = [winding.index(s) for s in (1, -1)]
     old_distance = distance(adj, *initial_reading)
     distance_changes = []
+    walls = domain_walls(state, winding)
+    first_walls = walls
     last = rows_gone = None
     while original:
         # Competition between moves is deliberately biased in this existence
@@ -85,9 +119,14 @@ def witness(initial, seed):
         # new graph with both old signs transported, then with their new faces.
         geometry_distance = distance(adj, *(labels[f] for f in old_signs))
         new_distance = distance(adj, *signs)
+        after_walls = domain_walls(event['target'], winding)
+        assert all(new_distance <= d <= n for d, n in zip(after_walls['shortest_directed_paths'],
+                                                           after_walls['edges_by_phase_boundary']))
         if old_distance != geometry_distance or geometry_distance != new_distance:
             distance_changes.append({'flip': len(removed)+1, 'before': old_distance,
-                                     'after_geometry_change': geometry_distance, 'after_sign_readout': new_distance})
+                                     'after_geometry_change': geometry_distance, 'after_sign_readout': new_distance,
+                                     'domain_walls_before': walls, 'domain_walls_after': after_walls})
+        walls = after_walls
         separation[new_distance] += 1
         old_distance = new_distance
         moves[moved] += 1
@@ -102,6 +141,7 @@ def witness(initial, seed):
             'all_original_rows_consumed_at_flip': rows_gone,
             'moves_by_sign_zero_means_stationary': dict(sorted(moves.items())),
             'dual_distance_counts': dict(sorted(separation.items())), 'distance_changes': distance_changes,
+            'initial_domain_walls': first_walls, 'final_domain_walls': walls,
             'signed_faces_in_initial_labeling': [initial_reading]+readings}
 
 

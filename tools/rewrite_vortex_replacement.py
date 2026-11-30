@@ -149,7 +149,8 @@ def probability(moves, exits, starts, field, m):
         low = (matrix @ low + boundary)//m
         high = (matrix @ high + boundary + m-1)//m
         iterations += 1
-    return {'reachable_tagged_states': size, 'iterations': iterations, 'bounds': [
+    return {'number_of_starts': len(starts), 'tagged_states_reachable_from_any_start': size,
+            'iterations': iterations, 'bounds': [
         [str(Fraction(int(v[i]), scale)) for v in (low, high)] for i in roots]}
 
 
