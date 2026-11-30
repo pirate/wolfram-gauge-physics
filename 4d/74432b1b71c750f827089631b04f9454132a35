@@ -1,0 +1,29 @@
+tools/rewrite_face_vortices.py
+  s_33c6c7a35bd0ca::t_c0903056e4a01f 1-134,137-144
+  s_33c6c7a35bd0ca::t_5ed6f3b093e0a9 135-136,145-149
+data/rewrite-face-vortices.json
+  s_33c6c7a35bd0ca::t_c0903056e4a01f 1-128,131-171,174-190,193-209,212-233,236-254,257-274,277-278
+  s_33c6c7a35bd0ca::t_1ce3113f0b49f1 129-130,172-173,191-192,210-211,234-235,255-256,275-276
+tools/rewrite_face_curvature.py
+  s_33c6c7a35bd0ca::t_c0903056e4a01f 61,67-73
+tools/rewrite_face_chirality.py
+  s_33c6c7a35bd0ca::t_c0903056e4a01f 49,62-66
+README.md
+  s_33c6c7a35bd0ca::t_46d97e26e8a5ac 462-469
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4d74432b1b71c750f827089631b04f9454132a35",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
