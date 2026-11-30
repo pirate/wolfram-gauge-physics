@@ -1,0 +1,2056 @@
+{
+  "scope": "Graph collapse for every connected growth patch, followed by the explicitly declared boundary quotients. No symplectic or deterministic transport assumed.",
+  "source_states": [
+    [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        4,
+        1,
+        3
+      ],
+      [
+        4,
+        5,
+        5
+      ]
+    ]
+  ],
+  "raw_growth_cases": 1216,
+  "cases_with_torsion_in_common_quotient": 0,
+  "same_genus_positive_form_loss_count": 108,
+  "same_genus_positive_form_loss_example": {
+    "source": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        4,
+        1,
+        3
+      ],
+      [
+        4,
+        5,
+        5
+      ]
+    ],
+    "occurrence": 0,
+    "rhs": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        2
+      ]
+    ],
+    "target": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        4,
+        1,
+        3
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        7,
+        8,
+        0
+      ]
+    ],
+    "outside_return": [
+      1,
+      2,
+      0
+    ],
+    "old_handle_rank": 2,
+    "new_handle_rank": 2,
+    "old_protected_rank": 2,
+    "new_protected_rank": 0,
+    "common_quotient_rank": 1,
+    "relation_dimension": 3,
+    "common_quotient_torsion_orders": [],
+    "old_ambiguity_rank": 1,
+    "new_freedom_rank": 1,
+    "fresh_graph_flat_directions": 1,
+    "released_old_boundary_directions": 0,
+    "collapse_descends_to_capped_homology": false,
+    "capped_isomorphism": false,
+    "relation_isotropic": false,
+    "graph_homology_collapse": [
+      [
+        1,
+        0,
+        -1,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "relation_columns": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "relation_raw_generators": [
+      [
+        1,
+        0,
+        -1,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "old_boundary_ambiguity_columns": [
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        -1,
+        0
+      ]
+    ],
+    "old_flat_field_lift_columns": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "new_boundary_circulation_response": [
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "old_intersection_form": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "new_intersection_form": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "relation_pairing_obstruction": [
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ]
+    ],
+    "descended_collapse": null,
+    "catalogue_rule_index": 7
+  },
+  "mode_conversion_counts": [
+    {
+      "old_flat_lost": 0,
+      "old_boundary_released": 0,
+      "fresh_flat_directions": 0,
+      "count": 518
+    },
+    {
+      "old_flat_lost": 0,
+      "old_boundary_released": 1,
+      "fresh_flat_directions": 1,
+      "count": 148
+    },
+    {
+      "old_flat_lost": 0,
+      "old_boundary_released": 2,
+      "fresh_flat_directions": 0,
+      "count": 98
+    },
+    {
+      "old_flat_lost": 1,
+      "old_boundary_released": 0,
+      "fresh_flat_directions": 1,
+      "count": 256
+    },
+    {
+      "old_flat_lost": 2,
+      "old_boundary_released": 0,
+      "fresh_flat_directions": 0,
+      "count": 196
+    }
+  ],
+  "counts": [
+    {
+      "old_rank": 0,
+      "new_rank": 0,
+      "common_rank": 0,
+      "isomorphism": true,
+      "isotropic": true,
+      "count": 98
+    },
+    {
+      "old_rank": 0,
+      "new_rank": 2,
+      "common_rank": 0,
+      "isomorphism": false,
+      "isotropic": false,
+      "count": 206
+    },
+    {
+      "old_rank": 2,
+      "new_rank": 0,
+      "common_rank": 0,
+      "isomorphism": false,
+      "isotropic": false,
+      "count": 196
+    },
+    {
+      "old_rank": 2,
+      "new_rank": 2,
+      "common_rank": 1,
+      "isomorphism": false,
+      "isotropic": false,
+      "count": 256
+    },
+    {
+      "old_rank": 2,
+      "new_rank": 2,
+      "common_rank": 2,
+      "isomorphism": true,
+      "isotropic": true,
+      "count": 420
+    },
+    {
+      "old_rank": 2,
+      "new_rank": 4,
+      "common_rank": 2,
+      "isomorphism": false,
+      "isotropic": false,
+      "count": 40
+    }
+  ],
+  "examples": [
+    {
+      "source": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "occurrence": 0,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "outside_return": [
+        2,
+        0,
+        1
+      ],
+      "old_handle_rank": 0,
+      "new_handle_rank": 0,
+      "old_protected_rank": 0,
+      "new_protected_rank": 0,
+      "common_quotient_rank": 0,
+      "relation_dimension": 0,
+      "common_quotient_torsion_orders": [],
+      "old_ambiguity_rank": 0,
+      "new_freedom_rank": 0,
+      "fresh_graph_flat_directions": 0,
+      "released_old_boundary_directions": 0,
+      "collapse_descends_to_capped_homology": true,
+      "capped_isomorphism": true,
+      "relation_isotropic": true,
+      "graph_homology_collapse": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "relation_columns": [],
+      "relation_raw_generators": [],
+      "old_boundary_ambiguity_columns": [],
+      "old_flat_field_lift_columns": [
+        [],
+        [],
+        []
+      ],
+      "new_boundary_circulation_response": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "old_intersection_form": [],
+      "new_intersection_form": [],
+      "relation_pairing_obstruction": [],
+      "descended_collapse": [],
+      "catalogue_rule_index": 0
+    },
+    {
+      "source": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "occurrence": 0,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "outside_return": [
+        2,
+        0,
+        1
+      ],
+      "old_handle_rank": 0,
+      "new_handle_rank": 2,
+      "old_protected_rank": 0,
+      "new_protected_rank": 2,
+      "common_quotient_rank": 0,
+      "relation_dimension": 2,
+      "common_quotient_torsion_orders": [],
+      "old_ambiguity_rank": 0,
+      "new_freedom_rank": 2,
+      "fresh_graph_flat_directions": 1,
+      "released_old_boundary_directions": 1,
+      "collapse_descends_to_capped_homology": true,
+      "capped_isomorphism": false,
+      "relation_isotropic": false,
+      "graph_homology_collapse": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "relation_columns": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "relation_raw_generators": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "old_boundary_ambiguity_columns": [],
+      "old_flat_field_lift_columns": [
+        [],
+        [],
+        []
+      ],
+      "new_boundary_circulation_response": [
+        [],
+        []
+      ],
+      "old_intersection_form": [],
+      "new_intersection_form": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "relation_pairing_obstruction": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "descended_collapse": [],
+      "catalogue_rule_index": 7
+    },
+    {
+      "source": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "occurrence": 0,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "outside_return": [
+        1,
+        2,
+        0
+      ],
+      "old_handle_rank": 2,
+      "new_handle_rank": 2,
+      "old_protected_rank": 1,
+      "new_protected_rank": 1,
+      "common_quotient_rank": 2,
+      "relation_dimension": 2,
+      "common_quotient_torsion_orders": [],
+      "old_ambiguity_rank": 0,
+      "new_freedom_rank": 0,
+      "fresh_graph_flat_directions": 0,
+      "released_old_boundary_directions": 0,
+      "collapse_descends_to_capped_homology": true,
+      "capped_isomorphism": true,
+      "relation_isotropic": true,
+      "graph_homology_collapse": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "relation_columns": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "relation_raw_generators": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "old_boundary_ambiguity_columns": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "old_flat_field_lift_columns": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "new_boundary_circulation_response": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "old_intersection_form": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "new_intersection_form": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "relation_pairing_obstruction": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "descended_collapse": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "catalogue_rule_index": 0
+    },
+    {
+      "source": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "occurrence": 0,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "outside_return": [
+        1,
+        2,
+        0
+      ],
+      "old_handle_rank": 2,
+      "new_handle_rank": 2,
+      "old_protected_rank": 1,
+      "new_protected_rank": 1,
+      "common_quotient_rank": 1,
+      "relation_dimension": 3,
+      "common_quotient_torsion_orders": [],
+      "old_ambiguity_rank": 1,
+      "new_freedom_rank": 1,
+      "fresh_graph_flat_directions": 1,
+      "released_old_boundary_directions": 0,
+      "collapse_descends_to_capped_homology": false,
+      "capped_isomorphism": false,
+      "relation_isotropic": false,
+      "graph_homology_collapse": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "relation_columns": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "relation_raw_generators": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "old_boundary_ambiguity_columns": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "old_flat_field_lift_columns": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "new_boundary_circulation_response": [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "old_intersection_form": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "new_intersection_form": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "relation_pairing_obstruction": [
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          0
+        ]
+      ],
+      "descended_collapse": null,
+      "catalogue_rule_index": 7
+    },
+    {
+      "source": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "occurrence": 0,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "outside_return": [
+        1,
+        2,
+        0
+      ],
+      "old_handle_rank": 2,
+      "new_handle_rank": 0,
+      "old_protected_rank": 1,
+      "new_protected_rank": 0,
+      "common_quotient_rank": 0,
+      "relation_dimension": 2,
+      "common_quotient_torsion_orders": [],
+      "old_ambiguity_rank": 2,
+      "new_freedom_rank": 0,
+      "fresh_graph_flat_directions": 0,
+      "released_old_boundary_directions": 0,
+      "collapse_descends_to_capped_homology": false,
+      "capped_isomorphism": false,
+      "relation_isotropic": false,
+      "graph_homology_collapse": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "relation_columns": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "relation_raw_generators": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "old_boundary_ambiguity_columns": [
+        [
+          -1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0
+        ]
+      ],
+      "old_flat_field_lift_columns": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "new_boundary_circulation_response": [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "old_intersection_form": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "new_intersection_form": [],
+      "relation_pairing_obstruction": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "descended_collapse": null,
+      "catalogue_rule_index": 24
+    },
+    {
+      "source": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "occurrence": 3,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          7,
+          8,
+          5
+        ]
+      ],
+      "outside_return": [
+        0,
+        2,
+        1
+      ],
+      "old_handle_rank": 2,
+      "new_handle_rank": 4,
+      "old_protected_rank": 2,
+      "new_protected_rank": 4,
+      "common_quotient_rank": 2,
+      "relation_dimension": 4,
+      "common_quotient_torsion_orders": [],
+      "old_ambiguity_rank": 0,
+      "new_freedom_rank": 2,
+      "fresh_graph_flat_directions": 1,
+      "released_old_boundary_directions": 1,
+      "collapse_descends_to_capped_homology": true,
+      "capped_isomorphism": false,
+      "relation_isotropic": false,
+      "graph_homology_collapse": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "relation_columns": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "relation_raw_generators": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "old_boundary_ambiguity_columns": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "old_flat_field_lift_columns": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "new_boundary_circulation_response": [
+        [
+          0,
+          0
+        ]
+      ],
+      "old_intersection_form": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "new_intersection_form": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "relation_pairing_obstruction": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "descended_collapse": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "catalogue_rule_index": 7
+    }
+  ],
+  "boundary_circulation_restoration": {
+    "first_growth": {
+      "source": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "occurrence": 0,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "outside_return": [
+        1,
+        2,
+        0
+      ],
+      "old_handle_rank": 2,
+      "new_handle_rank": 2,
+      "old_protected_rank": 1,
+      "new_protected_rank": 1,
+      "common_quotient_rank": 1,
+      "relation_dimension": 3,
+      "common_quotient_torsion_orders": [],
+      "old_ambiguity_rank": 1,
+      "new_freedom_rank": 1,
+      "fresh_graph_flat_directions": 1,
+      "released_old_boundary_directions": 0,
+      "collapse_descends_to_capped_homology": false,
+      "capped_isomorphism": false,
+      "relation_isotropic": false,
+      "graph_homology_collapse": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "relation_columns": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "relation_raw_generators": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "old_boundary_ambiguity_columns": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "old_flat_field_lift_columns": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "new_boundary_circulation_response": [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "old_intersection_form": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "new_intersection_form": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "relation_pairing_obstruction": [
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          0
+        ]
+      ],
+      "descended_collapse": null,
+      "catalogue_rule_index": 7
+    },
+    "second_growth": {
+      "source": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "occurrence": 2,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          6,
+          4,
+          7
+        ],
+        [
+          7,
+          8,
+          8
+        ]
+      ],
+      "outside_return": [
+        0,
+        2,
+        1
+      ],
+      "old_handle_rank": 2,
+      "new_handle_rank": 2,
+      "old_protected_rank": 1,
+      "new_protected_rank": 1,
+      "common_quotient_rank": 1,
+      "relation_dimension": 3,
+      "common_quotient_torsion_orders": [],
+      "old_ambiguity_rank": 1,
+      "new_freedom_rank": 1,
+      "fresh_graph_flat_directions": 0,
+      "released_old_boundary_directions": 1,
+      "collapse_descends_to_capped_homology": false,
+      "capped_isomorphism": false,
+      "relation_isotropic": false,
+      "graph_homology_collapse": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "relation_columns": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "relation_raw_generators": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0
+        ]
+      ],
+      "old_boundary_ambiguity_columns": [
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          1,
+          -1,
+          0
+        ]
+      ],
+      "old_flat_field_lift_columns": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "new_boundary_circulation_response": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "old_intersection_form": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "new_intersection_form": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "relation_pairing_obstruction": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          1,
+          0
+        ]
+      ],
+      "descended_collapse": null
+    },
+    "second_catalogue_rule_index": 24,
+    "combined_graph_collapse": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        1,
+        0
+      ]
+    ],
+    "combined_boundary_defect": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "direct_endpoint_relation": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "direct_relation_dimension": 2,
+    "pairwise_composed_relation_dimension": 3,
+    "direct_pairing_obstruction": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "restored_capped_collapse": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "collective_protected_form_comparison": {
+    "source": {
+      "individual_closed_edge_form_rank": 2,
+      "collective_form": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "collective_form_rank": 2,
+      "neutral_handle_subspace_rank": 0,
+      "neutral_handle_generators": [
+        [],
+        []
+      ]
+    },
+    "target": {
+      "individual_closed_edge_form_rank": 0,
+      "collective_form": [
+        [
+          "2/3",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "collective_form_rank": 2,
+      "neutral_handle_subspace_rank": 0,
+      "neutral_handle_generators": [
+        [],
+        []
+      ]
+    }
+  }
+}

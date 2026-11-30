@@ -1,0 +1,8135 @@
+{
+  "scope": "Flatness factorization from raw patches. Vertex reflection is a classification device, not an added raw event.",
+  "patch_sectors": [
+    {
+      "transparent": false,
+      "sector": "intrinsically_nonflat",
+      "count": 69
+    },
+    {
+      "transparent": false,
+      "sector": "preserving",
+      "count": 19
+    },
+    {
+      "transparent": false,
+      "sector": "reflecting",
+      "count": 15
+    },
+    {
+      "transparent": true,
+      "sector": "intrinsically_nonflat",
+      "count": 45
+    },
+    {
+      "transparent": true,
+      "sector": "reflecting",
+      "count": 4
+    }
+  ],
+  "patch_records": [
+    {
+      "catalogue_index": 0,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 1,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 2,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 3,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 4,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 5,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 6,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 7,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 8,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 9,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 10,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 11,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 12,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 13,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 14,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 15,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 16,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 17,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 18,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 19,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 20,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 21,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 22,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 23,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 24,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 25,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 26,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 27,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 28,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 29,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 30,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 31,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 32,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          1,
+          4
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 33,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 34,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 35,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 36,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 37,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 38,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 39,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 40,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 41,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 42,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 43,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 44,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 45,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 46,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 47,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 48,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 49,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 50,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 51,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 52,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 53,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 54,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 55,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 56,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 57,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 58,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 59,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 60,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 61,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 62,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 63,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 64,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 65,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 66,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 67,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 68,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 69,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 70,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 71,
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 72,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 73,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 74,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 75,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 76,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 77,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 78,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 79,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 80,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          1,
+          4
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 81,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 82,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 83,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 84,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 85,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 86,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 87,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 88,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 89,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 90,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 91,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 92,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 93,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 94,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 95,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 96,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 97,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 98,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 99,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 100,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 101,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 102,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 103,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 104,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 105,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 106,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 107,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 108,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          5,
+          1,
+          4
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 109,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 110,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 111,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 112,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 113,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 114,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 115,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 116,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 117,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 118,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          5,
+          1,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 119,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 120,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 121,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 122,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 123,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 124,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 125,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 126,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 127,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 128,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 129,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 130,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          1,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 131,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 132,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 133,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 134,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 135,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 136,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          1,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 137,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 138,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          3
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 139,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          3
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 140,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 141,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 142,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 143,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 144,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          4
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 145,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          4
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "sector": "preserving",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "catalogue_index": 146,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 147,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 148,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 149,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": true,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "catalogue_index": 150,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    },
+    {
+      "catalogue_index": 151,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "sector": "intrinsically_nonflat",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": null
+    }
+  ],
+  "source_states_examined": 114,
+  "raw_growth_cases": 73264,
+  "flat_source_count": 9,
+  "all_flat_sources_have_no_flat_single_vertex_reflection": true,
+  "source_statistics": [
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          0,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          2,
+          0
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          1,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          0
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          4,
+          0,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          0,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          0
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          5,
+          1,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          0,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          5,
+          0,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          4
+        ],
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          3
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          0
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          4
+        ],
+        [
+          3,
+          0,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          3
+        ],
+        [
+          4,
+          0,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          4
+        ],
+        [
+          3,
+          5,
+          0
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          5,
+          0,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          3
+        ],
+        [
+          5,
+          4,
+          0
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          3
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          3
+        ],
+        [
+          2,
+          5,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          4
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          2,
+          5,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 1,
+      "full_catalogue_flat_successors": 19,
+      "transparent_flat_successors": 4
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          1,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          3
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          5,
+          0,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          0
+        ]
+      ],
+      "flat": true,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 76,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": true,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 76,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "flat": true,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 76,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "flat": true,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 76,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "flat": true,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 76,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": true,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 76,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "flat": true,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 76,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "flat": true,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 76,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "flat": true,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    },
+    {
+      "state": [
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          3
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          3,
+          0,
+          5
+        ],
+        [
+          5,
+          1,
+          6
+        ],
+        [
+          6,
+          2,
+          7
+        ],
+        [
+          7,
+          0,
+          8
+        ],
+        [
+          8,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          4,
+          0,
+          6
+        ],
+        [
+          6,
+          1,
+          7
+        ],
+        [
+          7,
+          2,
+          8
+        ],
+        [
+          8,
+          3,
+          9
+        ],
+        [
+          9,
+          0,
+          10
+        ],
+        [
+          10,
+          1,
+          11
+        ],
+        [
+          11,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          5,
+          0,
+          7
+        ],
+        [
+          7,
+          1,
+          8
+        ],
+        [
+          8,
+          2,
+          9
+        ],
+        [
+          9,
+          3,
+          10
+        ],
+        [
+          10,
+          4,
+          11
+        ],
+        [
+          11,
+          0,
+          12
+        ],
+        [
+          12,
+          1,
+          13
+        ],
+        [
+          13,
+          2,
+          14
+        ],
+        [
+          14,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          6
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          6,
+          0,
+          8
+        ],
+        [
+          8,
+          1,
+          9
+        ],
+        [
+          9,
+          2,
+          10
+        ],
+        [
+          10,
+          3,
+          11
+        ],
+        [
+          11,
+          4,
+          12
+        ],
+        [
+          12,
+          5,
+          13
+        ],
+        [
+          13,
+          0,
+          14
+        ],
+        [
+          14,
+          1,
+          15
+        ],
+        [
+          15,
+          2,
+          16
+        ],
+        [
+          16,
+          3,
+          17
+        ],
+        [
+          17,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          7
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          7,
+          0,
+          9
+        ],
+        [
+          9,
+          1,
+          10
+        ],
+        [
+          10,
+          2,
+          11
+        ],
+        [
+          11,
+          3,
+          12
+        ],
+        [
+          12,
+          4,
+          13
+        ],
+        [
+          13,
+          5,
+          14
+        ],
+        [
+          14,
+          6,
+          15
+        ],
+        [
+          15,
+          0,
+          16
+        ],
+        [
+          16,
+          1,
+          17
+        ],
+        [
+          17,
+          2,
+          18
+        ],
+        [
+          18,
+          3,
+          19
+        ],
+        [
+          19,
+          4,
+          20
+        ],
+        [
+          20,
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          8
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    }
+  ],
+  "two_growth_repair_witness": {
+    "seed": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "first_growth": {
+      "catalogue_index": 31,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    "first_occurrence": 0,
+    "middle": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        1
+      ]
+    ],
+    "second_growth": {
+      "catalogue_index": 31,
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "sector": "reflecting",
+      "boundary_transparent": false,
+      "normalized_boundary_port_colors": [
+        0,
+        2,
+        1
+      ]
+    },
+    "second_occurrence": 0,
+    "flat_endpoint": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        1
+      ],
+      [
+        1,
+        0,
+        6
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        7,
+        8,
+        2
+      ]
+    ],
+    "endpoint_parallel_section_potential": {
+      "0": 0,
+      "3": 1,
+      "5": 1,
+      "1": 1,
+      "2": 0,
+      "4": 2
+    }
+  },
+  "nonclosure_at_same_size_and_flatness": [
+    {
+      "state": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 0,
+      "full_catalogue_flat_successors": 0,
+      "transparent_flat_successors": 0
+    },
+    {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "flat": false,
+      "reflect_to_flat_count": 2,
+      "full_catalogue_flat_successors": 38,
+      "transparent_flat_successors": 8
+    }
+  ],
+  "larger_constructed_flat_state": [
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      10,
+      5,
+      11
+    ],
+    [
+      3,
+      4,
+      12
+    ],
+    [
+      13,
+      9,
+      15
+    ],
+    [
+      17,
+      16,
+      18
+    ],
+    [
+      19,
+      20,
+      18
+    ],
+    [
+      21,
+      22,
+      23
+    ],
+    [
+      4,
+      24,
+      6
+    ],
+    [
+      26,
+      5,
+      25
+    ],
+    [
+      28,
+      2,
+      29
+    ],
+    [
+      10,
+      30,
+      11
+    ],
+    [
+      32,
+      31,
+      30
+    ],
+    [
+      34,
+      33,
+      35
+    ],
+    [
+      16,
+      36,
+      17
+    ],
+    [
+      37,
+      38,
+      36
+    ],
+    [
+      39,
+      14,
+      41
+    ],
+    [
+      1,
+      42,
+      43
+    ],
+    [
+      44,
+      21,
+      43
+    ],
+    [
+      45,
+      46,
+      47
+    ],
+    [
+      24,
+      48,
+      49
+    ],
+    [
+      50,
+      48,
+      26
+    ],
+    [
+      52,
+      53,
+      51
+    ],
+    [
+      28,
+      54,
+      55
+    ],
+    [
+      56,
+      54,
+      55
+    ],
+    [
+      59,
+      9,
+      58
+    ],
+    [
+      14,
+      33,
+      60
+    ],
+    [
+      61,
+      62,
+      12
+    ],
+    [
+      63,
+      64,
+      65
+    ],
+    [
+      37,
+      38,
+      66
+    ],
+    [
+      67,
+      66,
+      68
+    ],
+    [
+      70,
+      40,
+      71
+    ],
+    [
+      40,
+      41,
+      72
+    ],
+    [
+      74,
+      73,
+      20
+    ],
+    [
+      76,
+      77,
+      44
+    ],
+    [
+      22,
+      78,
+      46
+    ],
+    [
+      79,
+      80,
+      45
+    ],
+    [
+      81,
+      82,
+      83
+    ],
+    [
+      49,
+      84,
+      25
+    ],
+    [
+      85,
+      84,
+      86
+    ],
+    [
+      88,
+      51,
+      89
+    ],
+    [
+      53,
+      90,
+      7
+    ],
+    [
+      92,
+      91,
+      27
+    ],
+    [
+      94,
+      95,
+      27
+    ],
+    [
+      31,
+      96,
+      97
+    ],
+    [
+      97,
+      98,
+      57
+    ],
+    [
+      99,
+      32,
+      101
+    ],
+    [
+      60,
+      102,
+      103
+    ],
+    [
+      104,
+      61,
+      62
+    ],
+    [
+      106,
+      107,
+      34
+    ],
+    [
+      65,
+      108,
+      109
+    ],
+    [
+      110,
+      13,
+      64
+    ],
+    [
+      113,
+      15,
+      68
+    ],
+    [
+      19,
+      114,
+      115
+    ],
+    [
+      116,
+      114,
+      69
+    ],
+    [
+      117,
+      118,
+      119
+    ],
+    [
+      73,
+      72,
+      120
+    ],
+    [
+      120,
+      121,
+      122
+    ],
+    [
+      122,
+      74,
+      121
+    ],
+    [
+      42,
+      0,
+      123
+    ],
+    [
+      124,
+      75,
+      125
+    ],
+    [
+      124,
+      123,
+      125
+    ],
+    [
+      76,
+      77,
+      126
+    ],
+    [
+      127,
+      75,
+      128
+    ],
+    [
+      128,
+      127,
+      126
+    ],
+    [
+      78,
+      79,
+      129
+    ],
+    [
+      130,
+      129,
+      131
+    ],
+    [
+      131,
+      130,
+      80
+    ],
+    [
+      47,
+      81,
+      132
+    ],
+    [
+      133,
+      134,
+      2
+    ],
+    [
+      133,
+      134,
+      132
+    ],
+    [
+      83,
+      135,
+      82
+    ],
+    [
+      135,
+      136,
+      137
+    ],
+    [
+      136,
+      137,
+      23
+    ],
+    [
+      85,
+      138,
+      86
+    ],
+    [
+      138,
+      139,
+      140
+    ],
+    [
+      140,
+      50,
+      139
+    ],
+    [
+      8,
+      141,
+      52
+    ],
+    [
+      142,
+      87,
+      143
+    ],
+    [
+      142,
+      141,
+      143
+    ],
+    [
+      89,
+      144,
+      87
+    ],
+    [
+      145,
+      88,
+      146
+    ],
+    [
+      146,
+      145,
+      144
+    ],
+    [
+      91,
+      147,
+      92
+    ],
+    [
+      148,
+      147,
+      149
+    ],
+    [
+      149,
+      148,
+      90
+    ],
+    [
+      56,
+      150,
+      29
+    ],
+    [
+      151,
+      152,
+      93
+    ],
+    [
+      151,
+      152,
+      150
+    ],
+    [
+      94,
+      153,
+      154
+    ],
+    [
+      153,
+      93,
+      155
+    ],
+    [
+      154,
+      155,
+      95
+    ],
+    [
+      96,
+      156,
+      157
+    ],
+    [
+      156,
+      98,
+      158
+    ],
+    [
+      158,
+      58,
+      157
+    ],
+    [
+      59,
+      159,
+      160
+    ],
+    [
+      159,
+      160,
+      161
+    ],
+    [
+      161,
+      99,
+      100
+    ],
+    [
+      101,
+      162,
+      163
+    ],
+    [
+      163,
+      164,
+      57
+    ],
+    [
+      164,
+      162,
+      100
+    ],
+    [
+      102,
+      165,
+      166
+    ],
+    [
+      166,
+      167,
+      165
+    ],
+    [
+      167,
+      103,
+      104
+    ],
+    [
+      35,
+      168,
+      169
+    ],
+    [
+      170,
+      105,
+      106
+    ],
+    [
+      170,
+      168,
+      169
+    ],
+    [
+      107,
+      171,
+      172
+    ],
+    [
+      173,
+      105,
+      172
+    ],
+    [
+      173,
+      171,
+      63
+    ],
+    [
+      109,
+      110,
+      174
+    ],
+    [
+      174,
+      175,
+      176
+    ],
+    [
+      175,
+      176,
+      108
+    ],
+    [
+      67,
+      111,
+      177
+    ],
+    [
+      177,
+      178,
+      179
+    ],
+    [
+      179,
+      112,
+      178
+    ],
+    [
+      113,
+      111,
+      180
+    ],
+    [
+      181,
+      112,
+      182
+    ],
+    [
+      181,
+      180,
+      182
+    ],
+    [
+      116,
+      39,
+      183
+    ],
+    [
+      184,
+      115,
+      185
+    ],
+    [
+      185,
+      184,
+      183
+    ],
+    [
+      71,
+      70,
+      186
+    ],
+    [
+      187,
+      186,
+      188
+    ],
+    [
+      188,
+      187,
+      117
+    ],
+    [
+      118,
+      119,
+      189
+    ],
+    [
+      190,
+      191,
+      69
+    ],
+    [
+      190,
+      191,
+      189
+    ]
+  ],
+  "larger_flat_growth_history": [
+    {
+      "occurrence": 0,
+      "catalogue_index": 7
+    },
+    {
+      "occurrence": 3,
+      "catalogue_index": 8
+    },
+    {
+      "occurrence": 2,
+      "catalogue_index": 13
+    },
+    {
+      "occurrence": 5,
+      "catalogue_index": 16
+    },
+    {
+      "occurrence": 8,
+      "catalogue_index": 21
+    },
+    {
+      "occurrence": 11,
+      "catalogue_index": 22
+    },
+    {
+      "occurrence": 0,
+      "catalogue_index": 79
+    },
+    {
+      "occurrence": 1,
+      "catalogue_index": 80
+    },
+    {
+      "occurrence": 2,
+      "catalogue_index": 85
+    },
+    {
+      "occurrence": 3,
+      "catalogue_index": 88
+    },
+    {
+      "occurrence": 4,
+      "catalogue_index": 93
+    },
+    {
+      "occurrence": 5,
+      "catalogue_index": 94
+    },
+    {
+      "occurrence": 6,
+      "catalogue_index": 107
+    },
+    {
+      "occurrence": 7,
+      "catalogue_index": 108
+    },
+    {
+      "occurrence": 8,
+      "catalogue_index": 110
+    },
+    {
+      "occurrence": 9,
+      "catalogue_index": 135
+    },
+    {
+      "occurrence": 10,
+      "catalogue_index": 138
+    },
+    {
+      "occurrence": 11,
+      "catalogue_index": 140
+    },
+    {
+      "occurrence": 12,
+      "catalogue_index": 145
+    },
+    {
+      "occurrence": 13,
+      "catalogue_index": 7
+    },
+    {
+      "occurrence": 14,
+      "catalogue_index": 8
+    },
+    {
+      "occurrence": 15,
+      "catalogue_index": 13
+    },
+    {
+      "occurrence": 16,
+      "catalogue_index": 16
+    },
+    {
+      "occurrence": 17,
+      "catalogue_index": 21
+    },
+    {
+      "occurrence": 18,
+      "catalogue_index": 22
+    },
+    {
+      "occurrence": 19,
+      "catalogue_index": 79
+    },
+    {
+      "occurrence": 20,
+      "catalogue_index": 80
+    },
+    {
+      "occurrence": 21,
+      "catalogue_index": 85
+    },
+    {
+      "occurrence": 22,
+      "catalogue_index": 88
+    },
+    {
+      "occurrence": 23,
+      "catalogue_index": 93
+    },
+    {
+      "occurrence": 24,
+      "catalogue_index": 94
+    },
+    {
+      "occurrence": 25,
+      "catalogue_index": 107
+    },
+    {
+      "occurrence": 26,
+      "catalogue_index": 108
+    },
+    {
+      "occurrence": 27,
+      "catalogue_index": 110
+    },
+    {
+      "occurrence": 28,
+      "catalogue_index": 135
+    },
+    {
+      "occurrence": 29,
+      "catalogue_index": 138
+    },
+    {
+      "occurrence": 30,
+      "catalogue_index": 140
+    },
+    {
+      "occurrence": 31,
+      "catalogue_index": 145
+    },
+    {
+      "occurrence": 32,
+      "catalogue_index": 7
+    },
+    {
+      "occurrence": 33,
+      "catalogue_index": 8
+    },
+    {
+      "occurrence": 34,
+      "catalogue_index": 13
+    },
+    {
+      "occurrence": 35,
+      "catalogue_index": 16
+    },
+    {
+      "occurrence": 36,
+      "catalogue_index": 21
+    },
+    {
+      "occurrence": 37,
+      "catalogue_index": 22
+    },
+    {
+      "occurrence": 38,
+      "catalogue_index": 79
+    },
+    {
+      "occurrence": 39,
+      "catalogue_index": 80
+    },
+    {
+      "occurrence": 40,
+      "catalogue_index": 85
+    },
+    {
+      "occurrence": 41,
+      "catalogue_index": 88
+    },
+    {
+      "occurrence": 42,
+      "catalogue_index": 93
+    },
+    {
+      "occurrence": 43,
+      "catalogue_index": 94
+    },
+    {
+      "occurrence": 44,
+      "catalogue_index": 107
+    },
+    {
+      "occurrence": 45,
+      "catalogue_index": 108
+    },
+    {
+      "occurrence": 46,
+      "catalogue_index": 110
+    },
+    {
+      "occurrence": 47,
+      "catalogue_index": 135
+    },
+    {
+      "occurrence": 48,
+      "catalogue_index": 138
+    },
+    {
+      "occurrence": 49,
+      "catalogue_index": 140
+    },
+    {
+      "occurrence": 50,
+      "catalogue_index": 145
+    },
+    {
+      "occurrence": 51,
+      "catalogue_index": 7
+    },
+    {
+      "occurrence": 52,
+      "catalogue_index": 8
+    },
+    {
+      "occurrence": 53,
+      "catalogue_index": 13
+    },
+    {
+      "occurrence": 54,
+      "catalogue_index": 16
+    },
+    {
+      "occurrence": 55,
+      "catalogue_index": 21
+    },
+    {
+      "occurrence": 56,
+      "catalogue_index": 22
+    }
+  ],
+  "exhaustive_larger_single_reflection_checks": [
+    {
+      "relationships": 2,
+      "single_reflection_repair_count_histogram": {
+        "2": 2
+      }
+    },
+    {
+      "relationships": 8,
+      "single_reflection_repair_count_histogram": {
+        "2": 8
+      }
+    },
+    {
+      "relationships": 32,
+      "single_reflection_repair_count_histogram": {
+        "1": 8,
+        "2": 24
+      }
+    },
+    {
+      "relationships": 128,
+      "single_reflection_repair_count_histogram": {
+        "1": 36,
+        "2": 92
+      }
+    }
+  ],
+  "repair_vertex_bound_for_nonflat_connected_states": 2,
+  "uniform_full_catalogue_generator": "L f = (1/8) sum_v f(reflect_v S) - (7/8) R f(S)",
+  "uniform_transparent_catalogue_generator": "L f = (4/49) sum_v f(reflect_v S) - R f(S)",
+  "full_catalogue_first_exit_survival": "[8/(1+7 exp(2t))]^(R0/2)",
+  "toroidal_seed_mean_first_exit_time": {
+    "exact": "4 log(8/7)",
+    "decimal": 0.5341255704980903
+  },
+  "flat_occupancy_limsup_bounds": {
+    "full_catalogue_R_times_probability": "2/7",
+    "transparent_R_times_probability": "8/49"
+  },
+  "clock_convention": "Rate one per relationship; uniform selection from the indicated patch catalogue."
+}

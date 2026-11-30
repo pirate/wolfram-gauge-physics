@@ -1,0 +1,10326 @@
+{
+  "scope": "Protected nonzero-imbalance edges whose coordinate cochains annihilate all ribbon boundary classes. Exact raw growth and reassociation calculations, not a physical charge or energy assignment.",
+  "seed": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ]
+  ],
+  "initial_measurements": {
+    "classes": [
+      {
+        "atom": 2,
+        "imbalance": -2,
+        "covector": [
+          0,
+          1
+        ]
+      }
+    ],
+    "span_rank": 1,
+    "quadratic_form": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "protected_atoms_not_annihilating_boundaries": []
+  },
+  "one_growth_span_rank_counts": {
+    "1": 76,
+    "2": 22
+  },
+  "one_growth_cases": 98,
+  "outgoing_reassociation_cases": 312,
+  "one_growth_quadratic_forms": [
+    {
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "count": 56
+    },
+    {
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "count": 20
+    },
+    {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "count": 11
+    },
+    {
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "count": 11
+    }
+  ],
+  "local_nonzero_monofacial_copy_counts": [
+    {
+      "source_port": 0,
+      "new_imbalance": 0,
+      "rule_count": 8
+    },
+    {
+      "source_port": 0,
+      "new_imbalance": 2,
+      "rule_count": 1
+    },
+    {
+      "source_port": 1,
+      "new_imbalance": -2,
+      "rule_count": 10
+    },
+    {
+      "source_port": 1,
+      "new_imbalance": 0,
+      "rule_count": 8
+    },
+    {
+      "source_port": 2,
+      "new_imbalance": -2,
+      "rule_count": 10
+    },
+    {
+      "source_port": 2,
+      "new_imbalance": 0,
+      "rule_count": 8
+    }
+  ],
+  "rules_without_nonzero_copy": 4,
+  "local_copy_records": [
+    {
+      "transparent_rule_index": 0,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 1,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 2,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 3,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 4,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 5,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 6,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 7,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 8,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 9,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 10,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 11,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 12,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 13,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 14,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 15,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 16,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 17,
+      "copies": [
+        {
+          "source_port": 2,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 18,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 19,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 20,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 21,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 22,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 23,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 24,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 25,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 26,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 27,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 28,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 29,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 30,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 31,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 32,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 33,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 34,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 35,
+      "copies": [
+        {
+          "source_port": 1,
+          "new_imbalance": -2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 36,
+      "copies": [
+        {
+          "source_port": 0,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 37,
+      "copies": [
+        {
+          "source_port": 0,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 38,
+      "copies": [
+        {
+          "source_port": 0,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 39,
+      "copies": []
+    },
+    {
+      "transparent_rule_index": 40,
+      "copies": []
+    },
+    {
+      "transparent_rule_index": 41,
+      "copies": [
+        {
+          "source_port": 0,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 42,
+      "copies": [
+        {
+          "source_port": 0,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 43,
+      "copies": [
+        {
+          "source_port": 0,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 44,
+      "copies": [
+        {
+          "source_port": 0,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 45,
+      "copies": [
+        {
+          "source_port": 0,
+          "new_imbalance": 0
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 46,
+      "copies": []
+    },
+    {
+      "transparent_rule_index": 47,
+      "copies": [
+        {
+          "source_port": 0,
+          "new_imbalance": 2
+        }
+      ]
+    },
+    {
+      "transparent_rule_index": 48,
+      "copies": []
+    }
+  ],
+  "growth_records": [
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 0,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 1,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 2,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 3,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 4,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 5,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 6,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 7,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 8,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": 2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 9,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 10,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 11,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 12,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 13,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": 2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 14,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 15,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 16,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 17,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 18,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 19,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 20,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 21,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 22,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 23,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 24,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 25,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 26,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            0
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": 2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 27,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 28,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 29,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 30,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 31,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            0
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": 2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 32,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 33,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 34,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 35,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 36,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 37,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 38,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 39,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            -1,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 40,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            -1,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 41,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 42,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 43,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 44,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 45,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 46,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            -1,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 47,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 5,
+          "imbalance": 2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            -1,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 0,
+      "transparent_rule_index": 48,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            -1,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 0,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 1,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 2,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 3,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 4,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 5,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 6,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          0,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 7,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          0
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 8,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": 2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 9,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 10,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 11,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 12,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 13,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": 2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 14,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 15,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 16,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          0
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 17,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            1,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 18,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 19,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 20,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 21,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 22,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 23,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 24,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 25,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 26,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": 2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 27,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 28,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 29,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 30,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 31,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": 2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 32,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 33,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 34,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 35,
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 36,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 37,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 38,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 4,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 39,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          0
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 40,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          5,
+          0,
+          4
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 41,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          5,
+          2,
+          0
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 42,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 43,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 44,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 3,
+          "imbalance": -2,
+          "covector": [
+            0,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 45,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          2,
+          0
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 46,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 47,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          0
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            1,
+            0
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        },
+        {
+          "atom": 5,
+          "imbalance": 2,
+          "covector": [
+            0,
+            1
+          ],
+          "covector_in_seed_coordinates": [
+            -1,
+            0
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 2
+    },
+    {
+      "occurrence": 1,
+      "transparent_rule_index": 48,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "target": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          5,
+          0,
+          4
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            0,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    }
+  ],
+  "pure_growth_first_saturation": {
+    "neutral_copy_rate_per_active_edge": "16/49",
+    "protected_copy_rate_per_active_edge": "11/49",
+    "initial_active_edges": 2,
+    "survival_function": "(27 / (16 + 11 exp(27 t / 49)))^2",
+    "mean_time_exact": "-49/16 + 1323*log(27/11)/256",
+    "mean_time_numeric": 1.578034093013606,
+    "claim_scope": "Unit growth clock per relationship, uniform transparent rule choice, no reassociation. Exact branching projection; not a fit."
+  },
+  "growth_inactive_witness": {
+    "initial_growth": {
+      "occurrence": 0,
+      "transparent_rule_index": 39,
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "forward_capped_transport": [
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "protected_measurements": [
+        {
+          "atom": 2,
+          "imbalance": -2,
+          "covector": [
+            -1,
+            -1
+          ],
+          "covector_in_seed_coordinates": [
+            0,
+            -1
+          ]
+        }
+      ],
+      "quadratic_form_in_seed_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quadratic_form_increment": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "span_rank": 1
+    },
+    "reassociations": [
+      {
+        "outer": 0,
+        "inner": 1,
+        "direction": 2,
+        "target": [
+          [
+            3,
+            1,
+            5
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            1,
+            6,
+            4
+          ],
+          [
+            6,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "outer": 0,
+        "inner": 2,
+        "direction": 1,
+        "target": [
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            6,
+            2,
+            3
+          ],
+          [
+            3,
+            6,
+            7
+          ],
+          [
+            7,
+            4,
+            5
+          ]
+        ]
+      }
+    ],
+    "final_state": [
+      [
+        4,
+        5,
+        2
+      ],
+      [
+        6,
+        2,
+        3
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        7,
+        4,
+        5
+      ]
+    ],
+    "diagnostic": {
+      "rank": 1,
+      "selected_edge_count": 1,
+      "components_after_deletion": 1,
+      "genus": 1,
+      "active_neutral_monofacial_edges": [],
+      "instantaneous_rank_increase_rate": "0"
+    }
+  },
+  "small_state_search_visited": 66,
+  "pure_growth_observation_comparison": [
+    {
+      "time": 0.5,
+      "runs": 256,
+      "known_saturated": 49,
+      "censored_before_time": 0,
+      "exact_cdf": 0.21578585349871393
+    },
+    {
+      "time": 1,
+      "runs": 256,
+      "known_saturated": 111,
+      "censored_before_time": 0,
+      "exact_cdf": 0.40778633157742494
+    },
+    {
+      "time": 2,
+      "runs": 256,
+      "known_saturated": 182,
+      "censored_before_time": 0,
+      "exact_cdf": 0.6977761965421145
+    },
+    {
+      "time": 3,
+      "runs": 256,
+      "known_saturated": 221,
+      "censored_before_time": 1,
+      "exact_cdf": 0.8648812127985027
+    }
+  ],
+  "censored_state_susceptibilities": [
+    {
+      "gamma": 0,
+      "diagnostic": {
+        "rank": 1,
+        "selected_edge_count": 487,
+        "components_after_deletion": 487,
+        "genus": 1,
+        "active_neutral_monofacial_edges": [
+          0,
+          1,
+          6,
+          159,
+          1155
+        ],
+        "instantaneous_rank_increase_rate": "55/49"
+      }
+    },
+    {
+      "gamma": 1,
+      "diagnostic": {
+        "rank": 1,
+        "selected_edge_count": 417,
+        "components_after_deletion": 417,
+        "genus": 1,
+        "active_neutral_monofacial_edges": [],
+        "instantaneous_rank_increase_rate": "0"
+      }
+    },
+    {
+      "gamma": 10,
+      "diagnostic": {
+        "rank": 1,
+        "selected_edge_count": 454,
+        "components_after_deletion": 454,
+        "genus": 1,
+        "active_neutral_monofacial_edges": [],
+        "instantaneous_rank_increase_rate": "0"
+      }
+    }
+  ]
+}

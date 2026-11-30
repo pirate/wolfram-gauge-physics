@@ -1,0 +1,484 @@
+{
+  "scope": "Exact structural obstruction for the existing port-type-preserving rules; a separate candidate protected-edge flip removes the obstruction. No new dynamics or physical force assumed.",
+  "reassociation_cases": 326,
+  "growth_cases": 64448,
+  "growth_component_changes": [
+    {
+      "component_increment": 0,
+      "dimer_increment": 0,
+      "annulus_increment": 0,
+      "cases": 28704
+    },
+    {
+      "component_increment": 1,
+      "dimer_increment": 0,
+      "annulus_increment": 1,
+      "cases": 20480
+    },
+    {
+      "component_increment": 1,
+      "dimer_increment": 1,
+      "annulus_increment": -1,
+      "cases": 4896
+    },
+    {
+      "component_increment": 2,
+      "dimer_increment": 1,
+      "annulus_increment": 0,
+      "cases": 10368
+    }
+  ],
+  "growth_banks": [
+    {
+      "bank": "full",
+      "fresh_dimer_counts": {
+        "0": 116,
+        "1": 36
+      },
+      "fresh_dimer_probability": "9/38",
+      "almost_sure_upper_bound_on_lim_sup_mean_component_size": "38/9"
+    },
+    {
+      "bank": "transparent",
+      "fresh_dimer_counts": {
+        "0": 39,
+        "1": 10
+      },
+      "fresh_dimer_probability": "10/49",
+      "almost_sure_upper_bound_on_lim_sup_mean_component_size": "49/10"
+    }
+  ],
+  "candidate_child_child_flip_witness": {
+    "source": [
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        5,
+        0
+      ],
+      [
+        5,
+        4,
+        1
+      ]
+    ],
+    "target": [
+      [
+        2,
+        6,
+        5
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        6,
+        3
+      ],
+      [
+        5,
+        4,
+        1
+      ]
+    ],
+    "consumed_occurrences": [
+      0,
+      2
+    ],
+    "consumed_child_child_atom": 0,
+    "fresh_child_child_atom": 6,
+    "component_sizes_before_after": [
+      [
+        2,
+        2
+      ],
+      [
+        4
+      ]
+    ],
+    "annulus_count_before_after": [
+      2,
+      1
+    ],
+    "ribbon_genus_before_after": [
+      0,
+      0
+    ],
+    "ribbon_boundary_cycles_before_after": [
+      4,
+      4
+    ],
+    "port_connection_flat_before_after": [
+      false,
+      true
+    ],
+    "parallel_port_potential_after": {
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "3": 1
+    },
+    "loop_diagnostics_before_after": [
+      {
+        "relationships": 4,
+        "activity": 4,
+        "mutual_parent_edges": 0,
+        "parent_loops": 0,
+        "conditional_equilibrium_parent_loops": 1.3333333333333333,
+        "parent_loop_deviation": -1.3333333333333333,
+        "one_sided_core_total": 4,
+        "conditional_equilibrium_core_total": 2.6666666666666665,
+        "core_total_deviation": 1.3333333333333335,
+        "one_sided_component_count": 2,
+        "nontrivial_one_sided_components": 2,
+        "one_sided_vertex_total": 4,
+        "largest_one_sided_component": 2,
+        "one_sided_size_counts": {
+          "2": 2
+        },
+        "two_sided_component_count": 0,
+        "reassociation_loop_drift": 4
+      },
+      {
+        "relationships": 4,
+        "activity": 4,
+        "mutual_parent_edges": 0,
+        "parent_loops": 0,
+        "conditional_equilibrium_parent_loops": 0,
+        "parent_loop_deviation": 0,
+        "one_sided_core_total": 0,
+        "conditional_equilibrium_core_total": 0,
+        "core_total_deviation": 0,
+        "one_sided_component_count": 0,
+        "nontrivial_one_sided_components": 0,
+        "one_sided_vertex_total": 0,
+        "largest_one_sided_component": 0,
+        "one_sided_size_counts": {},
+        "two_sided_component_count": 1,
+        "reassociation_loop_drift": 0
+      }
+    ]
+  },
+  "complete_two_vertex_disk_patch_sectors": [
+    {
+      "parent_boundary_atoms": [],
+      "output_count": 2,
+      "outputs": [
+        [
+          [
+            4,
+            0,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            4,
+            3,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "parent_boundary_atoms": [
+        0
+      ],
+      "output_count": 2,
+      "outputs": [
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            4,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            3
+          ],
+          [
+            4,
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "parent_boundary_atoms": [
+        1
+      ],
+      "output_count": 2,
+      "outputs": [
+        [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            4,
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            4,
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "parent_boundary_atoms": [
+        2
+      ],
+      "output_count": 2,
+      "outputs": [
+        [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            4,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            4,
+            3,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "parent_boundary_atoms": [
+        3
+      ],
+      "output_count": 2,
+      "outputs": [
+        [
+          [
+            3,
+            0,
+            4
+          ],
+          [
+            4,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            2
+          ],
+          [
+            4,
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "parent_boundary_atoms": [
+        0,
+        1
+      ],
+      "output_count": 1,
+      "outputs": [
+        [
+          [
+            0,
+            4,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "parent_boundary_atoms": [
+        0,
+        2
+      ],
+      "output_count": 2,
+      "outputs": [
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            3
+          ],
+          [
+            2,
+            4,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "parent_boundary_atoms": [
+        0,
+        3
+      ],
+      "output_count": 1,
+      "outputs": [
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "parent_boundary_atoms": [
+        1,
+        2
+      ],
+      "output_count": 1,
+      "outputs": [
+        [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "parent_boundary_atoms": [
+        1,
+        3
+      ],
+      "output_count": 2,
+      "outputs": [
+        [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            3,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "parent_boundary_atoms": [
+        2,
+        3
+      ],
+      "output_count": 1,
+      "outputs": [
+        [
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            3,
+            0,
+            4
+          ]
+        ]
+      ]
+    }
+  ]
+}

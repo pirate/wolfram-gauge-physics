@@ -1,0 +1,2671 @@
+{
+  "scope": "Same fresh-node rule on general shared ordered ternary multisets; no supplied gauge group, amplitudes, forces, or tree grammar",
+  "seeds": {
+    "double_ternary_loop": {
+      "states": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ]
+      ],
+      "state_measurements": [
+        {
+          "atoms": 1,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 4,
+          "degree_histogram": {
+            "6": 1
+          },
+          "excess_incidence_budget": 2,
+          "directed_fission_budget": 2,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 0,
+          "all_atom_degrees_two": false
+        },
+        {
+          "atoms": 2,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 3,
+          "degree_histogram": {
+            "4": 1,
+            "2": 1
+          },
+          "excess_incidence_budget": 1,
+          "directed_fission_budget": 1,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 1,
+          "all_atom_degrees_two": false
+        },
+        {
+          "atoms": 2,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 3,
+          "degree_histogram": {
+            "4": 1,
+            "2": 1
+          },
+          "excess_incidence_budget": 1,
+          "directed_fission_budget": 1,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 1,
+          "all_atom_degrees_two": false
+        },
+        {
+          "atoms": 3,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 2,
+          "degree_histogram": {
+            "2": 3
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 2,
+          "all_atom_degrees_two": true
+        },
+        {
+          "atoms": 3,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 2,
+          "degree_histogram": {
+            "2": 3
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 2,
+          "all_atom_degrees_two": true
+        },
+        {
+          "atoms": 3,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 2,
+          "degree_histogram": {
+            "2": 3
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 2,
+          "all_atom_degrees_two": true
+        },
+        {
+          "atoms": 3,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 2,
+          "degree_histogram": {
+            "2": 3
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 2,
+          "all_atom_degrees_two": true
+        },
+        {
+          "atoms": 3,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 2,
+          "degree_histogram": {
+            "2": 3
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 2,
+          "all_atom_degrees_two": true
+        }
+      ],
+      "ribbon_measurements": [
+        null,
+        null,
+        null,
+        {
+          "boundary_cycles": 1,
+          "boundary_dart_cycles": [
+            [
+              0,
+              3,
+              2,
+              5,
+              1,
+              4
+            ]
+          ],
+          "orientable_thickening_genus": 1,
+          "scope": "Cyclic order inherited from ternary ports; surfaces are a derived diagnostic"
+        },
+        {
+          "boundary_cycles": 3,
+          "boundary_dart_cycles": [
+            [
+              0
+            ],
+            [
+              1,
+              4,
+              3,
+              2
+            ],
+            [
+              5
+            ]
+          ],
+          "orientable_thickening_genus": 0,
+          "scope": "Cyclic order inherited from ternary ports; surfaces are a derived diagnostic"
+        },
+        {
+          "boundary_cycles": 3,
+          "boundary_dart_cycles": [
+            [
+              0,
+              2,
+              4,
+              3
+            ],
+            [
+              1
+            ],
+            [
+              5
+            ]
+          ],
+          "orientable_thickening_genus": 0,
+          "scope": "Cyclic order inherited from ternary ports; surfaces are a derived diagnostic"
+        },
+        {
+          "boundary_cycles": 3,
+          "boundary_dart_cycles": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "orientable_thickening_genus": 0,
+          "scope": "Cyclic order inherited from ternary ports; surfaces are a derived diagnostic"
+        },
+        {
+          "boundary_cycles": 3,
+          "boundary_dart_cycles": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "orientable_thickening_genus": 0,
+          "scope": "Cyclic order inherited from ternary ports; surfaces are a derived diagnostic"
+        }
+      ],
+      "vertex_symmetries": [
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [],
+          "neutral_atom_orbits": [],
+          "inequivalent_neutral_pointings": 0
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            0,
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 2
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            0,
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 2
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            0,
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 2
+        },
+        {
+          "vertex_automorphism_order": 2,
+          "neutral_atom_ids": [
+            0,
+            2
+          ],
+          "neutral_atom_orbits": [
+            [
+              0,
+              2
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        },
+        {
+          "vertex_automorphism_order": 2,
+          "neutral_atom_ids": [
+            0,
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              0,
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        }
+      ],
+      "raw_events": [
+        {
+          "source": 0,
+          "target": 1,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 0,
+          "fresh_atom": 1,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "source": 0,
+          "target": 2,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 2,
+          "old_atom": 0,
+          "fresh_atom": 1,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "source": 0,
+          "target": 1,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 1,
+          "old_atom": 0,
+          "fresh_atom": 1,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "source": 0,
+          "target": 2,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 2,
+          "old_atom": 0,
+          "fresh_atom": 1,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 2,
+          "old_atom": 1,
+          "fresh_atom": 2,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "source": 1,
+          "target": 3,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 1,
+          "old_atom": 0,
+          "fresh_atom": 2,
+          "produced_relations_before_renaming": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 2,
+          "old_atom": 0,
+          "fresh_atom": 2,
+          "produced_relations_before_renaming": [
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "source": 2,
+          "target": 1,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 2,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "source": 2,
+          "target": 5,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 1,
+          "old_atom": 0,
+          "fresh_atom": 2,
+          "produced_relations_before_renaming": [
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "source": 2,
+          "target": 3,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 2,
+          "old_atom": 0,
+          "fresh_atom": 2,
+          "produced_relations_before_renaming": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              0,
+              1
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "source": 3,
+          "target": 3,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              3,
+              0,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              3,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "source": 3,
+          "target": 3,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 2,
+          "old_atom": 0,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              1,
+              3,
+              2
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              1,
+              3,
+              2
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "source": 4,
+          "target": 6,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              3,
+              2,
+              0
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              3,
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "source": 5,
+          "target": 7,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 2,
+          "old_atom": 1,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              3,
+              0,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              3,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "source": 6,
+          "target": 4,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 2,
+          "old_atom": 2,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              3,
+              1,
+              1
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              3,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "source": 6,
+          "target": 4,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 2,
+          "old_atom": 0,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              1,
+              1
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "source": 7,
+          "target": 5,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              3,
+              2,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              3,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "source": 7,
+          "target": 5,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 1,
+          "old_atom": 0,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              3,
+              2,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              3,
+              2,
+              2
+            ]
+          ]
+        }
+      ],
+      "state_count": 8,
+      "raw_event_count": 18,
+      "strong_components": [
+        [
+          5,
+          7
+        ],
+        [
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "closed_components": [
+        {
+          "state_ids": [
+            5,
+            7
+          ],
+          "absorption_probability": "1/4",
+          "cycle_ranks": [
+            2
+          ],
+          "genera_when_defined": [
+            0
+          ],
+          "stationary_probabilities": [
+            "2/3",
+            "1/3"
+          ],
+          "inverse_automorphism_weights_equal_stationary": true,
+          "pointed_states": [
+            {
+              "base_state": 5,
+              "representative_mark": 0
+            },
+            {
+              "base_state": 5,
+              "representative_mark": 1
+            },
+            {
+              "base_state": 7,
+              "representative_mark": 0
+            }
+          ],
+          "pointed_raw_event_endpoints": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "pointed_fiber_sizes": [
+            2,
+            1
+          ]
+        },
+        {
+          "state_ids": [
+            3
+          ],
+          "absorption_probability": "1/2",
+          "cycle_ranks": [
+            2
+          ],
+          "genera_when_defined": [
+            1
+          ],
+          "stationary_probabilities": [
+            "1"
+          ],
+          "inverse_automorphism_weights_equal_stationary": true,
+          "pointed_states": [
+            {
+              "base_state": 3,
+              "representative_mark": 0
+            },
+            {
+              "base_state": 3,
+              "representative_mark": 1
+            }
+          ],
+          "pointed_raw_event_endpoints": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "pointed_fiber_sizes": [
+            2
+          ]
+        },
+        {
+          "state_ids": [
+            4,
+            6
+          ],
+          "absorption_probability": "1/4",
+          "cycle_ranks": [
+            2
+          ],
+          "genera_when_defined": [
+            0
+          ],
+          "stationary_probabilities": [
+            "2/3",
+            "1/3"
+          ],
+          "inverse_automorphism_weights_equal_stationary": true,
+          "pointed_states": [
+            {
+              "base_state": 4,
+              "representative_mark": 0
+            },
+            {
+              "base_state": 4,
+              "representative_mark": 1
+            },
+            {
+              "base_state": 6,
+              "representative_mark": 0
+            }
+          ],
+          "pointed_raw_event_endpoints": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "pointed_fiber_sizes": [
+            2,
+            1
+          ]
+        }
+      ],
+      "mean_time_to_closed_component": "3/4",
+      "complete_exploration": true
+    },
+    "shared_cycle": {
+      "states": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            1,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            3
+          ]
+        ]
+      ],
+      "state_measurements": [
+        {
+          "atoms": 6,
+          "relations": 3,
+          "components": 1,
+          "incidence_cycle_rank": 1,
+          "degree_histogram": {
+            "1": 4,
+            "3": 1,
+            "2": 1
+          },
+          "excess_incidence_budget": 1,
+          "directed_fission_budget": 1,
+          "nonzero_port_imbalance_multiset": [
+            -2,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "zero_imbalance_atoms": 0,
+          "all_atom_degrees_two": false
+        },
+        {
+          "atoms": 7,
+          "relations": 3,
+          "components": 2,
+          "incidence_cycle_rank": 1,
+          "degree_histogram": {
+            "1": 5,
+            "2": 2
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "zero_imbalance_atoms": 1,
+          "all_atom_degrees_two": false
+        },
+        {
+          "atoms": 7,
+          "relations": 3,
+          "components": 1,
+          "incidence_cycle_rank": 0,
+          "degree_histogram": {
+            "1": 5,
+            "2": 2
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "zero_imbalance_atoms": 1,
+          "all_atom_degrees_two": false
+        },
+        {
+          "atoms": 7,
+          "relations": 3,
+          "components": 2,
+          "incidence_cycle_rank": 1,
+          "degree_histogram": {
+            "1": 5,
+            "2": 2
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "zero_imbalance_atoms": 1,
+          "all_atom_degrees_two": false
+        },
+        {
+          "atoms": 7,
+          "relations": 3,
+          "components": 1,
+          "incidence_cycle_rank": 0,
+          "degree_histogram": {
+            "1": 5,
+            "2": 2
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "zero_imbalance_atoms": 1,
+          "all_atom_degrees_two": false
+        }
+      ],
+      "ribbon_measurements": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "vertex_symmetries": [
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [],
+          "neutral_atom_orbits": [],
+          "inequivalent_neutral_pointings": 0
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            2
+          ],
+          "neutral_atom_orbits": [
+            [
+              2
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            2
+          ],
+          "neutral_atom_orbits": [
+            [
+              2
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        }
+      ],
+      "raw_events": [
+        {
+          "source": 0,
+          "target": 1,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 6,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              2,
+              6
+            ],
+            [
+              6,
+              3,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              4,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              6
+            ],
+            [
+              6,
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "source": 0,
+          "target": 2,
+          "consumed_occurrences": [
+            2,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 6,
+          "produced_relations_before_renaming": [
+            [
+              4,
+              2,
+              6
+            ],
+            [
+              6,
+              3,
+              5
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              4,
+              2,
+              6
+            ],
+            [
+              6,
+              3,
+              5
+            ]
+          ]
+        },
+        {
+          "source": 1,
+          "target": 3,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 2,
+          "old_atom": 2,
+          "fresh_atom": 7,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              7,
+              1
+            ],
+            [
+              7,
+              1,
+              3
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              7,
+              1
+            ],
+            [
+              7,
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "source": 2,
+          "target": 4,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 2,
+          "old_atom": 2,
+          "fresh_atom": 7,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              7,
+              4
+            ],
+            [
+              7,
+              1,
+              3
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              5,
+              6,
+              1
+            ],
+            [
+              0,
+              7,
+              4
+            ],
+            [
+              7,
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "source": 3,
+          "target": 1,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 7,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              2,
+              7
+            ],
+            [
+              7,
+              3,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              2,
+              7
+            ],
+            [
+              7,
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "source": 4,
+          "target": 2,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 7,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              7,
+              4,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              5,
+              6,
+              3
+            ],
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              7,
+              4,
+              2
+            ]
+          ]
+        }
+      ],
+      "state_count": 5,
+      "raw_event_count": 6,
+      "strong_components": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0
+        ]
+      ],
+      "closed_components": [
+        {
+          "state_ids": [
+            1,
+            3
+          ],
+          "absorption_probability": "1/2",
+          "cycle_ranks": [
+            1
+          ],
+          "genera_when_defined": [],
+          "stationary_probabilities": [
+            "1/2",
+            "1/2"
+          ]
+        },
+        {
+          "state_ids": [
+            2,
+            4
+          ],
+          "absorption_probability": "1/2",
+          "cycle_ranks": [
+            0
+          ],
+          "genera_when_defined": [],
+          "stationary_probabilities": [
+            "1/2",
+            "1/2"
+          ]
+        }
+      ],
+      "mean_time_to_closed_component": "1/2",
+      "complete_exploration": true
+    },
+    "shared_separating": {
+      "states": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            5,
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7
+          ]
+        ]
+      ],
+      "state_measurements": [
+        {
+          "atoms": 7,
+          "relations": 3,
+          "components": 1,
+          "incidence_cycle_rank": 0,
+          "degree_histogram": {
+            "1": 6,
+            "3": 1
+          },
+          "excess_incidence_budget": 1,
+          "directed_fission_budget": 1,
+          "nonzero_port_imbalance_multiset": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "zero_imbalance_atoms": 0,
+          "all_atom_degrees_two": false
+        },
+        {
+          "atoms": 8,
+          "relations": 3,
+          "components": 2,
+          "incidence_cycle_rank": 0,
+          "degree_histogram": {
+            "1": 7,
+            "2": 1
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "zero_imbalance_atoms": 1,
+          "all_atom_degrees_two": false
+        },
+        {
+          "atoms": 8,
+          "relations": 3,
+          "components": 2,
+          "incidence_cycle_rank": 0,
+          "degree_histogram": {
+            "1": 7,
+            "2": 1
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "zero_imbalance_atoms": 1,
+          "all_atom_degrees_two": false
+        }
+      ],
+      "ribbon_measurements": [
+        null,
+        null,
+        null
+      ],
+      "vertex_symmetries": [
+        {
+          "vertex_automorphism_order": 2,
+          "neutral_atom_ids": [],
+          "neutral_atom_orbits": [],
+          "inequivalent_neutral_pointings": 0
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            2
+          ],
+          "neutral_atom_orbits": [
+            [
+              2
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        }
+      ],
+      "raw_events": [
+        {
+          "source": 0,
+          "target": 1,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 7,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              7,
+              4,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              5,
+              1,
+              6
+            ],
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              7,
+              4,
+              2
+            ]
+          ]
+        },
+        {
+          "source": 0,
+          "target": 1,
+          "consumed_occurrences": [
+            2,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 7,
+          "produced_relations_before_renaming": [
+            [
+              5,
+              3,
+              7
+            ],
+            [
+              7,
+              4,
+              6
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              5,
+              3,
+              7
+            ],
+            [
+              7,
+              4,
+              6
+            ]
+          ]
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 2,
+          "old_atom": 2,
+          "fresh_atom": 8,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              8,
+              4
+            ],
+            [
+              8,
+              1,
+              3
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              5,
+              6,
+              7
+            ],
+            [
+              0,
+              8,
+              4
+            ],
+            [
+              8,
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "source": 2,
+          "target": 1,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 8,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              3,
+              8
+            ],
+            [
+              8,
+              4,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              5,
+              6,
+              7
+            ],
+            [
+              0,
+              3,
+              8
+            ],
+            [
+              8,
+              4,
+              2
+            ]
+          ]
+        }
+      ],
+      "state_count": 3,
+      "raw_event_count": 4,
+      "strong_components": [
+        [
+          1,
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "closed_components": [
+        {
+          "state_ids": [
+            1,
+            2
+          ],
+          "absorption_probability": "1",
+          "cycle_ranks": [
+            0
+          ],
+          "genera_when_defined": [],
+          "stationary_probabilities": [
+            "1/2",
+            "1/2"
+          ]
+        }
+      ],
+      "mean_time_to_closed_component": "1/2",
+      "complete_exploration": true
+    },
+    "planar_theta": {
+      "states": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ]
+      ],
+      "state_measurements": [
+        {
+          "atoms": 3,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 2,
+          "degree_histogram": {
+            "2": 3
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 2,
+          "all_atom_degrees_two": true
+        },
+        {
+          "atoms": 3,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 2,
+          "degree_histogram": {
+            "2": 3
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 2,
+          "all_atom_degrees_two": true
+        }
+      ],
+      "ribbon_measurements": [
+        {
+          "boundary_cycles": 3,
+          "boundary_dart_cycles": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "orientable_thickening_genus": 0,
+          "scope": "Cyclic order inherited from ternary ports; surfaces are a derived diagnostic"
+        },
+        {
+          "boundary_cycles": 3,
+          "boundary_dart_cycles": [
+            [
+              0,
+              2,
+              4,
+              3
+            ],
+            [
+              1
+            ],
+            [
+              5
+            ]
+          ],
+          "orientable_thickening_genus": 0,
+          "scope": "Cyclic order inherited from ternary ports; surfaces are a derived diagnostic"
+        }
+      ],
+      "vertex_symmetries": [
+        {
+          "vertex_automorphism_order": 2,
+          "neutral_atom_ids": [
+            0,
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              0,
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 1
+        },
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            0,
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 2
+        }
+      ],
+      "raw_events": [
+        {
+          "source": 0,
+          "target": 1,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              3,
+              2,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              3,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "source": 0,
+          "target": 1,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 1,
+          "old_atom": 0,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              3,
+              2,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              3,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "source": 1,
+          "target": 0,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 2,
+          "old_atom": 1,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              3,
+              0,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              3,
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "state_count": 2,
+      "raw_event_count": 3,
+      "strong_components": [
+        [
+          0,
+          1
+        ]
+      ],
+      "closed_components": [
+        {
+          "state_ids": [
+            0,
+            1
+          ],
+          "absorption_probability": "1",
+          "cycle_ranks": [
+            2
+          ],
+          "genera_when_defined": [
+            0
+          ],
+          "stationary_probabilities": [
+            "1/3",
+            "2/3"
+          ],
+          "inverse_automorphism_weights_equal_stationary": true,
+          "pointed_states": [
+            {
+              "base_state": 0,
+              "representative_mark": 0
+            },
+            {
+              "base_state": 1,
+              "representative_mark": 0
+            },
+            {
+              "base_state": 1,
+              "representative_mark": 1
+            }
+          ],
+          "pointed_raw_event_endpoints": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "pointed_fiber_sizes": [
+            1,
+            2
+          ]
+        }
+      ],
+      "mean_time_to_closed_component": "0",
+      "complete_exploration": true
+    },
+    "toroidal_theta": {
+      "states": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ]
+      ],
+      "state_measurements": [
+        {
+          "atoms": 3,
+          "relations": 2,
+          "components": 1,
+          "incidence_cycle_rank": 2,
+          "degree_histogram": {
+            "2": 3
+          },
+          "excess_incidence_budget": 0,
+          "directed_fission_budget": 0,
+          "nonzero_port_imbalance_multiset": [
+            -2
+          ],
+          "zero_imbalance_atoms": 2,
+          "all_atom_degrees_two": true
+        }
+      ],
+      "ribbon_measurements": [
+        {
+          "boundary_cycles": 1,
+          "boundary_dart_cycles": [
+            [
+              0,
+              3,
+              2,
+              5,
+              1,
+              4
+            ]
+          ],
+          "orientable_thickening_genus": 1,
+          "scope": "Cyclic order inherited from ternary ports; surfaces are a derived diagnostic"
+        }
+      ],
+      "vertex_symmetries": [
+        {
+          "vertex_automorphism_order": 1,
+          "neutral_atom_ids": [
+            0,
+            1
+          ],
+          "neutral_atom_orbits": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "inequivalent_neutral_pointings": 2
+        }
+      ],
+      "raw_events": [
+        {
+          "source": 0,
+          "target": 0,
+          "consumed_occurrences": [
+            0,
+            1
+          ],
+          "direction": 1,
+          "old_atom": 1,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              3,
+              0,
+              2
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              3,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "source": 0,
+          "target": 0,
+          "consumed_occurrences": [
+            1,
+            0
+          ],
+          "direction": 2,
+          "old_atom": 0,
+          "fresh_atom": 3,
+          "produced_relations_before_renaming": [
+            [
+              1,
+              3,
+              2
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ],
+          "target_before_renaming": [
+            [
+              1,
+              3,
+              2
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "state_count": 1,
+      "raw_event_count": 2,
+      "strong_components": [
+        [
+          0
+        ]
+      ],
+      "closed_components": [
+        {
+          "state_ids": [
+            0
+          ],
+          "absorption_probability": "1",
+          "cycle_ranks": [
+            2
+          ],
+          "genera_when_defined": [
+            1
+          ],
+          "stationary_probabilities": [
+            "1"
+          ],
+          "inverse_automorphism_weights_equal_stationary": true,
+          "pointed_states": [
+            {
+              "base_state": 0,
+              "representative_mark": 0
+            },
+            {
+              "base_state": 0,
+              "representative_mark": 1
+            }
+          ],
+          "pointed_raw_event_endpoints": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "pointed_fiber_sizes": [
+            2
+          ]
+        }
+      ],
+      "mean_time_to_closed_component": "0",
+      "complete_exploration": true
+    }
+  }
+}

@@ -1,0 +1,719 @@
+{
+  "scope": "Integral graph-cycle transport induced by the two actual resolved rewrites. No physical amplitude, metric or gauge group is added. Capping boundary cycles is a separate readout.",
+  "toroidal_seed": {
+    "state": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "atom_order": [
+      0,
+      1,
+      2
+    ],
+    "incidence_matrix": [
+      [
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "cycle_basis_columns": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "boundary_dart_cycles": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "boundary_chain_columns": [
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "graph_homology_rank": 2,
+    "boundary_subspace_rank": 0,
+    "capped_homology_rank": 2
+  },
+  "planar_comparison": {
+    "state": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        2
+      ]
+    ],
+    "atom_order": [
+      0,
+      1,
+      2
+    ],
+    "incidence_matrix": [
+      [
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "cycle_basis_columns": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "boundary_dart_cycles": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    "boundary_chain_columns": [
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        -1,
+        0,
+        1
+      ]
+    ],
+    "graph_homology_rank": 2,
+    "boundary_subspace_rank": 2,
+    "capped_homology_rank": 0
+  },
+  "toroidal_protected_quotient": {
+    "protected_atoms_and_imbalances": [
+      [
+        2,
+        -2
+      ]
+    ],
+    "quotient_vertex_incidence_signatures": [
+      [
+        2,
+        2
+      ]
+    ],
+    "neutral_cycle_rank": 1,
+    "quotient_cycle_rank": 1
+  },
+  "planar_protected_quotient": {
+    "protected_atoms_and_imbalances": [
+      [
+        2,
+        -2
+      ]
+    ],
+    "quotient_vertex_incidence_signatures": [
+      [
+        2,
+        2
+      ]
+    ],
+    "neutral_cycle_rank": 1,
+    "quotient_cycle_rank": 1
+  },
+  "toroidal_occurrence_automorphisms": 1,
+  "actual_raw_events": [
+    {
+      "outer_occurrence": 0,
+      "inner_occurrence": 1,
+      "direction": 1,
+      "target": {
+        "state": [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            3,
+            0,
+            2
+          ]
+        ],
+        "atom_order": [
+          0,
+          2,
+          3
+        ],
+        "incidence_matrix": [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "cycle_basis_columns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "boundary_dart_cycles": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "boundary_chain_columns": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "graph_homology_rank": 2,
+        "boundary_subspace_rank": 0,
+        "capped_homology_rank": 2
+      },
+      "removed_atom": 1,
+      "fresh_atom": 3,
+      "surviving_orientation_signs": {
+        "0": 1,
+        "2": -1
+      },
+      "transported_cycle_columns": [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "unique_return_atom_map": {
+        "0": 1,
+        "2": 2,
+        "3": 0
+      },
+      "unique_return_occurrence_map": [
+        1,
+        0
+      ],
+      "returned_cycle_columns": [
+        [
+          -1,
+          -2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "homology_action": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "outer_occurrence": 1,
+      "inner_occurrence": 0,
+      "direction": 2,
+      "target": {
+        "state": [
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "atom_order": [
+          1,
+          2,
+          3
+        ],
+        "incidence_matrix": [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "cycle_basis_columns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "boundary_dart_cycles": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "boundary_chain_columns": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "graph_homology_rank": 2,
+        "boundary_subspace_rank": 0,
+        "capped_homology_rank": 2
+      },
+      "removed_atom": 0,
+      "fresh_atom": 3,
+      "surviving_orientation_signs": {
+        "1": -1,
+        "2": 1
+      },
+      "transported_cycle_columns": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "unique_return_atom_map": {
+        "1": 0,
+        "2": 2,
+        "3": 1
+      },
+      "unique_return_occurrence_map": [
+        0,
+        1
+      ],
+      "returned_cycle_columns": [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "homology_action": [
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "intersection_form": [
+    [
+      0,
+      1
+    ],
+    [
+      -1,
+      0
+    ]
+  ],
+  "nilpotent_part": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "invariant_symmetric_metric_equations": [
+    [
+      "0",
+      "a"
+    ],
+    [
+      "a",
+      "a + 2*b"
+    ]
+  ],
+  "invariant_symmetric_metric_solutions": [
+    {
+      "a": "0",
+      "b": "0"
+    }
+  ],
+  "conclusions": {
+    "holonomy": "Exactly {I + k N : k in Z}, N^2=0 and N != 0.",
+    "positive_definite_invariant_metric": false,
+    "physical_state_warning": "A transported cycle marking is history data. It is not additional state of the unmarked raw rule."
+  },
+  "transparent_growth": {
+    "exact_seed_rule_cases": 196,
+    "example": {
+      "state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "occurrence": 0,
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "target_atom_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "chain_projection": [
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_cycle_basis_columns": [
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "homology_projection": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "new_boundary_chain_columns": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "capped_ranks_before_after": [
+        2,
+        2
+      ]
+    },
+    "conclusion": "Patch collapse has a rank-one graph-homology kernel generated by the new empty boundary. It induces an integral isomorphism on capped homology for every boundary-transparent rule; integrality and arbitrary-context scope follow from the annulus proof."
+  }
+}

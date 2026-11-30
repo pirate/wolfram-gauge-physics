@@ -1,0 +1,11940 @@
+{
+  "scope": "Complete anchored 1-to-3 catalogue with three pairwise-used fresh atoms; all connected outputs retained before boundary classification. Not an installed dynamics.",
+  "assumptions": [
+    "three distinct fixed boundary atoms x,a,b",
+    "old parent and child port types retained",
+    "each boundary atom occurs once",
+    "each fresh atom occurs exactly twice",
+    "outputs equivalent only by fresh-atom renaming and relationship order"
+  ],
+  "all_output_classes": 232,
+  "connected_output_classes": 152,
+  "boundary_transparent_classes": 49,
+  "boundary_signature_counts": [
+    {
+      "signature": "((0, 1), (2,))",
+      "boundary_free_faces": 0,
+      "count": 20
+    },
+    {
+      "signature": "((0, 1, 2),)",
+      "boundary_free_faces": 1,
+      "count": 49
+    },
+    {
+      "signature": "((0, 2), (1,))",
+      "boundary_free_faces": 0,
+      "count": 20
+    },
+    {
+      "signature": "((0, 2, 1),)",
+      "boundary_free_faces": 1,
+      "count": 49
+    },
+    {
+      "signature": "((0,), (1, 2))",
+      "boundary_free_faces": 0,
+      "count": 14
+    }
+  ],
+  "fresh_imbalance_counts": [
+    {
+      "imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "count": 36
+    },
+    {
+      "imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "count": 116
+    }
+  ],
+  "transparent_imbalance_counts": [
+    {
+      "imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "count": 10
+    },
+    {
+      "imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "count": 39
+    }
+  ],
+  "context_genus_change_counts_over_rules_and_occurrences": {
+    "planar_theta": {
+      "0": 98,
+      "1": 206
+    },
+    "toroidal_theta": {
+      "0": 206,
+      "-1": 98
+    },
+    "planar_self_paired": {
+      "0": 230,
+      "1": 74
+    }
+  },
+  "interface_sewing_table": [
+    {
+      "context_permutation": [
+        0,
+        1,
+        2
+      ],
+      "genus_change_counts": {
+        "0": 152
+      },
+      "mean_change_per_growth_under_uniform_connected_rule_choice": "0"
+    },
+    {
+      "context_permutation": [
+        0,
+        2,
+        1
+      ],
+      "genus_change_counts": {
+        "0": 112,
+        "1": 40
+      },
+      "mean_change_per_growth_under_uniform_connected_rule_choice": "5/19"
+    },
+    {
+      "context_permutation": [
+        1,
+        0,
+        2
+      ],
+      "genus_change_counts": {
+        "0": 118,
+        "1": 34
+      },
+      "mean_change_per_growth_under_uniform_connected_rule_choice": "17/76"
+    },
+    {
+      "context_permutation": [
+        1,
+        2,
+        0
+      ],
+      "genus_change_counts": {
+        "0": 103,
+        "-1": 49
+      },
+      "mean_change_per_growth_under_uniform_connected_rule_choice": "-49/152"
+    },
+    {
+      "context_permutation": [
+        2,
+        0,
+        1
+      ],
+      "genus_change_counts": {
+        "0": 49,
+        "1": 103
+      },
+      "mean_change_per_growth_under_uniform_connected_rule_choice": "103/152"
+    },
+    {
+      "context_permutation": [
+        2,
+        1,
+        0
+      ],
+      "genus_change_counts": {
+        "0": 118,
+        "1": 34
+      },
+      "mean_change_per_growth_under_uniform_connected_rule_choice": "17/76"
+    }
+  ],
+  "example_raw_genus_drifts_with_unit_growth_clock_per_relation": {
+    "planar_theta": {
+      "context_permutations": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "genus": 0,
+      "relationships": 2,
+      "exact_drift": "103/76"
+    },
+    "toroidal_theta": {
+      "context_permutations": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "genus": 1,
+      "relationships": 2,
+      "exact_drift": "-49/76"
+    },
+    "planar_self_paired": {
+      "context_permutations": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "genus": 0,
+      "relationships": 2,
+      "exact_drift": "37/76"
+    }
+  },
+  "connected_rules": [
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          1,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          1,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          5,
+          1,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          5,
+          1,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          1,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          5
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          1,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          3
+        ],
+        [
+          5,
+          1,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          3
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          4
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          4
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          -1,
+          -1
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true,
+      "context_genus_changes": {
+        "planar_theta": [
+          0,
+          0
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          0
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          1,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "components": 1,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 0,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false,
+      "context_genus_changes": {
+        "planar_theta": [
+          1,
+          1
+        ],
+        "toroidal_theta": [
+          0,
+          0
+        ],
+        "planar_self_paired": [
+          0,
+          1
+        ]
+      },
+      "all_interface_genus_changes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "disconnected_rules": [
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          4
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": true
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          4
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 0,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          5,
+          1,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          5,
+          1,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "components": 3,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 3,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ],
+      "components": 3,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 3,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          5,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 2,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "components": 3,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 3,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          4,
+          1
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ],
+      "components": 3,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 3,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 3,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        -2,
+        2
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          1,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          1,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          1,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 1,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          2,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          1,
+          5
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    },
+    {
+      "rhs": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "components": 2,
+      "boundary_signature": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "boundary_free_faces": 2,
+      "fresh_port_imbalances": [
+        -2,
+        0,
+        0
+      ],
+      "self_paired_fresh_atoms": 1,
+      "boundary_transparent": false
+    }
+  ]
+}
