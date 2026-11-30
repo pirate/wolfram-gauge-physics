@@ -1,0 +1,28 @@
+data/rewrite-port-detection.json
+  s_33c6c7a35bd0ca::t_30191428605c35 1-238,242-263,267-296,300-345,349-426,430-571,575-578
+  s_33c6c7a35bd0ca::t_c02d4294f155f0 239-241,264-266,297-299,346-348,427-429,572-574
+README.md
+  s_33c6c7a35bd0ca::t_e84aa35ea4faf1 443,447-451,455-456
+  s_33c6c7a35bd0ca::t_e498e1dd89389f 444-446,452-454
+tools/rewrite_port_detection.py
+  s_33c6c7a35bd0ca::t_ee7dac8bd96df0 1-16,26-35,53-55,58-75,91-127,130-133,141-143,145,148-172,174,176-192,194-195,197,199-208,213-218,223-238,240-261
+  s_33c6c7a35bd0ca::t_84c579b3c7d5a9 36-42,196,198,219-220,222
+  s_33c6c7a35bd0ca::t_e84aa35ea4faf1 17-25,56-57,76-90,128,134-135,144,146,173
+  s_33c6c7a35bd0ca::t_885eca8ad7860c 43-52,129,136-140,147,175,193,209-212,221,239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f71a6509c062fa2ce52d000c7d8fa233073a6634",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
