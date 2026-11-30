@@ -463,11 +463,14 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   at a vertex determine a cyclic phase there. Its winding around the
   boundary of any region gives the total vortex winding inside. On a
   grown graph a flip can create a $+1,-1$ pair on neighboring faces.
-  A subsequent flip can move one sign a face farther away while the other
-  stays in place. Following the original relationship occurrences tells us
-  whether the winding has moved away from them or survived their replacement.
-  [Pair dynamics](tools/rewrite_face_vortices.py) ·
-  [Vortex lifetimes](tools/rewrite_vortex_survival.py).
+  In one 20-relationship history both signs remain trackable as every
+  original atom and relationship is replaced. Each time a sign moves,
+  it crosses a surviving edge while its partner stays on its face.
+  Such histories can be rare. In smaller graphs the pair count can
+  persist even when a single rewrite moves both signs at once.
+  [Pair creation](tools/rewrite_face_vortices.py) ·
+  [Replacement probabilities](tools/rewrite_vortex_replacement.py) ·
+  [Vortex motion](tools/rewrite_vortex_motion.py).
 
 - **How far must a loop reach to see a local change?** Two rewrites on
   three relationships can change the rotation measured around a loop while

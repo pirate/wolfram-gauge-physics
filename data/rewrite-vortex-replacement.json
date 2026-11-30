@@ -1,0 +1,1965 @@
+{
+  "seed": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ]
+  ],
+  "growth_sites": [
+    0,
+    1,
+    4
+  ],
+  "first_two_rules": [
+    [
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        3,
+        1,
+        5
+      ],
+      [
+        4,
+        5,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        3,
+        1,
+        5
+      ],
+      [
+        4,
+        5,
+        2
+      ]
+    ]
+  ],
+  "preparations": [
+    {
+      "last_growth_rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "initial": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          7,
+          8,
+          4
+        ],
+        [
+          6,
+          9,
+          10
+        ],
+        [
+          9,
+          3,
+          11
+        ],
+        [
+          10,
+          11,
+          8
+        ]
+      ],
+      "one_pair_states": 11860,
+      "exit_positive_winding": {
+        "0": 82650
+      },
+      "first_jump_counts_by_number_of_signs_moving": {
+        "2": 4
+      },
+      "one_pair_directed_matches_by_number_of_signs_moving": {
+        "0": 8248,
+        "2": 28940
+      },
+      "minimum_flips_without_immediate_inverse": 15,
+      "nonbacktracking_removed_atoms": [
+        1,
+        0,
+        3,
+        4,
+        7,
+        5,
+        9,
+        16,
+        15,
+        2,
+        8,
+        10,
+        6,
+        18,
+        11
+      ],
+      "turnover_by_maximum_signs_moving_per_flip": {
+        "0": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "0": 7098,
+              "1": 436,
+              "2": 296,
+              "3": 2350,
+              "4": 1680
+            },
+            "rows": {
+              "0": 7098,
+              "2": 606,
+              "3": 398,
+              "4": 3758
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 0,
+            "rows": 0
+          }
+        },
+        "1": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "0": 7098,
+              "1": 436,
+              "2": 296,
+              "3": 2350,
+              "4": 1680
+            },
+            "rows": {
+              "0": 7098,
+              "2": 606,
+              "3": 398,
+              "4": 3758
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 0,
+            "rows": 0
+          }
+        },
+        "2": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "12": 11860
+            },
+            "rows": {
+              "8": 11860
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 12,
+            "rows": 8
+          }
+        }
+      },
+      "first_passage": {
+        "rows": {
+          "reachable_tagged_states": 65169,
+          "iterations": 68,
+          "bounds": [
+            "16155762397925/72057594037927936",
+            "16155762398157/72057594037927936"
+          ]
+        },
+        "atoms": {
+          "reachable_tagged_states": 2826557,
+          "iterations": 69,
+          "bounds": [
+            "386517/72057594037927936",
+            "386705/72057594037927936"
+          ]
+        }
+      },
+      "minimum_flips_replacing_all_atoms": 13,
+      "return_cycle": [
+        {
+          "removed_atom": 1,
+          "fresh_atom": 12,
+          "surviving_original_atoms": 11,
+          "surviving_original_rows": 6,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 7,
+          "fresh_atom": 13,
+          "surviving_original_atoms": 10,
+          "surviving_original_rows": 4,
+          "signed_faces_in_initial_labeling": [
+            3,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 3,
+          "fresh_atom": 14,
+          "surviving_original_atoms": 9,
+          "surviving_original_rows": 3,
+          "signed_faces_in_initial_labeling": [
+            2,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 0,
+          "fresh_atom": 15,
+          "surviving_original_atoms": 8,
+          "surviving_original_rows": 3,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 4,
+          "fresh_atom": 16,
+          "surviving_original_atoms": 7,
+          "surviving_original_rows": 2,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 9,
+          "fresh_atom": 17,
+          "surviving_original_atoms": 6,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 2,
+          "fresh_atom": 18,
+          "surviving_original_atoms": 5,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 6,
+          "fresh_atom": 19,
+          "surviving_original_atoms": 4,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 8,
+          "fresh_atom": 20,
+          "surviving_original_atoms": 3,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 11,
+          "fresh_atom": 21,
+          "surviving_original_atoms": 2,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 21,
+          "fresh_atom": 22,
+          "surviving_original_atoms": 2,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 5,
+          "fresh_atom": 23,
+          "surviving_original_atoms": 1,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 10,
+          "fresh_atom": 24,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 24,
+          "fresh_atom": 25,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 20,
+          "fresh_atom": 26,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 23,
+          "fresh_atom": 27,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 15,
+          "fresh_atom": 28,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 19,
+          "fresh_atom": 29,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 18,
+          "fresh_atom": 30,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 16,
+          "fresh_atom": 31,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 13,
+          "fresh_atom": 32,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 28,
+          "fresh_atom": 33,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 29,
+          "fresh_atom": 34,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 32,
+          "fresh_atom": 35,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            0
+          ],
+          "dual_distance": 1
+        }
+      ]
+    },
+    {
+      "last_growth_rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          5,
+          2,
+          4
+        ]
+      ],
+      "initial": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          7,
+          8,
+          4
+        ],
+        [
+          6,
+          9,
+          10
+        ],
+        [
+          9,
+          3,
+          11
+        ],
+        [
+          11,
+          8,
+          10
+        ]
+      ],
+      "one_pair_states": 11860,
+      "exit_positive_winding": {
+        "0": 82650
+      },
+      "first_jump_counts_by_number_of_signs_moving": {
+        "2": 4
+      },
+      "one_pair_directed_matches_by_number_of_signs_moving": {
+        "0": 8248,
+        "2": 28940
+      },
+      "minimum_flips_without_immediate_inverse": 15,
+      "nonbacktracking_removed_atoms": [
+        6,
+        3,
+        1,
+        5,
+        12,
+        7,
+        0,
+        2,
+        9,
+        14,
+        10,
+        4,
+        11,
+        21,
+        8
+      ],
+      "turnover_by_maximum_signs_moving_per_flip": {
+        "0": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "0": 7098,
+              "1": 436,
+              "2": 296,
+              "3": 2350,
+              "4": 1680
+            },
+            "rows": {
+              "0": 7098,
+              "2": 606,
+              "3": 398,
+              "4": 3758
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 0,
+            "rows": 0
+          }
+        },
+        "1": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "0": 7098,
+              "1": 436,
+              "2": 296,
+              "3": 2350,
+              "4": 1680
+            },
+            "rows": {
+              "0": 7098,
+              "2": 606,
+              "3": 398,
+              "4": 3758
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 0,
+            "rows": 0
+          }
+        },
+        "2": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "12": 11860
+            },
+            "rows": {
+              "8": 11860
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 12,
+            "rows": 8
+          }
+        }
+      },
+      "first_passage": {
+        "rows": {
+          "reachable_tagged_states": 65169,
+          "iterations": 68,
+          "bounds": [
+            "6793881172967/36028797018963968",
+            "849235146621/4503599627370496"
+          ]
+        },
+        "atoms": {
+          "reachable_tagged_states": 2826557,
+          "iterations": 69,
+          "bounds": [
+            "68983/72057594037927936",
+            "68985/72057594037927936"
+          ]
+        }
+      },
+      "minimum_flips_replacing_all_atoms": 14,
+      "return_cycle": [
+        {
+          "removed_atom": 10,
+          "fresh_atom": 12,
+          "surviving_original_atoms": 11,
+          "surviving_original_rows": 6,
+          "signed_faces_in_initial_labeling": [
+            0,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 12,
+          "fresh_atom": 13,
+          "surviving_original_atoms": 11,
+          "surviving_original_rows": 6,
+          "signed_faces_in_initial_labeling": [
+            3,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 1,
+          "fresh_atom": 14,
+          "surviving_original_atoms": 10,
+          "surviving_original_rows": 4,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 0,
+          "fresh_atom": 15,
+          "surviving_original_atoms": 9,
+          "surviving_original_rows": 3,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 7,
+          "fresh_atom": 16,
+          "surviving_original_atoms": 8,
+          "surviving_original_rows": 2,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 8,
+          "fresh_atom": 17,
+          "surviving_original_atoms": 7,
+          "surviving_original_rows": 2,
+          "signed_faces_in_initial_labeling": [
+            2,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 16,
+          "fresh_atom": 18,
+          "surviving_original_atoms": 7,
+          "surviving_original_rows": 2,
+          "signed_faces_in_initial_labeling": [
+            2,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 11,
+          "fresh_atom": 19,
+          "surviving_original_atoms": 6,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            2,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 3,
+          "fresh_atom": 20,
+          "surviving_original_atoms": 5,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            0,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 5,
+          "fresh_atom": 21,
+          "surviving_original_atoms": 4,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 2,
+          "fresh_atom": 22,
+          "surviving_original_atoms": 3,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 4,
+          "fresh_atom": 23,
+          "surviving_original_atoms": 2,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 9,
+          "fresh_atom": 24,
+          "surviving_original_atoms": 1,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 6,
+          "fresh_atom": 25,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 25,
+          "fresh_atom": 26,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 22,
+          "fresh_atom": 27,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 20,
+          "fresh_atom": 28,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 21,
+          "fresh_atom": 29,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 18,
+          "fresh_atom": 30,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 29,
+          "fresh_atom": 31,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 24,
+          "fresh_atom": 32,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 30,
+          "fresh_atom": 33,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 19,
+          "fresh_atom": 34,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 28,
+          "fresh_atom": 35,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 33,
+          "fresh_atom": 36,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        }
+      ]
+    },
+    {
+      "last_growth_rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "initial": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          7,
+          8,
+          4
+        ],
+        [
+          6,
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          8
+        ],
+        [
+          11,
+          9,
+          3
+        ]
+      ],
+      "one_pair_states": 11860,
+      "exit_positive_winding": {
+        "0": 82650
+      },
+      "first_jump_counts_by_number_of_signs_moving": {
+        "2": 4
+      },
+      "one_pair_directed_matches_by_number_of_signs_moving": {
+        "0": 8248,
+        "2": 28940
+      },
+      "minimum_flips_without_immediate_inverse": 14,
+      "nonbacktracking_removed_atoms": [
+        6,
+        3,
+        1,
+        0,
+        2,
+        5,
+        11,
+        17,
+        10,
+        7,
+        20,
+        4,
+        9,
+        8
+      ],
+      "turnover_by_maximum_signs_moving_per_flip": {
+        "0": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "0": 7098,
+              "1": 436,
+              "2": 296,
+              "3": 2350,
+              "4": 1680
+            },
+            "rows": {
+              "0": 7098,
+              "2": 606,
+              "3": 398,
+              "4": 3758
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 0,
+            "rows": 0
+          }
+        },
+        "1": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "0": 7098,
+              "1": 436,
+              "2": 296,
+              "3": 2350,
+              "4": 1680
+            },
+            "rows": {
+              "0": 7098,
+              "2": 606,
+              "3": 398,
+              "4": 3758
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 0,
+            "rows": 0
+          }
+        },
+        "2": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "12": 11860
+            },
+            "rows": {
+              "8": 11860
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 12,
+            "rows": 8
+          }
+        }
+      },
+      "first_passage": {
+        "rows": {
+          "reachable_tagged_states": 65169,
+          "iterations": 68,
+          "bounds": [
+            "3389847442115/18014398509481984",
+            "6779694884231/36028797018963968"
+          ]
+        },
+        "atoms": {
+          "reachable_tagged_states": 2826557,
+          "iterations": 69,
+          "bounds": [
+            "137221/36028797018963968",
+            "68611/18014398509481984"
+          ]
+        }
+      },
+      "minimum_flips_replacing_all_atoms": 13,
+      "return_cycle": [
+        {
+          "removed_atom": 1,
+          "fresh_atom": 12,
+          "surviving_original_atoms": 11,
+          "surviving_original_rows": 6,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 7,
+          "fresh_atom": 13,
+          "surviving_original_atoms": 10,
+          "surviving_original_rows": 4,
+          "signed_faces_in_initial_labeling": [
+            3,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 3,
+          "fresh_atom": 14,
+          "surviving_original_atoms": 9,
+          "surviving_original_rows": 3,
+          "signed_faces_in_initial_labeling": [
+            2,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 0,
+          "fresh_atom": 15,
+          "surviving_original_atoms": 8,
+          "surviving_original_rows": 3,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 4,
+          "fresh_atom": 16,
+          "surviving_original_atoms": 7,
+          "surviving_original_rows": 2,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 9,
+          "fresh_atom": 17,
+          "surviving_original_atoms": 6,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 2,
+          "fresh_atom": 18,
+          "surviving_original_atoms": 5,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 6,
+          "fresh_atom": 19,
+          "surviving_original_atoms": 4,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 8,
+          "fresh_atom": 20,
+          "surviving_original_atoms": 3,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 11,
+          "fresh_atom": 21,
+          "surviving_original_atoms": 2,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 21,
+          "fresh_atom": 22,
+          "surviving_original_atoms": 2,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 5,
+          "fresh_atom": 23,
+          "surviving_original_atoms": 1,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 10,
+          "fresh_atom": 24,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 24,
+          "fresh_atom": 25,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 23,
+          "fresh_atom": 26,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 20,
+          "fresh_atom": 27,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 19,
+          "fresh_atom": 28,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 18,
+          "fresh_atom": 29,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 17,
+          "fresh_atom": 30,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 16,
+          "fresh_atom": 31,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 15,
+          "fresh_atom": 32,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 14,
+          "fresh_atom": 33,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 13,
+          "fresh_atom": 34,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 12,
+          "fresh_atom": 35,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            0
+          ],
+          "dual_distance": 1
+        }
+      ]
+    },
+    {
+      "last_growth_rule": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "initial": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          7,
+          8,
+          4
+        ],
+        [
+          6,
+          9,
+          10
+        ],
+        [
+          11,
+          8,
+          10
+        ],
+        [
+          11,
+          9,
+          3
+        ]
+      ],
+      "one_pair_states": 41550,
+      "exit_positive_winding": {
+        "0": 269532
+      },
+      "first_jump_counts_by_number_of_signs_moving": {
+        "2": 4
+      },
+      "one_pair_directed_matches_by_number_of_signs_moving": {
+        "0": 28104,
+        "2": 98832
+      },
+      "minimum_flips_without_immediate_inverse": 16,
+      "nonbacktracking_removed_atoms": [
+        6,
+        3,
+        1,
+        4,
+        7,
+        13,
+        2,
+        5,
+        0,
+        14,
+        9,
+        11,
+        15,
+        10,
+        22,
+        8
+      ],
+      "turnover_by_maximum_signs_moving_per_flip": {
+        "0": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "0": 24884,
+              "1": 2204,
+              "2": 1278,
+              "3": 7560,
+              "4": 5624
+            },
+            "rows": {
+              "0": 24884,
+              "2": 2668,
+              "3": 1636,
+              "4": 12362
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 0,
+            "rows": 0
+          }
+        },
+        "1": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "0": 24884,
+              "1": 2204,
+              "2": 1278,
+              "3": 7560,
+              "4": 5624
+            },
+            "rows": {
+              "0": 24884,
+              "2": 2668,
+              "3": 1636,
+              "4": 12362
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 0,
+            "rows": 0
+          }
+        },
+        "2": {
+          "all_states_by_maximum_replaceable": {
+            "atoms": {
+              "12": 41550
+            },
+            "rows": {
+              "8": 41550
+            }
+          },
+          "maximum_replaceable_from_preparation": {
+            "atoms": 12,
+            "rows": 8
+          }
+        }
+      },
+      "first_passage": {
+        "rows": {
+          "reachable_tagged_states": 107711,
+          "iterations": 59,
+          "bounds": [
+            "1605455361147/9007199254740992",
+            "6421821444715/36028797018963968"
+          ]
+        },
+        "atoms": {
+          "reachable_tagged_states": 5442500,
+          "iterations": 60,
+          "bounds": [
+            "129237/72057594037927936",
+            "129487/72057594037927936"
+          ]
+        }
+      },
+      "minimum_flips_replacing_all_atoms": 14,
+      "return_cycle": [
+        {
+          "removed_atom": 10,
+          "fresh_atom": 12,
+          "surviving_original_atoms": 11,
+          "surviving_original_rows": 6,
+          "signed_faces_in_initial_labeling": [
+            0,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 12,
+          "fresh_atom": 13,
+          "surviving_original_atoms": 11,
+          "surviving_original_rows": 6,
+          "signed_faces_in_initial_labeling": [
+            3,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 1,
+          "fresh_atom": 14,
+          "surviving_original_atoms": 10,
+          "surviving_original_rows": 4,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 7,
+          "fresh_atom": 15,
+          "surviving_original_atoms": 9,
+          "surviving_original_rows": 2,
+          "signed_faces_in_initial_labeling": [
+            3,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 3,
+          "fresh_atom": 16,
+          "surviving_original_atoms": 8,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            2,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 9,
+          "fresh_atom": 17,
+          "surviving_original_atoms": 7,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 0,
+          "fresh_atom": 18,
+          "surviving_original_atoms": 6,
+          "surviving_original_rows": 1,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 4,
+          "fresh_atom": 19,
+          "surviving_original_atoms": 5,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 2,
+          "fresh_atom": 20,
+          "surviving_original_atoms": 4,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 14,
+          "fresh_atom": 21,
+          "surviving_original_atoms": 4,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 5,
+          "fresh_atom": 22,
+          "surviving_original_atoms": 3,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 11,
+          "fresh_atom": 23,
+          "surviving_original_atoms": 2,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 6,
+          "fresh_atom": 24,
+          "surviving_original_atoms": 1,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 8,
+          "fresh_atom": 25,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 25,
+          "fresh_atom": 26,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 24,
+          "fresh_atom": 27,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 23,
+          "fresh_atom": 28,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 22,
+          "fresh_atom": 29,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 21,
+          "fresh_atom": 30,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 20,
+          "fresh_atom": 31,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            1
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 17,
+          "fresh_atom": 32,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 19,
+          "fresh_atom": 33,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            1,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 18,
+          "fresh_atom": 34,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            2,
+            0
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 16,
+          "fresh_atom": 35,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            2
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 15,
+          "fresh_atom": 36,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            0,
+            3
+          ],
+          "dual_distance": 1
+        },
+        {
+          "removed_atom": 30,
+          "fresh_atom": 37,
+          "surviving_original_atoms": 0,
+          "surviving_original_rows": 0,
+          "signed_faces_in_initial_labeling": [
+            3,
+            0
+          ],
+          "dual_distance": 1
+        }
+      ]
+    }
+  ],
+  "other_growth_histories": [
+    {
+      "growth_and_flip_history": [
+        [
+          0,
+          100
+        ],
+        4,
+        5,
+        7,
+        8,
+        [
+          2,
+          23
+        ],
+        0,
+        11,
+        14,
+        6,
+        [
+          3,
+          92
+        ],
+        12
+      ],
+      "one_pair_states": 72,
+      "initial": [
+        [
+          3,
+          9,
+          10
+        ],
+        [
+          1,
+          13,
+          2
+        ],
+        [
+          13,
+          16,
+          1
+        ],
+        [
+          16,
+          2,
+          9
+        ],
+        [
+          15,
+          17,
+          3
+        ],
+        [
+          18,
+          17,
+          19
+        ],
+        [
+          18,
+          20,
+          10
+        ],
+        [
+          20,
+          19,
+          15
+        ]
+      ],
+      "permanently_surviving_initial_rows_during_pair": [
+        7
+      ]
+    },
+    {
+      "growth_and_flip_history": [
+        [
+          1,
+          106
+        ],
+        5,
+        1,
+        7,
+        4,
+        [
+          3,
+          70
+        ],
+        3,
+        8,
+        13,
+        11,
+        [
+          1,
+          135
+        ]
+      ],
+      "one_pair_states": 48,
+      "initial": [
+        [
+          0,
+          9,
+          14
+        ],
+        [
+          9,
+          10,
+          15
+        ],
+        [
+          15,
+          6,
+          2
+        ],
+        [
+          16,
+          6,
+          12
+        ],
+        [
+          16,
+          10,
+          12
+        ],
+        [
+          14,
+          17,
+          18
+        ],
+        [
+          18,
+          19,
+          0
+        ],
+        [
+          19,
+          17,
+          2
+        ]
+      ],
+      "permanently_surviving_initial_rows_during_pair": [
+        5
+      ]
+    }
+  ]
+}

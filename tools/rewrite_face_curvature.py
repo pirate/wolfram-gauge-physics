@@ -152,14 +152,13 @@ def stationary():
             'stationary_means': {k: str(v/sum(weight.values())) for k,v in quantities.items()}}
 
 
-def pointed_orders(state):
+def rooted_orders(state):
     # A root row and the three ordered slots determine discovery order throughout
     # a connected graph. Minimizing over roots quotients only row and atom names.
     rows_by_atom = defaultdict(list)
     for v,row in enumerate(state):
         for atom in row:
             rows_by_atom[atom].append(v)
-    orders = []
     for root in range(len(state)):
         queue, seen, names, rows = [root], {root}, {}, []
         for v in queue:
@@ -169,8 +168,11 @@ def pointed_orders(state):
                     if w not in seen:
                         seen.add(w)
                         queue.append(w)
-        orders.append(tuple(rows))
-    return orders
+        yield tuple(rows), tuple(queue)
+
+
+def pointed_orders(state):
+    return [rows for rows, _ in rooted_orders(state)]
 
 
 @lru_cache(maxsize=32768)
