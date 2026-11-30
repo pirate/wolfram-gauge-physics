@@ -451,10 +451,13 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
 - **Which internal choices can a loop measurement reveal?** On the
   six-relationship torus, the expected number of faces with nonzero
   loop rotation over successive rewrite proposals distinguishes every
-  marked state up to a global reflection. Those hidden choices also
-  affect time scales. Averaging the rates over states with the same
-  geometry underestimates the holonomy count’s relaxation time by 24%.
-  [Face holonomy and relaxation](tools/rewrite_curvature_response.py).
+  marked state up to a global reflection. Averaging away the parent ports
+  shortens the predicted relaxation time of that count by 24%. To see
+  handedness, read the neighboring face rotations in boundary order.
+  Their total winding cancels at separations one and two. At separation
+  three the flips can create, erase, and reverse it.
+  [Face response](tools/rewrite_curvature_response.py) ·
+  [Winding and reflection](tools/rewrite_face_chirality.py).
 
 - **How far must a loop reach to see a local change?** Two rewrites on
   three relationships can change the rotation measured around a loop while

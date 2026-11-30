@@ -56,7 +56,14 @@ def reflection_orbits(states, indices):
     return [min(i, j) for i, j in enumerate(reflected)]
 
 
-def response(counts, observable, target_classes):
+def proposal_counts(rows):
+    multiplicities = [n for row in rows for n in row.values()]
+    destinations = [j for row in rows for j in row]
+    offsets = np.cumsum([0] + [len(row) for row in rows])
+    return csr_matrix((multiplicities, destinations, offsets), shape=(len(rows), len(rows)))
+
+
+def response(counts, observable, target_classes, max_order=6):
     # Integer proposal counts remove any threshold for calling two signals
     # different. Include every earlier order because a later order can coincide.
     values = observable[:, None] if observable.ndim == 1 else observable
@@ -64,7 +71,7 @@ def response(counts, observable, target_classes):
     levels = [len(set(labels))]
     attempts = int(counts[0].sum())
     previous = labels
-    for _ in range(6):
+    for _ in range(max_order):
         if levels[-1] == target_classes:
             break
         assert int(np.abs(values).max()) * attempts <= np.iinfo(np.int64).max
@@ -118,13 +125,19 @@ def averaged_rates(labels, mass, operator):
     return lift, np.sqrt(group_mass), (lift.T @ operator @ lift).tocsr()
 
 
-def relaxation_times(counts, weights, geometry, observables):
+def stationary_operator(counts, weights):
     attempts = int(counts[0].sum())
     mass = np.asarray(weights, dtype=float)
     mass /= mass.sum()
     root = np.sqrt(mass)
     operator = attempts*eye(len(mass), format='csr') - diags(root) @ counts @ diags(1/root)
     assert np.linalg.norm((operator-operator.T).data) < 1e-11
+    return mass, root, operator
+
+
+def relaxation_times(counts, weights, geometry, observables):
+    attempts = int(counts[0].sum())
+    mass, root, operator = stationary_operator(counts, weights)
     lift, geom_root, geom_operator = averaged_rates(geometry, mass, operator)
     times = {}
     for name, values in observables.items():
@@ -146,8 +159,7 @@ def relaxation_times(counts, weights, geometry, observables):
 
 def analyze(initial):
     states, indices, rows, square, weights = flip_component(tuple(map(tuple, initial)))
-    counts = csr_matrix(([n for row in rows for n in row.values()], [j for row in rows for j in row],
-                         np.cumsum([0] + [len(row) for row in rows])), shape=(len(rows),)*2)
+    counts = proposal_counts(rows)
     atom_count = int(counts[0].sum())
     assert np.all(np.asarray(counts.sum(axis=1)) == atom_count)
     geometry = partition(map(ribbon_key, states))
