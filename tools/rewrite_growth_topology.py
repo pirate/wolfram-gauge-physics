@@ -16,7 +16,8 @@ import numpy as np
 INTERFACES = tuple(itertools.permutations(range(3)))
 
 
-def measure(state, means):
+def face_cycles(state):
+    """Trace the actual dart permutation once, including loops and parallel atoms."""
     E = len(state)
     first = {}
     alpha = [0]*(3*E)
@@ -41,6 +42,12 @@ def measure(state, means):
             position += 1
             cursor = face[cursor]
         lengths.append(position)
+    return positions, face_ids, lengths
+
+
+def measure(state, means):
+    E = len(state)
+    positions, face_ids, lengths = face_cycles(state)
     counts = Counter()
     for i in range(E):
         groups = {}

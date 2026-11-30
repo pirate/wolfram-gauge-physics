@@ -431,7 +431,14 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
 - **Intrinsic geometry measurements and a bounded rule survey.**
   Graph-ball and random-walk probes measure structure without taking
   dimension from a drawing. The present short survey has not found or
-  established emergent 3D spacetime. [Scope](docs/phenomenon-detection.md).
+  established emergent 3D spacetime. For uniform growth with the 49
+  boundary-transparent rules, a face incident to a random directed edge
+  has $\Theta(n^{0.514\ldots})$ distinct neighbors on average, where $n$
+  counts relationships. Restricting growth to rules that create a
+  triangular face gives $\Theta(\log n)$. This matters because a single
+  face rotation enters the winding readings of its neighbors.
+  [Geometry probes](docs/phenomenon-detection.md) ·
+  [Face growth law](tools/rewrite_face_perimeter_growth.py).
 
 - **Exact descriptions of specified finite gauge states.** Small-patch
   results show when local measurements lose information needed to
@@ -474,6 +481,14 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   [Pair creation](tools/rewrite_face_vortices.py) ·
   [Replacement probabilities](tools/rewrite_vortex_replacement.py) ·
   [Vortex motion](tools/rewrite_vortex_motion.py).
+
+- **How local is a vortex reading?** One two-row flip can create any
+  number of opposite-sign pairs on triangular faces in a family of grown
+  graphs. Each triangle reads the rotation of the same long face. The
+  relationships around a triangle can stay identical out to an arbitrarily
+  large distance while its winding changes. Interpreting a winding as a
+  local defect therefore requires controlling the extent of the faces
+  used to measure it. [Construction](tools/rewrite_vortex_locality.py).
 
 - **What brings two vortices back together?** A flip can shorten the
   distance between the signs by changing which faces touch, even when
