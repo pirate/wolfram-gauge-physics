@@ -478,9 +478,14 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   it crosses a surviving edge while its partner stays on its face.
   Three domain walls connect the signs. The pair can move farther apart
   even as the total number of edges between unlike phases falls.
+  On one strip grown by repeating the same six choices, the winding
+  changes from consecutive diagonal flips cancel in the interior of
+  the run. This gives a way to move an isolated pair through existing
+  faces by changing one end of the run at a time.
   [Pair creation](tools/rewrite_face_vortices.py) ·
   [Replacement probabilities](tools/rewrite_vortex_replacement.py) ·
-  [Vortex motion](tools/rewrite_vortex_motion.py).
+  [Vortex motion](tools/rewrite_vortex_motion.py) ·
+  [Strip calculation](tools/rewrite_vortex_strip.py).
 
 - **How local is a vortex reading?** One two-row flip can create any
   number of opposite-sign pairs on triangular faces in a family of grown

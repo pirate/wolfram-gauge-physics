@@ -1,0 +1,524 @@
+{
+  "catalogue_index": 101,
+  "rhs": [
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      3,
+      1,
+      5
+    ],
+    [
+      5,
+      2,
+      4
+    ]
+  ],
+  "continuation": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    2
+  ],
+  "finite_assignments": {
+    "growth_steps": 72,
+    "sites_in_bit_order": [
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      48,
+      54
+    ],
+    "assignments": 256,
+    "winding_sha256_in_mask_order": "691778d7c2e1be9cfc77c78c4551ab58fe71eb91e9001d987f221c1edb2a269c",
+    "examples": [
+      {
+        "mask": 0,
+        "signed_faces": [
+          [
+            0,
+            1
+          ],
+          [
+            68,
+            -1
+          ]
+        ]
+      },
+      {
+        "mask": 2,
+        "signed_faces": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            -1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            68,
+            -1
+          ]
+        ]
+      },
+      {
+        "mask": 4,
+        "signed_faces": [
+          [
+            0,
+            1
+          ],
+          [
+            17,
+            -1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            68,
+            -1
+          ]
+        ]
+      },
+      {
+        "mask": 6,
+        "signed_faces": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            -1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            68,
+            -1
+          ]
+        ]
+      },
+      {
+        "mask": 254,
+        "signed_faces": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            -1
+          ],
+          [
+            53,
+            1
+          ],
+          [
+            68,
+            -1
+          ]
+        ]
+      },
+      {
+        "mask": 255,
+        "signed_faces": [
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            -1
+          ],
+          [
+            53,
+            1
+          ],
+          [
+            68,
+            -1
+          ]
+        ]
+      }
+    ]
+  },
+  "all_selected_diagonals_flipped": [
+    {
+      "growth_steps": 36,
+      "signed_faces": {
+        "34": 1,
+        "35": -1
+      }
+    },
+    {
+      "growth_steps": 37,
+      "signed_faces": {}
+    },
+    {
+      "growth_steps": 38,
+      "signed_faces": {
+        "32": -1,
+        "35": 1
+      }
+    },
+    {
+      "growth_steps": 39,
+      "signed_faces": {
+        "36": -1,
+        "39": 1
+      }
+    },
+    {
+      "growth_steps": 40,
+      "signed_faces": {
+        "35": -1,
+        "40": 1
+      }
+    },
+    {
+      "growth_steps": 41,
+      "signed_faces": {}
+    }
+  ],
+  "neutral_strip": {
+    "growth_steps": 37,
+    "events": [
+      {
+        "diagonal": 18,
+        "removed_atom": 116,
+        "winding": {
+          "11": 1,
+          "17": -1
+        },
+        "crossed_surviving_atom_by_sign": {},
+        "local_readings": {
+          "11": {
+            "radius": 4,
+            "relationships": 41,
+            "winding": 1
+          },
+          "17": {
+            "radius": 3,
+            "relationships": 34,
+            "winding": -1
+          }
+        }
+      },
+      {
+        "diagonal": 24,
+        "removed_atom": 117,
+        "winding": {
+          "11": 1,
+          "23": -1
+        },
+        "crossed_surviving_atom_by_sign": {
+          "-1": 69
+        },
+        "local_readings": {
+          "11": {
+            "radius": 4,
+            "relationships": 41,
+            "winding": 1
+          },
+          "23": {
+            "radius": 3,
+            "relationships": 34,
+            "winding": -1
+          }
+        }
+      },
+      {
+        "diagonal": 18,
+        "removed_atom": 120,
+        "winding": {
+          "17": 1,
+          "23": -1
+        },
+        "crossed_surviving_atom_by_sign": {
+          "1": 51
+        },
+        "local_readings": {
+          "17": {
+            "radius": 4,
+            "relationships": 41,
+            "winding": 1
+          },
+          "23": {
+            "radius": 3,
+            "relationships": 34,
+            "winding": -1
+          }
+        }
+      }
+    ]
+  },
+  "flat_bulk": {
+    "growth_steps": 30,
+    "initial_winding": {
+      "6": -1,
+      "8": 1
+    },
+    "events": [
+      {
+        "diagonal": 8,
+        "removed_atom": 24,
+        "winding": {
+          "4": -1,
+          "7": 1
+        },
+        "crossed_surviving_atom_by_sign": {
+          "-1": 20,
+          "1": 25
+        },
+        "local_readings": {
+          "4": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": -1
+          },
+          "7": {
+            "radius": 3,
+            "relationships": 22,
+            "winding": 1
+          }
+        }
+      },
+      {
+        "diagonal": 11,
+        "removed_atom": 33,
+        "winding": {
+          "4": -1,
+          "7": 1
+        },
+        "crossed_surviving_atom_by_sign": {},
+        "local_readings": {
+          "4": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": -1
+          },
+          "7": {
+            "radius": 3,
+            "relationships": 22,
+            "winding": 1
+          }
+        }
+      },
+      {
+        "diagonal": 12,
+        "removed_atom": 36,
+        "winding": {
+          "4": -1,
+          "9": 1
+        },
+        "crossed_surviving_atom_by_sign": {
+          "1": 29
+        },
+        "local_readings": {
+          "4": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": -1
+          },
+          "9": {
+            "radius": 3,
+            "relationships": 21,
+            "winding": 1
+          }
+        }
+      },
+      {
+        "diagonal": 10,
+        "removed_atom": 94,
+        "winding": {
+          "4": -1,
+          "6": 1
+        },
+        "crossed_surviving_atom_by_sign": {
+          "1": 27
+        },
+        "local_readings": {
+          "4": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": -1
+          },
+          "6": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": 1
+          }
+        }
+      },
+      {
+        "diagonal": 15,
+        "removed_atom": 45,
+        "winding": {
+          "4": -1,
+          "6": 1
+        },
+        "crossed_surviving_atom_by_sign": {},
+        "local_readings": {
+          "4": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": -1
+          },
+          "6": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": 1
+          }
+        }
+      },
+      {
+        "diagonal": 13,
+        "removed_atom": 95,
+        "winding": {
+          "4": -1,
+          "6": 1
+        },
+        "crossed_surviving_atom_by_sign": {},
+        "local_readings": {
+          "4": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": -1
+          },
+          "6": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": 1
+          }
+        }
+      },
+      {
+        "diagonal": 12,
+        "removed_atom": 99,
+        "winding": {
+          "4": -1,
+          "6": 1
+        },
+        "crossed_surviving_atom_by_sign": {},
+        "local_readings": {
+          "4": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": -1
+          },
+          "6": {
+            "radius": 3,
+            "relationships": 25,
+            "winding": 1
+          }
+        }
+      },
+      {
+        "diagonal": 8,
+        "removed_atom": 97,
+        "winding": {
+          "7": -1,
+          "9": 1
+        },
+        "crossed_surviving_atom_by_sign": {
+          "-1": 21,
+          "1": 27
+        },
+        "local_readings": {
+          "7": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": -1
+          },
+          "9": {
+            "radius": 2,
+            "relationships": 19,
+            "winding": 1
+          }
+        }
+      }
+    ]
+  },
+  "period_seven": {
+    "growth_steps": 77,
+    "continuation": [
+      0,
+      0,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "fixed_winding": {
+      "4": 1,
+      "6": -1
+    },
+    "events": [
+      {
+        "diagonal": 74,
+        "removed_atom": 74,
+        "winding": {
+          "7": 1,
+          "28": -1
+        },
+        "crossed_surviving_atom_by_sign": {
+          "-1": 84
+        },
+        "local_readings": {
+          "7": {
+            "radius": 3,
+            "relationships": 36,
+            "winding": 1
+          },
+          "28": {
+            "radius": 3,
+            "relationships": 36,
+            "winding": -1
+          }
+        }
+      },
+      {
+        "diagonal": 53,
+        "removed_atom": 234,
+        "winding": {
+          "14": 1,
+          "28": -1
+        },
+        "crossed_surviving_atom_by_sign": {
+          "1": 42
+        },
+        "local_readings": {
+          "14": {
+            "radius": 3,
+            "relationships": 36,
+            "winding": 1
+          },
+          "28": {
+            "radius": 3,
+            "relationships": 36,
+            "winding": -1
+          }
+        }
+      }
+    ]
+  }
+}
