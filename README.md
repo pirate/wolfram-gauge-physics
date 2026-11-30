@@ -448,6 +448,14 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   [Patch interactions](tools/rewrite_patch_composition.py) ·
   [Curvature dynamics](tools/rewrite_face_curvature.py).
 
+- **Which internal choices can a loop measurement reveal?** On the
+  six-relationship torus, the expected number of faces with nonzero
+  loop rotation over successive rewrite proposals distinguishes every
+  marked state up to a global reflection. Those hidden choices also
+  affect time scales. Averaging the rates over states with the same
+  geometry underestimates the holonomy count’s relaxation time by 24%.
+  [Face holonomy and relaxation](tools/rewrite_curvature_response.py).
+
 - **How far must a loop reach to see a local change?** Two rewrites on
   three relationships can change the rotation measured around a loop while
   every loop within a chosen radius gives the same reading as before.

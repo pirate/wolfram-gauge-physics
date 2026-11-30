@@ -173,11 +173,12 @@ def canonical_order(state):
     return min(pointed_orders(state))
 
 
-def finite_time(witness):
+def flip_component(initial):
     # Uniform raw atom proposals include blocked proposals as self-steps. A
-    # rate-nine Poisson clock then gives exactly unit rate per eligible flip.
-    starts = [canonical_order(r['state']) for r in witness]
-    states, indices = [starts[0]], {starts[0]:0}
+    # Poisson clock at the atom count then gives exactly unit rate per eligible flip.
+    root = canonical_order(initial)
+    attempts = len({atom for row in root for atom in row})
+    states, indices = [root], {root:0}
     transitions, square, weights = [], [], []
     for s in states:
         choices = []
@@ -187,12 +188,22 @@ def finite_time(witness):
                 indices[t] = len(states)
                 states.append(t)
             choices.append(indices[t])
-        choices.extend([indices[s]]*(9-len(choices)))
+        assert len(choices) <= attempts
+        choices.extend([indices[s]]*(attempts-len(choices)))
         transitions.append(Counter(choices))
         square.append(sum(x*x for x in faces(s)[1]))
         # Rootings giving the canonical word count ordered-port automorphisms:
         # fixing a root already fixes every row and every atom by connectivity.
         weights.append(Fraction(1,pointed_orders(s).count(s)))
+    for i,choices in enumerate(transitions):
+        for j,n in choices.items():
+            assert weights[i]*n == weights[j]*transitions[j][i]
+    return states, indices, transitions, square, weights
+
+
+def finite_time(witness):
+    starts = [canonical_order(r['state']) for r in witness]
+    states, indices, transitions, square, weights = flip_component(starts[0])
     a,b = (indices[s] for s in starts)
     # Exclude idle proposals when certifying the distance between preparations.
     parents, pending = {a: None}, deque([a])
@@ -211,9 +222,6 @@ def finite_time(witness):
         event = next(e for e in flips(states[i]) if canonical_order(e['target']) == states[j])
         steps.append({'source':states[i], 'removed_atom':event['removed_atom'],
                       'kind':event['kind'], 'target':states[j]})
-    for i,choices in enumerate(transitions):
-        for j,n in choices.items():
-            assert weights[i]*n == weights[j]*transitions[j][i]
     equilibrium = sum(w*q for w,q in zip(weights,square))/sum(weights)
     # A circulation of the port numbering in one row preserves every loop
     # rotation: the edge offsets change by endpoint frame differences. Retain
