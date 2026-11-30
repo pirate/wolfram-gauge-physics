@@ -1,0 +1,29 @@
+tools/rewrite_vortex_first_contact.py
+  s_33c6c7a35bd0ca::t_8da56a763a93c0 28-32,49,229,232,235-238,243-244
+data/rewrite-vortex-first-contact.json
+  s_33c6c7a35bd0ca::t_23309a0b3a90ec 2119-2120
+tools/rewrite_vortex_winding_constraints.py
+  s_33c6c7a35bd0ca::t_23309a0b3a90ec 241-258,262-295
+  s_33c6c7a35bd0ca::t_ab3e09e5bd300d 42-53,86-87,90,296-342,362-363
+README.md
+  s_33c6c7a35bd0ca::t_c2717fb1149b09 466-468
+data/rewrite-vortex-winding-constraints.json
+  s_33c6c7a35bd0ca::t_2e141d9498f334 35-47,58,63,76,81
+  s_33c6c7a35bd0ca::t_745b45eccff3a0 49-57,59-62,64-75,77-80,82-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dc67e9a16676dc25cdb6e40dd7a112ffb166be87",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
