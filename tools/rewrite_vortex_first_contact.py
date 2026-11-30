@@ -25,7 +25,8 @@ entry of the word retains its holonomy, so its winding stays fixed. The
 four corners have dual diameter at most two on either side. Thus a pair
 created out of zero winding, or completely erased in one flip, has dual
 separation at most four on the side on which it exists. This is an upper
-bound. It does not require all annihilations to pass through contact.
+bound. A single forward flip from a grown zero-winding ribbon below creates
+a pair three steps apart, so the maximum is at least three.
 
 uv run --with numpy --with scipy --with sympy --with networkx python tools/rewrite_vortex_first_contact.py
 """
@@ -214,6 +215,27 @@ def one_patch_variants(history, catalogue, bank):
             yield step, rule, state
 
 
+def separated_birth(catalogue, bank):
+    # Search found this preparation after growth alone. Replay site and RHS
+    # choices on the seed so the separation is measured on a physical history.
+    seed, n = 1087010536, 64
+    rng = Random(seed)
+    history = [(rng.randrange(size), rng.choice(bank)) for size in range(2,n,2)]
+    state = prepare(history,catalogue)
+    before, _, _ = vortices(state)
+    assert not any(before)
+    event, = flips(state, atom=90)
+    after, _, adj = vortices(event['target'])
+    assert sorted(x for x in after if x) == [-1,1]
+    separation = distance(adj, after.index(1), after.index(-1))
+    assert separation == 3
+    inverse, = flips(event['target'], atom=event['fresh_atom'])
+    assert not any(vortices(inverse['target'])[0]) and ordering(inverse['target'])[0] == ordering(state)[0]
+    return {'relationships': n, 'growth_seed': seed, 'growth': history,
+            'removed_atom': event['removed_atom'], 'kind': event['kind'],
+            'inverse_removed_atom': event['fresh_atom'], 'separation_at_birth': separation}
+
+
 def run():
     catalogue = json.loads(Path('data/rewrite-growth-classification.json').read_text())['connected_rules']
     bank = [i for i,r in enumerate(catalogue) if r['boundary_transparent']]
@@ -236,7 +258,7 @@ def run():
     step = next(x['flip'] for x in record['distance_changes'] if x['after_sign_readout'] == 2)
     for atom in record['removed_atoms'][:step]:
         initial = next(flips(initial, atom=atom))['target']
-    return {'growth_preparations': examples,
+    return {'growth_preparations': examples, 'separated_pair_birth': separated_birth(catalogue, bank),
             'published_motion_history': {'after_flip': step, **explore(initial)}}
 
 

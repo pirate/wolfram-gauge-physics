@@ -49,7 +49,7 @@ def growth(n, seed, rules):
     return state
 
 
-def face_pairs(state, winding):
+def pair_candidates(state, winding):
     paths, twin, owner, h = face_transport(state)
     dual = nx.Graph()
     dual.add_nodes_from(range(len(paths)))
@@ -83,7 +83,12 @@ def face_pairs(state, winding):
     allowed = [pair for block in blocks for pair in combinations(block, 2)]
     assert tuple(sorted(signs)) in allowed
     matched = [(a, b) for a, b in allowed if sorted((len(paths[a]), len(paths[b]))) == perimeters]
-    size = len(paths)
+    return dual, signs, allowed, matched
+
+
+def face_pairs(state, winding):
+    dual, signs, allowed, matched = pair_candidates(state, winding)
+    size = len(dual)
     # For contact alone, no all-pairs shortest-path matrix is necessary.
     pairs = {'all_faces': (dual.number_of_edges(), size*(size-1)//2),
              'eligible_faces': (sum(dual.has_edge(*p) for p in allowed), len(allowed)),
@@ -132,6 +137,7 @@ def held_out(n, rules, sample=64):
     # of which eligible perimeter-matched pair is chosen within the class.
     # Fixed informative sample size prevents the outcome deciding when to stop.
     seen, actual, expected = 0, 0, []
+    retained_seeds = []
     base = 196100000+n*100000
     while len(expected) < sample:
         seed = base+seen
@@ -145,6 +151,7 @@ def held_out(n, rules, sample=64):
         if 0 < adjacent < total:
             actual += int(d == 1)
             expected.append(adjacent/total)
+            retained_seeds.append(seed)
     # Conditional on these geometries the passive-pair null gives independent
     # Bernoulli readings with different probabilities (Poisson-binomial law).
     law = [1.]
@@ -155,7 +162,8 @@ def held_out(n, rules, sample=64):
             nxt[k+1] += mass*prob
         law = nxt
     return {'first_seed': base, 'growths': seen, 'graphs_allowing_both_distances': sample,
-            'contacts': actual, 'expected_contacts_for_passive_pairs': sum(expected),
+            'contacts': actual, 'retained_growth_seeds': retained_seeds,
+            'expected_contacts_for_passive_pairs': sum(expected),
             'upper_tail_probability_under_passive_pair_reference': sum(law[actual:])}
 
 

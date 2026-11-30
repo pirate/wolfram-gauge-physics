@@ -1,0 +1,1728 @@
+{
+  "four_edge_cut": {
+    "relationships": 24,
+    "growth_seed": 929223404,
+    "proposal_seed": 929323395,
+    "atom_proposals": 144,
+    "region_faces": [
+      0,
+      1
+    ],
+    "complement_faces": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "boundary_vertices": [
+      1,
+      2,
+      3,
+      9
+    ],
+    "boundary_phases": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "region_winding": 1
+  },
+  "contact": [
+    {
+      "relationships": 64,
+      "graphs": 64,
+      "observed_contacts": 49,
+      "graphs_allowing_both_distances_after_linear_constraints": 33,
+      "linear_constraints": {
+        "expected_contacts": 43.5,
+        "mean_observed_minus_reference": 0.0859375,
+        "paired_standard_error": 0.04407588183477203
+      },
+      "graphs_without_retained_assignments": 0,
+      "joint_holonomy_permutation": {
+        "expected_contacts": 52.103176475697936,
+        "mean_observed_minus_reference": -0.048487132432780265,
+        "paired_standard_error": 0.03928347578508324,
+        "sampling_standard_error_of_expected_contacts": 0.0463201199897903
+      },
+      "observations": [
+        {
+          "growth_seed": 202500152,
+          "in_contact": true,
+          "winding_span_dimension": 3,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202500155,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202500167,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "53935951/159747528",
+            "active_sites_enumerated": 11
+          }
+        },
+        {
+          "growth_seed": 202500206,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202500251,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202500282,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202500335,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202500366,
+          "in_contact": false,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 0,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "0"
+          }
+        },
+        {
+          "growth_seed": 202500413,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 39936,
+            "retained_assignments": 1042,
+            "contacts_in_retained_assignments": 816
+          }
+        },
+        {
+          "growth_seed": 202500454,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 13312,
+            "retained_assignments": 1055,
+            "contacts_in_retained_assignments": 1012
+          }
+        },
+        {
+          "growth_seed": 202500476,
+          "in_contact": true,
+          "winding_span_dimension": 4,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "10253749/10626604",
+            "active_sites_enumerated": 10
+          }
+        },
+        {
+          "growth_seed": 202500516,
+          "in_contact": true,
+          "winding_span_dimension": 3,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202500608,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202500698,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202500815,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "8442638/9047819",
+            "active_sites_enumerated": 11
+          }
+        },
+        {
+          "growth_seed": 202500928,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 26624,
+            "retained_assignments": 1040,
+            "contacts_in_retained_assignments": 971
+          }
+        },
+        {
+          "growth_seed": 202501069,
+          "in_contact": false,
+          "winding_span_dimension": 6,
+          "matched_pairs": 10,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 3,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1536413/1684974",
+            "active_sites_enumerated": 9
+          }
+        },
+        {
+          "growth_seed": 202501073,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202501078,
+          "in_contact": true,
+          "winding_span_dimension": 4,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202501130,
+          "in_contact": false,
+          "winding_span_dimension": 5,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "428399/594298",
+            "active_sites_enumerated": 10
+          }
+        },
+        {
+          "growth_seed": 202501156,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202501254,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 4,
+          "adjacent_matched_pairs": 2,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 2,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202501255,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202501359,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 40960,
+            "retained_assignments": 1027,
+            "contacts_in_retained_assignments": 685
+          }
+        },
+        {
+          "growth_seed": 202501454,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 40960,
+            "retained_assignments": 1033,
+            "contacts_in_retained_assignments": 950
+          }
+        },
+        {
+          "growth_seed": 202501478,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "84050914/109737293",
+            "active_sites_enumerated": 12
+          }
+        },
+        {
+          "growth_seed": 202501569,
+          "in_contact": true,
+          "winding_span_dimension": 11,
+          "matched_pairs": 4,
+          "adjacent_matched_pairs": 3,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 2,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202501608,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202501719,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 93184,
+            "retained_assignments": 1031,
+            "contacts_in_retained_assignments": 779
+          }
+        },
+        {
+          "growth_seed": 202501784,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202501834,
+          "in_contact": false,
+          "winding_span_dimension": 6,
+          "matched_pairs": 4,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "9495343/19689463",
+            "active_sites_enumerated": 11
+          }
+        },
+        {
+          "growth_seed": 202501907,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 22528,
+            "retained_assignments": 1046,
+            "contacts_in_retained_assignments": 985
+          }
+        },
+        {
+          "growth_seed": 202502003,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202502077,
+          "in_contact": false,
+          "winding_span_dimension": 4,
+          "matched_pairs": 6,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 0,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "0"
+          }
+        },
+        {
+          "growth_seed": 202502110,
+          "in_contact": false,
+          "winding_span_dimension": 4,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 0,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "0"
+          }
+        },
+        {
+          "growth_seed": 202502184,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202502185,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1781296/2104197",
+            "active_sites_enumerated": 10
+          }
+        },
+        {
+          "growth_seed": 202502317,
+          "in_contact": true,
+          "winding_span_dimension": 13,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 40960,
+            "retained_assignments": 1025,
+            "contacts_in_retained_assignments": 960
+          }
+        },
+        {
+          "growth_seed": 202502510,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202502624,
+          "in_contact": false,
+          "winding_span_dimension": 3,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 0,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "0"
+          }
+        },
+        {
+          "growth_seed": 202502627,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "76311/78044",
+            "active_sites_enumerated": 9
+          }
+        },
+        {
+          "growth_seed": 202502735,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 13312,
+            "retained_assignments": 1057,
+            "contacts_in_retained_assignments": 341
+          }
+        },
+        {
+          "growth_seed": 202502777,
+          "in_contact": true,
+          "winding_span_dimension": 4,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202502843,
+          "in_contact": true,
+          "winding_span_dimension": 4,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202502875,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202502911,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 18432,
+            "retained_assignments": 1066,
+            "contacts_in_retained_assignments": 1066
+          }
+        },
+        {
+          "growth_seed": 202502972,
+          "in_contact": false,
+          "winding_span_dimension": 7,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 28672,
+            "retained_assignments": 1051,
+            "contacts_in_retained_assignments": 799
+          }
+        },
+        {
+          "growth_seed": 202502973,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "112607843/144080739",
+            "active_sites_enumerated": 12
+          }
+        },
+        {
+          "growth_seed": 202503022,
+          "in_contact": false,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "0",
+            "active_sites_enumerated": 9
+          }
+        },
+        {
+          "growth_seed": 202503088,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 39936,
+            "retained_assignments": 1038,
+            "contacts_in_retained_assignments": 1024
+          }
+        },
+        {
+          "growth_seed": 202503104,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202503134,
+          "in_contact": false,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 63488,
+            "retained_assignments": 1027,
+            "contacts_in_retained_assignments": 598
+          }
+        },
+        {
+          "growth_seed": 202503136,
+          "in_contact": false,
+          "winding_span_dimension": 11,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 2,
+          "linearly_admissible_pairs": 3,
+          "adjacent_linearly_admissible_pairs": 2,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 128000,
+            "retained_assignments": 1024,
+            "contacts_in_retained_assignments": 926
+          }
+        },
+        {
+          "growth_seed": 202503184,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202503202,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "506978/598301",
+            "active_sites_enumerated": 10
+          }
+        },
+        {
+          "growth_seed": 202503225,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 202503238,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "292014901/322848002",
+            "active_sites_enumerated": 11
+          }
+        },
+        {
+          "growth_seed": 202503299,
+          "in_contact": false,
+          "winding_span_dimension": 12,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 604,
+            "contacts_in_retained_assignments": 463
+          }
+        },
+        {
+          "growth_seed": 202503383,
+          "in_contact": false,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "380686973/441303372",
+            "active_sites_enumerated": 12
+          }
+        },
+        {
+          "growth_seed": 202503424,
+          "in_contact": false,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 27648,
+            "retained_assignments": 1034,
+            "contacts_in_retained_assignments": 168
+          }
+        },
+        {
+          "growth_seed": 202503432,
+          "in_contact": false,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "11286278/18964661",
+            "active_sites_enumerated": 12
+          }
+        },
+        {
+          "growth_seed": 202503440,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 33792,
+            "retained_assignments": 1027,
+            "contacts_in_retained_assignments": 1021
+          }
+        },
+        {
+          "growth_seed": 202503461,
+          "in_contact": true,
+          "winding_span_dimension": 12,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 224256,
+            "retained_assignments": 1027,
+            "contacts_in_retained_assignments": 817
+          }
+        },
+        {
+          "growth_seed": 202503645,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        }
+      ]
+    },
+    {
+      "relationships": 128,
+      "graphs": 64,
+      "observed_contacts": 53,
+      "graphs_allowing_both_distances_after_linear_constraints": 31,
+      "linear_constraints": {
+        "expected_contacts": 44.0,
+        "mean_observed_minus_reference": 0.140625,
+        "paired_standard_error": 0.039146459593701964
+      },
+      "graphs_without_retained_assignments": 0,
+      "joint_holonomy_permutation": {
+        "expected_contacts": 53.90994319098769,
+        "mean_observed_minus_reference": -0.014217862359182704,
+        "paired_standard_error": 0.03446902934827102,
+        "sampling_standard_error_of_expected_contacts": 0.08614659632324616
+      },
+      "observations": [
+        {
+          "growth_seed": 208900042,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208900064,
+          "in_contact": true,
+          "winding_span_dimension": 13,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208900098,
+          "in_contact": true,
+          "winding_span_dimension": 22,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 77,
+            "contacts_in_retained_assignments": 60
+          }
+        },
+        {
+          "growth_seed": 208900185,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 22528,
+            "retained_assignments": 1025,
+            "contacts_in_retained_assignments": 882
+          }
+        },
+        {
+          "growth_seed": 208900208,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208900270,
+          "in_contact": true,
+          "winding_span_dimension": 10,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208900326,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208900364,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208900370,
+          "in_contact": true,
+          "winding_span_dimension": 13,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 79872,
+            "retained_assignments": 1027,
+            "contacts_in_retained_assignments": 935
+          }
+        },
+        {
+          "growth_seed": 208900391,
+          "in_contact": true,
+          "winding_span_dimension": 17,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 462,
+            "contacts_in_retained_assignments": 462
+          }
+        },
+        {
+          "growth_seed": 208900437,
+          "in_contact": true,
+          "winding_span_dimension": 19,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 116736,
+            "retained_assignments": 1027,
+            "contacts_in_retained_assignments": 985
+          }
+        },
+        {
+          "growth_seed": 208900602,
+          "in_contact": true,
+          "winding_span_dimension": 12,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 3,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 938,
+            "contacts_in_retained_assignments": 447
+          }
+        },
+        {
+          "growth_seed": 208900686,
+          "in_contact": false,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 747,
+            "contacts_in_retained_assignments": 0
+          }
+        },
+        {
+          "growth_seed": 208900703,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208900708,
+          "in_contact": false,
+          "winding_span_dimension": 13,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 3,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 191488,
+            "retained_assignments": 1027,
+            "contacts_in_retained_assignments": 798
+          }
+        },
+        {
+          "growth_seed": 208900723,
+          "in_contact": true,
+          "winding_span_dimension": 11,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 29696,
+            "retained_assignments": 1059,
+            "contacts_in_retained_assignments": 958
+          }
+        },
+        {
+          "growth_seed": 208900859,
+          "in_contact": true,
+          "winding_span_dimension": 12,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 96256,
+            "retained_assignments": 1025,
+            "contacts_in_retained_assignments": 956
+          }
+        },
+        {
+          "growth_seed": 208900906,
+          "in_contact": true,
+          "winding_span_dimension": 10,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208900978,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208900989,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208901012,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 51200,
+            "retained_assignments": 1039,
+            "contacts_in_retained_assignments": 878
+          }
+        },
+        {
+          "growth_seed": 208901025,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208901077,
+          "in_contact": true,
+          "winding_span_dimension": 16,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 771,
+            "contacts_in_retained_assignments": 548
+          }
+        },
+        {
+          "growth_seed": 208901087,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 17408,
+            "retained_assignments": 1033,
+            "contacts_in_retained_assignments": 957
+          }
+        },
+        {
+          "growth_seed": 208901115,
+          "in_contact": true,
+          "winding_span_dimension": 11,
+          "matched_pairs": 4,
+          "adjacent_matched_pairs": 2,
+          "linearly_admissible_pairs": 4,
+          "adjacent_linearly_admissible_pairs": 2,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 47104,
+            "retained_assignments": 1032,
+            "contacts_in_retained_assignments": 900
+          }
+        },
+        {
+          "growth_seed": 208901189,
+          "in_contact": false,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 28672,
+            "retained_assignments": 1046,
+            "contacts_in_retained_assignments": 680
+          }
+        },
+        {
+          "growth_seed": 208901296,
+          "in_contact": true,
+          "winding_span_dimension": 5,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208901317,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208901325,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 2,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208901406,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208901440,
+          "in_contact": true,
+          "winding_span_dimension": 4,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208901697,
+          "in_contact": false,
+          "winding_span_dimension": 13,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 116736,
+            "retained_assignments": 1026,
+            "contacts_in_retained_assignments": 882
+          }
+        },
+        {
+          "growth_seed": 208901764,
+          "in_contact": true,
+          "winding_span_dimension": 11,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 35840,
+            "retained_assignments": 1056,
+            "contacts_in_retained_assignments": 1014
+          }
+        },
+        {
+          "growth_seed": 208901770,
+          "in_contact": false,
+          "winding_span_dimension": 16,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 263,
+            "contacts_in_retained_assignments": 156
+          }
+        },
+        {
+          "growth_seed": 208901890,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208901895,
+          "in_contact": true,
+          "winding_span_dimension": 22,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208902059,
+          "in_contact": true,
+          "winding_span_dimension": 16,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 806,
+            "contacts_in_retained_assignments": 681
+          }
+        },
+        {
+          "growth_seed": 208902085,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208902088,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208902133,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208902142,
+          "in_contact": true,
+          "winding_span_dimension": 8,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 2,
+          "linearly_admissible_pairs": 3,
+          "adjacent_linearly_admissible_pairs": 2,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 11264,
+            "retained_assignments": 1027,
+            "contacts_in_retained_assignments": 966
+          }
+        },
+        {
+          "growth_seed": 208902240,
+          "in_contact": true,
+          "winding_span_dimension": 6,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208902381,
+          "in_contact": true,
+          "winding_span_dimension": 14,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208902593,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 687,
+            "contacts_in_retained_assignments": 584
+          }
+        },
+        {
+          "growth_seed": 208902671,
+          "in_contact": true,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208902722,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208902739,
+          "in_contact": false,
+          "winding_span_dimension": 9,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 32768,
+            "retained_assignments": 1047,
+            "contacts_in_retained_assignments": 965
+          }
+        },
+        {
+          "growth_seed": 208902785,
+          "in_contact": true,
+          "winding_span_dimension": 15,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 243,
+            "contacts_in_retained_assignments": 204
+          }
+        },
+        {
+          "growth_seed": 208902813,
+          "in_contact": true,
+          "winding_span_dimension": 12,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 910,
+            "contacts_in_retained_assignments": 610
+          }
+        },
+        {
+          "growth_seed": 208902927,
+          "in_contact": false,
+          "winding_span_dimension": 12,
+          "matched_pairs": 6,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 6,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 45056,
+            "retained_assignments": 1024,
+            "contacts_in_retained_assignments": 914
+          }
+        },
+        {
+          "growth_seed": 208902955,
+          "in_contact": true,
+          "winding_span_dimension": 10,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 2,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 2,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208902991,
+          "in_contact": true,
+          "winding_span_dimension": 11,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 136192,
+            "retained_assignments": 1025,
+            "contacts_in_retained_assignments": 875
+          }
+        },
+        {
+          "growth_seed": 208903103,
+          "in_contact": true,
+          "winding_span_dimension": 17,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 448,
+            "contacts_in_retained_assignments": 258
+          }
+        },
+        {
+          "growth_seed": 208903114,
+          "in_contact": true,
+          "winding_span_dimension": 16,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 262144,
+            "retained_assignments": 274,
+            "contacts_in_retained_assignments": 261
+          }
+        },
+        {
+          "growth_seed": 208903196,
+          "in_contact": false,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 0,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "0"
+          }
+        },
+        {
+          "growth_seed": 208903265,
+          "in_contact": true,
+          "winding_span_dimension": 12,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208903406,
+          "in_contact": false,
+          "winding_span_dimension": 5,
+          "matched_pairs": 4,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 3,
+          "adjacent_linearly_admissible_pairs": 0,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "0"
+          }
+        },
+        {
+          "growth_seed": 208903407,
+          "in_contact": false,
+          "winding_span_dimension": 8,
+          "matched_pairs": 3,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 0,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "0"
+          }
+        },
+        {
+          "growth_seed": 208903433,
+          "in_contact": true,
+          "winding_span_dimension": 16,
+          "matched_pairs": 4,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 109568,
+            "retained_assignments": 1033,
+            "contacts_in_retained_assignments": 629
+          }
+        },
+        {
+          "growth_seed": 208903523,
+          "in_contact": true,
+          "winding_span_dimension": 13,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 86016,
+            "retained_assignments": 1033,
+            "contacts_in_retained_assignments": 1023
+          }
+        },
+        {
+          "growth_seed": 208903552,
+          "in_contact": true,
+          "winding_span_dimension": 11,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208903566,
+          "in_contact": true,
+          "winding_span_dimension": 7,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "1"
+          }
+        },
+        {
+          "growth_seed": 208903646,
+          "in_contact": true,
+          "winding_span_dimension": 12,
+          "matched_pairs": 2,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 2,
+          "adjacent_linearly_admissible_pairs": 1,
+          "joint_holonomy_permutation": {
+            "sampled_assignments": 30720,
+            "retained_assignments": 1028,
+            "contacts_in_retained_assignments": 978
+          }
+        },
+        {
+          "growth_seed": 208903651,
+          "in_contact": false,
+          "winding_span_dimension": 11,
+          "matched_pairs": 4,
+          "adjacent_matched_pairs": 1,
+          "linearly_admissible_pairs": 1,
+          "adjacent_linearly_admissible_pairs": 0,
+          "joint_holonomy_permutation": {
+            "exact_contact_probability": "0"
+          }
+        }
+      ]
+    }
+  ]
+}

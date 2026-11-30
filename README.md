@@ -461,7 +461,9 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
 
 - **Can the rewrites produce vortices?** The three face rotations meeting
   at a vertex determine a cyclic phase there. Its winding around the
-  boundary of any region gives the total vortex winding inside. On a
+  boundary of any region gives the total vortex winding inside. A cut
+  of three edges or fewer forces each side to be neutral if both contain
+  multiple faces. Four edges can already separate net winding. On a
   grown graph a flip can create a $+1,-1$ pair on neighboring faces.
   In one 20-relationship history both signs remain trackable as every
   original atom and relationship is replaced. Each time a sign moves,
@@ -474,23 +476,23 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
 
 - **What brings two vortices back together?** A flip can shorten the
   distance between the signs by changing which faces touch, even when
-  neither sign moves. A flip can also erase both signs while they are
-  still two edges apart. Even on the same ribbon with the same initial
+  neither sign moves. A single flip can create or erase an isolated pair
+  three edges apart. Even on the same ribbon with the same initial
   winding, changing which ports are marked changes the probability of
   contact. Predicting an encounter requires more than the pair's
-  separation. Among graphs that allow either outcome, the signs touch
-  more often than a passive pair with the same face perimeters and
-  enough connecting paths to carry the winding.
-  [First contact](tools/rewrite_vortex_first_contact.py) ·
-  [Available face pairs](tools/rewrite_vortex_contact.py).
+  separation. [First contact](tools/rewrite_vortex_first_contact.py).
 
 - **Which winding correlations can geometry explain?** Shuffling the
   observed face rotations gives an exact reference on each ribbon. Its
   signed winding correlations vanish beyond two face-to-face steps.
-  Keeping the rotations visible to each face also accounts for most of
-  the excess squared winding in the larger runs. This gives a way to
-  look for collective behavior after accounting for what each face can
-  measure locally. [Winding correlations](tools/rewrite_vortex_correlations.py).
+  Boundary order rules out some locations for an isolated pair. Among
+  the rest, many more rotation assignments can put the signs on certain
+  pairs of faces. Accounting for that difference explains the observed
+  excess of contact in the two sizes studied. Contact alone therefore
+  gives little evidence of attraction here.
+  [Available face pairs](tools/rewrite_vortex_contact.py) ·
+  [Winding correlations](tools/rewrite_vortex_correlations.py) ·
+  [Winding constraints](tools/rewrite_vortex_winding_constraints.py).
 
 - **How far must a loop reach to see a local change?** Two rewrites on
   three relationships can change the rotation measured around a loop while
