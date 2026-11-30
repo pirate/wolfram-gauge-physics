@@ -1,0 +1,24 @@
+README.md
+  s_33c6c7a35bd0ca::t_46e19e991bec93 475-482
+tools/rewrite_vortex_first_contact.py
+  s_33c6c7a35bd0ca::t_db76cf5492e1ee 40,44,51,97,106,110-119,129-130,150-151,155-170,236
+  s_33c6c7a35bd0ca::t_80d88b7b921eb4 1-39,41-43,45-50,52-96,98-105,107-109,120-128,131-149,152-154,171-235,237-246
+data/rewrite-vortex-first-contact.json
+  s_33c6c7a35bd0ca::t_3059b75fa75b21 1-2050
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "94081b003426c04fd3c6b32c96afae37fc7977af",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
