@@ -1,0 +1,28 @@
+README.md
+  s_33c6c7a35bd0ca::t_f213b35ef10af6 445-447
+  s_33c6c7a35bd0ca::t_baa118050d909a 448-449
+data/rewrite-face-curvature.json
+  s_33c6c7a35bd0ca::t_f4cd56095673ad 1-11,14-22,24-27,29-37,40-49,52-53,56-57,61-64,67-75,77-80,82-89,91-95,98-102,105-107,110-111,114-628
+  s_33c6c7a35bd0ca::t_f5e9ce247daaae 12-13,23,28,38-39,50-51,54-55,58-60,65-66,76,81,90,96-97,103-104,108-109,112-113
+tools/rewrite_face_curvature.py
+  s_33c6c7a35bd0ca::t_baa118050d909a 28-36,218-236,259-262
+  s_33c6c7a35bd0ca::t_443782e5a02025 39,42,150-196,214-217,237-256,258,263-266,278-279,281-301,304-305,307-308
+  s_33c6c7a35bd0ca::t_450054c544e553 197-213,257
+  s_33c6c7a35bd0ca::t_ad057c17b28089 1-27,37-38,40-41,43-149,267-277,280,302-303,306,309-312
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "69e4e58fd58ae04260e86d189285cb3691d166c9",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
