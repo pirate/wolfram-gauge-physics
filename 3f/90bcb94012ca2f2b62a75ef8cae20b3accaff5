@@ -1,0 +1,26 @@
+tools/rewrite_completed_transport.py
+  s_33c6c7a35bd0ca::t_f130e13c15d569 58-60
+  s_33c6c7a35bd0ca::t_81759453c972a6 23,26-27,29-32
+README.md
+  s_33c6c7a35bd0ca::t_89a1bd27098261 467-470
+data/rewrite-vortex-survival.json
+  s_33c6c7a35bd0ca::t_5de78ec65704bd 1-157
+tools/rewrite_vortex_survival.py
+  s_33c6c7a35bd0ca::t_59f216f53533b3 1-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3f90bcb94012ca2f2b62a75ef8cae20b3accaff5",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
