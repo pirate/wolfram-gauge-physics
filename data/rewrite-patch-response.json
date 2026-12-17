@@ -1,0 +1,165 @@
+{
+  "balanced_cuts": [
+    {
+      "crossing_edges": 9,
+      "flatness_rank": 1,
+      "cuts": 1
+    },
+    {
+      "crossing_edges": 5,
+      "flatness_rank": 4,
+      "cuts": 9
+    }
+  ],
+  "no_contact": {
+    "levels": [
+      {
+        "proposals": 1,
+        "ordered_survival_rank": 2,
+        "rank_through_depth_both_roles_all_neighbors": 3,
+        "reference_counts_by_distinct_pairs": {
+          "4": 49
+        },
+        "rule_101_distinct_means": 3
+      },
+      {
+        "proposals": 2,
+        "ordered_survival_rank": 3,
+        "rank_through_depth_both_roles_all_neighbors": 5,
+        "reference_counts_by_distinct_pairs": {
+          "13": 49
+        },
+        "rule_101_distinct_means": 10
+      },
+      {
+        "proposals": 3,
+        "ordered_survival_rank": 5,
+        "rank_through_depth_both_roles_all_neighbors": 9,
+        "reference_counts_by_distinct_pairs": {
+          "37": 49
+        },
+        "rule_101_distinct_means": 29
+      },
+      {
+        "proposals": 4,
+        "ordered_survival_rank": 7,
+        "rank_through_depth_both_roles_all_neighbors": 13,
+        "reference_counts_by_distinct_pairs": {
+          "49": 49
+        },
+        "rule_101_distinct_means": 49
+      },
+      {
+        "proposals": 5,
+        "ordered_survival_rank": 9,
+        "rank_through_depth_both_roles_all_neighbors": 19,
+        "reference_counts_by_distinct_pairs": {
+          "49": 49
+        },
+        "rule_101_distinct_means": 49
+      },
+      {
+        "proposals": 6,
+        "ordered_survival_rank": 12,
+        "rank_through_depth_both_roles_all_neighbors": 25,
+        "reference_counts_by_distinct_pairs": {
+          "49": 49
+        },
+        "rule_101_distinct_means": 49
+      },
+      {
+        "proposals": 7,
+        "ordered_survival_rank": 15,
+        "rank_through_depth_both_roles_all_neighbors": 35,
+        "reference_counts_by_distinct_pairs": {
+          "49": 49
+        },
+        "rule_101_distinct_means": 49
+      },
+      {
+        "proposals": 8,
+        "ordered_survival_rank": 19,
+        "rank_through_depth_both_roles_all_neighbors": 45,
+        "reference_counts_by_distinct_pairs": {
+          "49": 49
+        },
+        "rule_101_distinct_means": 49
+      },
+      {
+        "proposals": 9,
+        "ordered_survival_rank": 24,
+        "rank_through_depth_both_roles_all_neighbors": 49,
+        "reference_counts_by_distinct_pairs": {
+          "49": 49
+        },
+        "rule_101_distinct_means": 49
+      }
+    ],
+    "four_proposals": {
+      "references_separating_all_by_mean": [
+        0,
+        1,
+        6,
+        15,
+        75,
+        77,
+        81,
+        95,
+        101,
+        137
+      ],
+      "rule_101_denominator": 13122,
+      "rule_101_numerators": {
+        "0": 3132,
+        "1": 3131,
+        "2": 3283,
+        "3": 3991,
+        "4": 3821,
+        "5": 4019,
+        "6": 3150,
+        "9": 3860,
+        "10": 3320,
+        "11": 3171,
+        "12": 3336,
+        "14": 3190,
+        "15": 3138,
+        "17": 3807,
+        "18": 3799,
+        "19": 3997,
+        "20": 3827,
+        "23": 3902,
+        "72": 4015,
+        "73": 3987,
+        "74": 4057,
+        "75": 4334,
+        "76": 4279,
+        "77": 4335,
+        "78": 4044,
+        "81": 4326,
+        "82": 4043,
+        "83": 3995,
+        "84": 4065,
+        "86": 4035,
+        "87": 3872,
+        "89": 4112,
+        "90": 4070,
+        "91": 4165,
+        "92": 4156,
+        "95": 4314,
+        "96": 3801,
+        "97": 3798,
+        "98": 3847,
+        "100": 3996,
+        "101": 3270,
+        "120": 3844,
+        "122": 4063,
+        "124": 4029,
+        "125": 4066,
+        "132": 4032,
+        "137": 4268,
+        "141": 3866,
+        "149": 3542
+      }
+    }
+  }
+}
