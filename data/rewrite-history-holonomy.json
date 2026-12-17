@@ -1,0 +1,120 @@
+{
+  "orderings": 46656,
+  "GF": {
+    "classes": 3480,
+    "ambiguous_flatness": 1092,
+    "ambiguous_genus": 2790,
+    "ambiguous_holonomy_up_to_common_sign": 3288
+  },
+  "through_2_flips": {
+    "classes": 19212,
+    "ambiguous_flatness": 144,
+    "ambiguous_genus": 792,
+    "ambiguous_holonomy_up_to_common_sign": 2952
+  },
+  "through_3_flips": {
+    "classes": 23037,
+    "ambiguous_flatness": 0,
+    "ambiguous_genus": 0,
+    "ambiguous_holonomy_up_to_common_sign": 243
+  },
+  "with_third_site_at_second_flip": {
+    "classes": 23322,
+    "ambiguous_flatness": 0,
+    "ambiguous_genus": 0,
+    "ambiguous_holonomy_up_to_common_sign": 0
+  },
+  "all_depths": {
+    "states": [
+      [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          8,
+          6,
+          7
+        ],
+        [
+          6,
+          3,
+          0
+        ],
+        [
+          1,
+          7,
+          4
+        ],
+        [
+          5,
+          2,
+          8
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          6,
+          8,
+          7
+        ],
+        [
+          3,
+          6,
+          0
+        ],
+        [
+          1,
+          7,
+          4
+        ],
+        [
+          8,
+          2,
+          5
+        ]
+      ]
+    ],
+    "holonomies_up_to_common_sign": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        0
+      ]
+    ],
+    "initial_pair_and_third_site": [
+      [
+        1,
+        5
+      ],
+      0
+    ],
+    "two_flip_words": [
+      1,
+      0
+    ]
+  }
+}

@@ -444,7 +444,7 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   bit about its first two local events. Across repeated histories with
   random growth from the 49 boundary-transparent rules, joint reports
   recover which sites shared atoms and how many links were blocked.
-  Changing parent marks and counting simultaneous flips also reveals
+  Counts of simultaneous flips under changes of parent marks reveal
   the individual port pairings. For two selected sites the first joint
   effect on those counts gives their distance and the number of shortest
   paths between them. [Local histories](tools/rewrite_local_histories.py) ·
@@ -481,11 +481,18 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
 
 - **When can a distant choice affect a local reading?** Even as the
   graph grows and rewires, the atoms selected for flips must first
-  connect the two sites in the original graph. On a family of grown paths
-  the first possible change in contact probability occurs at exactly
-  the initial distance. Moving the receiver's parent mark makes the
-  same choice invisible to that reading forever.
+  connect the two sites in the original graph. With growth paused on
+  a family of paths, the first change in contact probability occurs
+  after exactly as many proposals as the initial distance. Moving the
+  receiver's parent mark hides that choice from this reading forever.
   [Local contact](tools/rewrite_contact_distance.py).
+
+- **Can local histories reveal a rotation around a loop?** On $K_{3,3}$,
+  short records from pairs of sites determine whether every loop has
+  zero rotation. Even arbitrarily long chains of flips can leave the
+  rotation on a particular loop ambiguous. Learning which third site
+  the second flip touched resolves all loop rotations up to a single
+  global reversal. [History and holonomy](tools/rewrite_history_holonomy.py).
 
 - **Which internal choices can a loop measurement reveal?** On the
   six-relationship torus, the expected number of faces with nonzero
