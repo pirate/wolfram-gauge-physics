@@ -440,6 +440,14 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   [Geometry probes](docs/phenomenon-detection.md) ·
   [Face growth law](tools/rewrite_face_perimeter_growth.py).
 
+- **Can rewrite histories reveal the geometry?** In the paired model,
+  changing parent marks and counting triples of flips that can occur
+  together recovers which ports shared each atom before growth. Even
+  initially blocked connections are visible. For two chosen sites the
+  first joint effect on the counts gives both their original distance
+  and the number of shortest paths between them.
+  [Recovering geometry](tools/rewrite_matching_distance.py).
+
 - **Exact descriptions of specified finite gauge states.** Small-patch
   results show when local measurements lose information needed to
   predict an interaction, and how relative alignment restores it. This

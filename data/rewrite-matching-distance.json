@@ -1,0 +1,361 @@
+{
+  "seed": {
+    "paired_ports": [
+      5,
+      3,
+      4,
+      1,
+      2,
+      0
+    ],
+    "triple_readings": 24,
+    "responses": [
+      {
+        "distance": 1,
+        "shortest_paths": 3,
+        "site_pairs": 1
+      }
+    ],
+    "triple_counts": [
+      {
+        "switches": [],
+        "count": 816
+      },
+      {
+        "switches": [
+          0
+        ],
+        "count": 829
+      },
+      {
+        "switches": [
+          1
+        ],
+        "count": 830
+      },
+      {
+        "switches": [
+          2
+        ],
+        "count": 830
+      },
+      {
+        "switches": [
+          3
+        ],
+        "count": 829
+      },
+      {
+        "switches": [
+          4
+        ],
+        "count": 830
+      },
+      {
+        "switches": [
+          5
+        ],
+        "count": 830
+      },
+      {
+        "switches": [
+          0,
+          1
+        ],
+        "count": 844
+      },
+      {
+        "switches": [
+          0,
+          2
+        ],
+        "count": 844
+      },
+      {
+        "switches": [
+          0,
+          3
+        ],
+        "count": 842
+      },
+      {
+        "switches": [
+          0,
+          4
+        ],
+        "count": 843
+      },
+      {
+        "switches": [
+          0,
+          5
+        ],
+        "count": 844
+      },
+      {
+        "switches": [
+          1,
+          2
+        ],
+        "count": 843
+      },
+      {
+        "switches": [
+          1,
+          3
+        ],
+        "count": 844
+      },
+      {
+        "switches": [
+          1,
+          4
+        ],
+        "count": 844
+      },
+      {
+        "switches": [
+          1,
+          5
+        ],
+        "count": 844
+      },
+      {
+        "switches": [
+          2,
+          3
+        ],
+        "count": 843
+      },
+      {
+        "switches": [
+          2,
+          4
+        ],
+        "count": 845
+      },
+      {
+        "switches": [
+          2,
+          5
+        ],
+        "count": 844
+      },
+      {
+        "switches": [
+          3,
+          4
+        ],
+        "count": 844
+      },
+      {
+        "switches": [
+          3,
+          5
+        ],
+        "count": 844
+      },
+      {
+        "switches": [
+          4,
+          5
+        ],
+        "count": 843
+      }
+    ]
+  },
+  "K33": {
+    "paired_ports": [
+      12,
+      15,
+      9,
+      10,
+      13,
+      16,
+      11,
+      14,
+      17,
+      2,
+      3,
+      6,
+      0,
+      4,
+      7,
+      1,
+      5,
+      8
+    ],
+    "triple_readings": 112,
+    "responses": [
+      {
+        "distance": 2,
+        "shortest_paths": 3,
+        "site_pairs": 6
+      },
+      {
+        "distance": 1,
+        "shortest_paths": 1,
+        "site_pairs": 9
+      }
+    ]
+  },
+  "grown": {
+    "paired_ports": [
+      26,
+      35,
+      9,
+      20,
+      6,
+      27,
+      4,
+      11,
+      29,
+      2,
+      12,
+      7,
+      10,
+      17,
+      18,
+      16,
+      15,
+      13,
+      14,
+      22,
+      3,
+      24,
+      19,
+      25,
+      21,
+      23,
+      0,
+      5,
+      30,
+      8,
+      28,
+      33,
+      34,
+      31,
+      32,
+      1
+    ],
+    "triple_readings": 259,
+    "responses": [
+      {
+        "distance": 3,
+        "shortest_paths": 1,
+        "site_pairs": 10
+      },
+      {
+        "distance": 2,
+        "shortest_paths": 1,
+        "site_pairs": 18
+      },
+      {
+        "distance": 1,
+        "shortest_paths": 1,
+        "site_pairs": 13
+      },
+      {
+        "distance": 3,
+        "shortest_paths": 3,
+        "site_pairs": 6
+      },
+      {
+        "distance": 2,
+        "shortest_paths": 2,
+        "site_pairs": 4
+      },
+      {
+        "distance": 3,
+        "shortest_paths": 2,
+        "site_pairs": 5
+      },
+      {
+        "distance": 4,
+        "shortest_paths": 4,
+        "site_pairs": 1
+      },
+      {
+        "distance": 4,
+        "shortest_paths": 3,
+        "site_pairs": 1
+      },
+      {
+        "distance": 4,
+        "shortest_paths": 2,
+        "site_pairs": 1
+      },
+      {
+        "distance": 5,
+        "shortest_paths": 4,
+        "site_pairs": 1
+      },
+      {
+        "distance": 4,
+        "shortest_paths": 1,
+        "site_pairs": 1
+      },
+      {
+        "distance": 4,
+        "shortest_paths": 5,
+        "site_pairs": 3
+      },
+      {
+        "distance": 1,
+        "shortest_paths": 2,
+        "site_pairs": 2
+      }
+    ]
+  },
+  "disconnected": {
+    "paired_ports": [
+      5,
+      3,
+      4,
+      1,
+      2,
+      0,
+      11,
+      9,
+      10,
+      7,
+      8,
+      6
+    ],
+    "triple_readings": 65,
+    "responses": [
+      {
+        "distance": 1,
+        "shortest_paths": 3,
+        "site_pairs": 2
+      },
+      {
+        "distance": null,
+        "shortest_paths": 0,
+        "site_pairs": 4
+      }
+    ]
+  },
+  "paths": [
+    {
+      "distance": 1,
+      "first_power": 3,
+      "coefficient": 1
+    },
+    {
+      "distance": 4,
+      "first_power": 9,
+      "coefficient": 1
+    },
+    {
+      "distance": 9,
+      "first_power": 19,
+      "coefficient": 1
+    },
+    {
+      "distance": 17,
+      "first_power": 35,
+      "coefficient": 1
+    }
+  ]
+}
