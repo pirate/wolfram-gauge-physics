@@ -1,0 +1,25 @@
+README.md
+  s_33c6c7a35bd0ca::t_3ac73d271b154b 456-458,463-469
+  s_33c6c7a35bd0ca::t_9cdbdba421d4bc 470
+tools/rewrite_contact_distance.py
+  s_33c6c7a35bd0ca::t_237ea562d3b8d1 95
+  s_33c6c7a35bd0ca::t_4b9da1ba7c99a8 1-94,96-161
+data/rewrite-contact-distance.json
+  s_33c6c7a35bd0ca::t_4c3a0f7461d7f2 1-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8cd3011c6da04087feb49995b0f00a871217c3bd",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
