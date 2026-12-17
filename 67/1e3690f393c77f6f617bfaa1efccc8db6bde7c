@@ -1,0 +1,24 @@
+README.md
+  s_33c6c7a35bd0ca::t_f2bfc589ccf9ca 447,484-487,490-495
+  s_33c6c7a35bd0ca::t_1e017e744cb8c2 496
+tools/rewrite_history_holonomy.py
+  s_33c6c7a35bd0ca::t_e70d2119b17eb0 1-238
+data/rewrite-history-holonomy.json
+  s_33c6c7a35bd0ca::t_432f24b8182f2e 1-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "671e3690f393c77f6f617bfaa1efccc8db6bde7c",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
