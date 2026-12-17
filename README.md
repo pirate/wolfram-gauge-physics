@@ -450,6 +450,15 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   paths between them. [Local histories](tools/rewrite_local_histories.py) ·
   [Simultaneous flips](tools/rewrite_matching_distance.py).
 
+- **How much of the past survives in that geometry?** For growth by
+  triangles from a simple triangle-free seed, the recovered graph
+  determines which growths depended on which earlier ones. If growth
+  depths stay within a fixed range of each other, the volume dimension
+  is $\log_2 3$. Even with subsequent growth and flips, the influence
+  of a distant choice on local records then decays exponentially with
+  distance at each fixed finite time.
+  [Growth order and locality](tools/rewrite_triangle_distance.py).
+
 - **Exact descriptions of specified finite gauge states.** Small-patch
   results show when local measurements lose information needed to
   predict an interaction, and how relative alignment restores it. This
