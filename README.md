@@ -440,13 +440,15 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   [Geometry probes](docs/phenomenon-detection.md) ·
   [Face growth law](tools/rewrite_face_perimeter_growth.py).
 
-- **Can rewrite histories reveal the geometry?** In the paired model,
-  changing parent marks and counting triples of flips that can occur
-  together recovers which ports shared each atom before growth. Even
-  initially blocked connections are visible. For two chosen sites the
-  first joint effect on the counts gives both their original distance
-  and the number of shortest paths between them.
-  [Recovering geometry](tools/rewrite_matching_distance.py).
+- **Can rewrite histories reveal the geometry?** Each site reports one
+  bit about its first two local events. Across repeated histories with
+  random growth from the 49 boundary-transparent rules, joint reports
+  recover which sites shared atoms and how many links were blocked.
+  Changing parent marks and counting simultaneous flips also reveals
+  the individual port pairings. For two selected sites the first joint
+  effect on those counts gives their distance and the number of shortest
+  paths between them. [Local histories](tools/rewrite_local_histories.py) ·
+  [Simultaneous flips](tools/rewrite_matching_distance.py).
 
 - **Exact descriptions of specified finite gauge states.** Small-patch
   results show when local measurements lose information needed to
@@ -468,9 +470,9 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   [Boundary response](tools/rewrite_patch_response.py) ·
   [Curvature dynamics](tools/rewrite_face_curvature.py).
 
-- **When can a distant choice affect a local reading?** Under uniform
-  flip proposals, the selected atoms must first connect the two sites
-  in the original graph, even as it rewires. On a family of grown paths
+- **When can a distant choice affect a local reading?** Even as the
+  graph grows and rewires, the atoms selected for flips must first
+  connect the two sites in the original graph. On a family of grown paths
   the first possible change in contact probability occurs at exactly
   the initial distance. Moving the receiver's parent mark makes the
   same choice invisible to that reading forever.

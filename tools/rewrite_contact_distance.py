@@ -30,6 +30,16 @@ incidence multigraph of relationships, with p = 1-exp(-t). After k uniform
 proposals it is zero for k < graph distance d. This accounts for changes
 to the graph during evolution. The clocks specify a probe, not physical time.
 
+The continuous-time bound also holds with ongoing independent unit-rate
+growth on every row, as in rewrite_local_histories. Couple all growths on
+unchanged components with the same rule draws. A single-row growth keeps
+the old darts within that component. Give its new internal atoms fresh
+clocks. They cannot join components until their respective components
+have already merged via an old edge. The number of rows increases by two
+at total rate equal to the number of rows, so it stays finite at finite
+times. The same induction now applies. The percolation parameter still
+uses only the original atom clocks, regardless of the amount of growth.
+
 A sharp family of local readings
 --------------------------------
 From ((0,1,2),(1,2,0)) grow occurrence 0 by catalogue rule 1:
