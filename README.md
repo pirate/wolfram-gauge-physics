@@ -453,12 +453,20 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   side, the two probabilities of avoiding contact for four proposals
   distinguish all 49 growth choices. Recovering a mixture of those
   choices takes more information, even with access to every neighbor.
-  Changing which port a relationship
-  marks as its parent can reverse the initial trend of squared curvature
-  even when the face geometry and the rotations around every loop agree.
+  Changing which port a relationship marks as its parent can reverse
+  the initial trend of squared curvature even when the face geometry
+  and the rotations around every loop agree.
   [Patch interactions](tools/rewrite_patch_composition.py) ·
   [Boundary response](tools/rewrite_patch_response.py) ·
   [Curvature dynamics](tools/rewrite_face_curvature.py).
+
+- **When can a distant choice affect a local reading?** Under uniform
+  flip proposals, the selected atoms must first connect the two sites
+  in the original graph, even as it rewires. On a family of grown paths
+  the first possible change in contact probability occurs at exactly
+  the initial distance. Moving the receiver's parent mark makes the
+  same choice invisible to that reading forever.
+  [Local contact](tools/rewrite_contact_distance.py).
 
 - **Which internal choices can a loop measurement reveal?** On the
   six-relationship torus, the expected number of faces with nonzero
