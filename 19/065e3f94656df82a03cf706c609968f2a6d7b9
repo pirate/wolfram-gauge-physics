@@ -1,0 +1,23 @@
+README.md
+  s_33c6c7a35bd0ca::t_ef8c5a5519f2a4 453-461
+data/rewrite-triangle-distance.json
+  s_33c6c7a35bd0ca::t_84d07e07fa751c 1-115
+tools/rewrite_triangle_distance.py
+  s_33c6c7a35bd0ca::t_4f830b89e5ad7d 1-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "19065e3f94656df82a03cf706c609968f2a6d7b9",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
