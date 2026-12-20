@@ -1,0 +1,30 @@
+tools/rewrite_dimer_holonomy.py
+  s_33c6c7a35bd0ca::t_3b8b182b8396ed 153-154
+  s_33c6c7a35bd0ca::t_b800e467fac21d 1-34,64-137,183-249
+  s_33c6c7a35bd0ca::t_8aa0117e35f5bd 35-63,138-152,155-182
+data/rewrite-dimer-holonomy.json
+  s_33c6c7a35bd0ca::t_f1b309fd482585 1-70
+README.md
+  s_33c6c7a35bd0ca::t_3cf1a18e360a67 502-510,512-515
+  s_33c6c7a35bd0ca::t_b10469d19d5823 511
+tools/rewrite_dimer_record.py
+  s_33c6c7a35bd0ca::t_ae91b635cb2a4a 1-232
+data/rewrite-dimer-record.json
+  s_33c6c7a35bd0ca::t_57ea0c67e1ab93 1-458
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "618545abe067a92878cb9b3ff5260aafa7c7a29f",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
