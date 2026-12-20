@@ -499,9 +499,20 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
 - **Can local histories reveal a rotation around a loop?** On $K_{3,3}$,
   short records from pairs of sites determine whether every loop has
   zero rotation. Even arbitrarily long chains of flips can leave the
-  rotation on a particular loop ambiguous. Learning which third site
-  the second flip touched resolves all loop rotations up to a single
-  global reversal. [History and holonomy](tools/rewrite_history_holonomy.py).
+  rotation on a particular *named* loop ambiguous. A third site's
+  report resolves the rotations up to global reversal. The distinction
+  depends on retaining site identities.
+  [History and holonomy](tools/rewrite_history_holonomy.py).
+
+- **Can a loop leave a record inside the graph?** Two relationships
+  sharing a parent form a persistent pair. On a separating loop of
+  these pairs, the number of available child flips has the same parity
+  as the number of unpaired relationships inside. An odd interior
+  guarantees a possible flip on the boundary. Rewrites can concentrate
+  a loop's parity into a single pair, where it changes which flip can
+  happen next and survives replacement of both relationships.
+  [Loop parity](tools/rewrite_dimer_holonomy.py) ·
+  [Local memory](tools/rewrite_dimer_record.py).
 
 - **Which internal choices can a loop measurement reveal?** On the
   six-relationship torus, the expected number of faces with nonzero
