@@ -1,0 +1,23 @@
+README.md
+  s_33c6c7a35bd0ca::t_82d756f684ef36 490-498
+tools/rewrite_common_future.py
+  s_33c6c7a35bd0ca::t_1b9caba902f642 1-203
+data/rewrite-common-future.json
+  s_33c6c7a35bd0ca::t_cd5afe5301e5f6 1-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f3837f1af12ed8ca3e8310402121e9d11d22526",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
