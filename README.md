@@ -487,6 +487,15 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   receiver's parent mark hides that choice from this reading forever.
   [Local contact](tools/rewrite_contact_distance.py).
 
+- **Can one observer eventually receive records from everywhere?**
+  Under uniform growth from the 49 rules at unit rate per relationship
+  and flip proposals at rate $r<29/98$ per atom, the expected number
+  of contemporaries that can ever share a descendant with a given
+  relationship stays bounded as the universe grows. Even the largest
+  collection that ever reaches one event occupies a vanishing fraction
+  of a large initial state, in probability.
+  [Common causal futures](tools/rewrite_common_future.py).
+
 - **Can local histories reveal a rotation around a loop?** On $K_{3,3}$,
   short records from pairs of sites determine whether every loop has
   zero rotation. Even arbitrarily long chains of flips can leave the
