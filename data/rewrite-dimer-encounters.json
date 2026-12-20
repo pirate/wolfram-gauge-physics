@@ -1,0 +1,2372 @@
+{
+  "initial_cut": 8388608,
+  "reading_at": 16777216,
+  "localization_before_exterior_proposal_at_unit_rate": {
+    "0+4": {
+      "SD": "5/29",
+      "SS_or_DD": "1/29"
+    },
+    "1+3": {
+      "SO": "9/89",
+      "DO": "1/89"
+    },
+    "2+2": "0"
+  },
+  "histories": [
+    {
+      "seed": 2,
+      "rate": 1,
+      "end": 33554432,
+      "growth_flip_blocked": [16777215, 17079255, 8094352],
+      "imports_by_straight_passages": [11514, 1087, 1307],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [9119, 574],
+          [0, 0]
+        ],
+        "successive": [
+          [5, 0],
+          [0, 0]
+        ],
+        "different": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [48152, 243],
+        "turnover": [7393, 60],
+        "reads": [0, 39],
+        "sent": [445, 1],
+        "after_turnover": [10, 0],
+        "lost": [22575, 116],
+        "other": [7067, 24],
+        "stored": [18065, 102],
+        "encounters": [20562, 100],
+        "both_replaced": [540, 0],
+        "met_again": [3695, 15],
+        "interrupted": [14775, 70],
+        "sensed_localized": [1086, 38],
+        "sensed_renewed": [183, 7],
+        "sensed_read": [0, 4],
+        "sensed_sent": [12, 0],
+        "sensed_combined": [8, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      },
+      "all_contacts": {
+        "empty+empty": 93130,
+        "empty+same_row": 56301,
+        "empty+split_blocked": 53497,
+        "empty+enabled": 150,
+        "same_row+same_row": 5787,
+        "same_row+split_blocked": 10759,
+        "same_row+enabled": 61,
+        "split_blocked+split_blocked": 4857,
+        "split_blocked+enabled": 39,
+        "enabled+enabled": 1
+      },
+      "blind_double_links_by_split": {
+        "0+4": {
+          "growth": 18768,
+          "outside_detour": 1326,
+          "other_flip": 6805
+        },
+        "1+3": {
+          "growth": 71,
+          "outside_detour": 140,
+          "other_flip": 84
+        },
+        "2+2": {
+          "growth": 3038,
+          "outside_detour": 502,
+          "other_flip": 179
+        }
+      },
+      "prospective": {
+        "initial_blank": {
+          "pairs": 52526,
+          "with_detour": 12221
+        },
+        "double_or_more": {
+          "pairs": 501,
+          "with_detour": 393
+        },
+        "individual_loop_present": {
+          "pairs": 2705,
+          "with_detour": 645
+        },
+        "double_and_detour_gone": {
+          "pairs": 453,
+          "with_detour": 348
+        },
+        "separated": {
+          "pairs": 27477,
+          "with_detour": 5846
+        },
+        "tables_rows_absent_present_columns_below_two_at_least_two": {
+          "all": [
+            [40197, 108],
+            [11828, 393]
+          ],
+          "no_current_detour": [
+            [28915, 105],
+            [5400, 348]
+          ],
+          "slots_2": [
+            [10018, 36],
+            [3129, 105]
+          ],
+          "slots_3": [
+            [20258, 35],
+            [5616, 187]
+          ],
+          "slots_4": [
+            [9921, 37],
+            [3083, 101]
+          ],
+          "both_previously_written": [
+            [18702, 699],
+            [1782, 132]
+          ]
+        },
+        "conditional_information_bits": {
+          "double_or_more": 0.009582026118594938,
+          "individual_loop_present": 0.0002534148467100876
+        },
+        "next_event_by_number_enabled": {
+          "0": {
+            "contact": 0,
+            "other": 212,
+            "censored": 6
+          },
+          "1": {
+            "contact": 1,
+            "other": 33,
+            "censored": 1
+          },
+          "2": {
+            "contact": 53,
+            "other": 181,
+            "censored": 7
+          }
+        },
+        "acquired_before_exit": {
+          "pairs": 1317,
+          "with_detour": 1092
+        },
+        "localized": {
+          "pairs": 133,
+          "with_detour": 107
+        },
+        "by_exterior_split": {
+          "0+4": {
+            "count": 919,
+            "internal_event": 263,
+            "localized": 129,
+            "localized_then_replaced": 24,
+            "localized_then_child_flip": 0,
+            "interrupted": 859
+          },
+          "1+3": {
+            "count": 114,
+            "internal_event": 26,
+            "localized": 4,
+            "localized_then_replaced": 1,
+            "localized_then_child_flip": 1,
+            "interrupted": 101
+          },
+          "2+2": {
+            "count": 284,
+            "internal_event": 86,
+            "localized": 0,
+            "localized_then_replaced": 0,
+            "localized_then_child_flip": 0,
+            "interrupted": 263
+          }
+        },
+        "blank_again_before_separation": 974,
+        "first_then_second_parity": [
+          [89, 5],
+          [2, 9]
+        ]
+      }
+    },
+    {
+      "seed": 3,
+      "rate": 1,
+      "end": 33554432,
+      "growth_flip_blocked": [16777215, 17072988, 8087859],
+      "imports_by_straight_passages": [11626, 1091, 1289],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [9015, 602],
+          [0, 0]
+        ],
+        "successive": [
+          [6, 1],
+          [0, 0]
+        ],
+        "different": [
+          [2, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [47750, 261],
+        "turnover": [7521, 60],
+        "reads": [0, 40],
+        "sent": [446, 1],
+        "after_turnover": [13, 0],
+        "lost": [22689, 125],
+        "other": [6823, 30],
+        "stored": [17792, 105],
+        "encounters": [20321, 139],
+        "both_replaced": [528, 4],
+        "met_again": [3633, 28],
+        "interrupted": [14703, 100],
+        "sensed_localized": [1069, 36],
+        "sensed_renewed": [159, 11],
+        "sensed_read": [0, 9],
+        "sensed_sent": [9, 0],
+        "sensed_combined": [8, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      },
+      "all_contacts": {
+        "empty+empty": 92531,
+        "empty+same_row": 56153,
+        "empty+split_blocked": 53279,
+        "empty+enabled": 129,
+        "same_row+same_row": 5763,
+        "same_row+split_blocked": 10670,
+        "same_row+enabled": 74,
+        "split_blocked+split_blocked": 4735,
+        "split_blocked+enabled": 67,
+        "enabled+enabled": 0
+      },
+      "blind_double_links_by_split": {
+        "0+4": {
+          "growth": 18538,
+          "outside_detour": 1309,
+          "other_flip": 6743
+        },
+        "1+3": {
+          "growth": 65,
+          "outside_detour": 154,
+          "other_flip": 55
+        },
+        "2+2": {
+          "growth": 3077,
+          "outside_detour": 466,
+          "other_flip": 162
+        }
+      },
+      "prospective": {
+        "initial_blank": {
+          "pairs": 51957,
+          "with_detour": 12028
+        },
+        "double_or_more": {
+          "pairs": 499,
+          "with_detour": 393
+        },
+        "individual_loop_present": {
+          "pairs": 2636,
+          "with_detour": 661
+        },
+        "double_and_detour_gone": {
+          "pairs": 435,
+          "with_detour": 336
+        },
+        "separated": {
+          "pairs": 26874,
+          "with_detour": 5607
+        },
+        "tables_rows_absent_present_columns_below_two_at_least_two": {
+          "all": [
+            [39823, 106],
+            [11635, 393]
+          ],
+          "no_current_detour": [
+            [28536, 99],
+            [5441, 336]
+          ],
+          "slots_2": [
+            [9831, 30],
+            [3075, 111]
+          ],
+          "slots_3": [
+            [19894, 40],
+            [5460, 177]
+          ],
+          "slots_4": [
+            [10098, 36],
+            [3100, 105]
+          ],
+          "both_previously_written": [
+            [18519, 716],
+            [1834, 142]
+          ]
+        },
+        "conditional_information_bits": {
+          "double_or_more": 0.00970572982178542,
+          "individual_loop_present": 0.00029601808651574677
+        },
+        "next_event_by_number_enabled": {
+          "0": {
+            "contact": 0,
+            "other": 209,
+            "censored": 9
+          },
+          "1": {
+            "contact": 5,
+            "other": 34,
+            "censored": 2
+          },
+          "2": {
+            "contact": 50,
+            "other": 178,
+            "censored": 9
+          }
+        },
+        "acquired_before_exit": {
+          "pairs": 1319,
+          "with_detour": 1100
+        },
+        "localized": {
+          "pairs": 145,
+          "with_detour": 111
+        },
+        "by_exterior_split": {
+          "0+4": {
+            "count": 928,
+            "internal_event": 315,
+            "localized": 144,
+            "localized_then_replaced": 15,
+            "localized_then_child_flip": 0,
+            "interrupted": 852
+          },
+          "1+3": {
+            "count": 118,
+            "internal_event": 27,
+            "localized": 1,
+            "localized_then_replaced": 0,
+            "localized_then_child_flip": 0,
+            "interrupted": 108
+          },
+          "2+2": {
+            "count": 273,
+            "internal_event": 71,
+            "localized": 0,
+            "localized_then_replaced": 0,
+            "localized_then_child_flip": 0,
+            "interrupted": 255
+          }
+        },
+        "blank_again_before_separation": 980,
+        "first_then_second_parity": [
+          [71, 2],
+          [2, 12]
+        ]
+      }
+    },
+    {
+      "seed": 4,
+      "rate": 1,
+      "end": 33554432,
+      "growth_flip_blocked": [16777215, 17084144, 8090961],
+      "imports_by_straight_passages": [11534, 1089, 1283],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [9211, 605],
+          [0, 0]
+        ],
+        "successive": [
+          [1, 1],
+          [0, 0]
+        ],
+        "different": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [48145, 268],
+        "turnover": [7517, 64],
+        "reads": [0, 41],
+        "sent": [435, 1],
+        "after_turnover": [16, 0],
+        "lost": [22626, 125],
+        "other": [7059, 33],
+        "stored": [18025, 109],
+        "encounters": [20468, 124],
+        "both_replaced": [571, 2],
+        "met_again": [3724, 21],
+        "interrupted": [14724, 101],
+        "sensed_localized": [1066, 53],
+        "sensed_renewed": [145, 10],
+        "sensed_read": [0, 6],
+        "sensed_sent": [10, 0],
+        "sensed_combined": [10, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      },
+      "all_contacts": {
+        "empty+empty": 93152,
+        "empty+same_row": 56704,
+        "empty+split_blocked": 53090,
+        "empty+enabled": 120,
+        "same_row+same_row": 5828,
+        "same_row+split_blocked": 10726,
+        "same_row+enabled": 77,
+        "split_blocked+split_blocked": 4750,
+        "split_blocked+enabled": 48,
+        "enabled+enabled": 1
+      },
+      "blind_double_links_by_split": {
+        "0+4": {
+          "growth": 18760,
+          "outside_detour": 1381,
+          "other_flip": 6747
+        },
+        "1+3": {
+          "growth": 65,
+          "outside_detour": 143,
+          "other_flip": 63
+        },
+        "2+2": {
+          "growth": 3102,
+          "outside_detour": 431,
+          "other_flip": 188
+        }
+      },
+      "prospective": {
+        "initial_blank": {
+          "pairs": 51889,
+          "with_detour": 12136
+        },
+        "double_or_more": {
+          "pairs": 534,
+          "with_detour": 401
+        },
+        "individual_loop_present": {
+          "pairs": 2622,
+          "with_detour": 635
+        },
+        "double_and_detour_gone": {
+          "pairs": 476,
+          "with_detour": 348
+        },
+        "separated": {
+          "pairs": 27109,
+          "with_detour": 5809
+        },
+        "tables_rows_absent_present_columns_below_two_at_least_two": {
+          "all": [
+            [39620, 133],
+            [11735, 401]
+          ],
+          "no_current_detour": [
+            [28421, 128],
+            [5547, 348]
+          ],
+          "slots_2": [
+            [9923, 45],
+            [3157, 108]
+          ],
+          "slots_3": [
+            [19739, 39],
+            [5504, 196]
+          ],
+          "slots_4": [
+            [9958, 49],
+            [3074, 97]
+          ],
+          "both_previously_written": [
+            [18742, 697],
+            [1863, 133]
+          ]
+        },
+        "conditional_information_bits": {
+          "double_or_more": 0.009220744562205167,
+          "individual_loop_present": 0.0001974579856659626
+        },
+        "next_event_by_number_enabled": {
+          "0": {
+            "contact": 0,
+            "other": 219,
+            "censored": 7
+          },
+          "1": {
+            "contact": 5,
+            "other": 39,
+            "censored": 3
+          },
+          "2": {
+            "contact": 48,
+            "other": 203,
+            "censored": 5
+          }
+        },
+        "acquired_before_exit": {
+          "pairs": 1311,
+          "with_detour": 1060
+        },
+        "localized": {
+          "pairs": 116,
+          "with_detour": 90
+        },
+        "by_exterior_split": {
+          "0+4": {
+            "count": 905,
+            "internal_event": 283,
+            "localized": 113,
+            "localized_then_replaced": 9,
+            "localized_then_child_flip": 0,
+            "interrupted": 840
+          },
+          "1+3": {
+            "count": 124,
+            "internal_event": 38,
+            "localized": 3,
+            "localized_then_replaced": 1,
+            "localized_then_child_flip": 1,
+            "interrupted": 115
+          },
+          "2+2": {
+            "count": 282,
+            "internal_event": 76,
+            "localized": 0,
+            "localized_then_replaced": 0,
+            "localized_then_child_flip": 0,
+            "interrupted": 261
+          }
+        },
+        "blank_again_before_separation": 1000,
+        "first_then_second_parity": [
+          [89, 4],
+          [1, 15]
+        ]
+      }
+    },
+    {
+      "seed": 5,
+      "rate": 1,
+      "end": 33554432,
+      "growth_flip_blocked": [16777215, 17082147, 8092908],
+      "imports_by_straight_passages": [11628, 1014, 1174],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [9188, 594],
+          [0, 0]
+        ],
+        "successive": [
+          [4, 1],
+          [0, 0]
+        ],
+        "different": [
+          [1, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [48469, 251],
+        "turnover": [7441, 64],
+        "reads": [0, 35],
+        "sent": [404, 1],
+        "after_turnover": [13, 0],
+        "lost": [22743, 129],
+        "other": [7029, 24],
+        "stored": [18293, 97],
+        "encounters": [20591, 121],
+        "both_replaced": [579, 2],
+        "met_again": [3678, 17],
+        "interrupted": [14982, 84],
+        "sensed_localized": [1079, 44],
+        "sensed_renewed": [152, 10],
+        "sensed_read": [0, 7],
+        "sensed_sent": [8, 0],
+        "sensed_combined": [7, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      },
+      "all_contacts": {
+        "empty+empty": 92714,
+        "empty+same_row": 56150,
+        "empty+split_blocked": 53341,
+        "empty+enabled": 114,
+        "same_row+same_row": 5812,
+        "same_row+split_blocked": 10784,
+        "same_row+enabled": 64,
+        "split_blocked+split_blocked": 4839,
+        "split_blocked+enabled": 57,
+        "enabled+enabled": 1
+      },
+      "blind_double_links_by_split": {
+        "0+4": {
+          "growth": 18576,
+          "outside_detour": 1331,
+          "other_flip": 6655
+        },
+        "1+3": {
+          "growth": 77,
+          "outside_detour": 137,
+          "other_flip": 62
+        },
+        "2+2": {
+          "growth": 3071,
+          "outside_detour": 497,
+          "other_flip": 161
+        }
+      },
+      "prospective": {
+        "initial_blank": {
+          "pairs": 52524,
+          "with_detour": 12206
+        },
+        "double_or_more": {
+          "pairs": 512,
+          "with_detour": 381
+        },
+        "individual_loop_present": {
+          "pairs": 2560,
+          "with_detour": 597
+        },
+        "double_and_detour_gone": {
+          "pairs": 457,
+          "with_detour": 332
+        },
+        "separated": {
+          "pairs": 27320,
+          "with_detour": 5858
+        },
+        "tables_rows_absent_present_columns_below_two_at_least_two": {
+          "all": [
+            [40187, 131],
+            [11825, 381]
+          ],
+          "no_current_detour": [
+            [28792, 125],
+            [5539, 332]
+          ],
+          "slots_2": [
+            [10018, 47],
+            [3099, 99]
+          ],
+          "slots_3": [
+            [20076, 42],
+            [5584, 172]
+          ],
+          "slots_4": [
+            [10093, 42],
+            [3142, 110]
+          ],
+          "both_previously_written": [
+            [18768, 712],
+            [1848, 142]
+          ]
+        },
+        "conditional_information_bits": {
+          "double_or_more": 0.00842218429190253,
+          "individual_loop_present": 0.0003003367898539807
+        },
+        "next_event_by_number_enabled": {
+          "0": {
+            "contact": 0,
+            "other": 216,
+            "censored": 7
+          },
+          "1": {
+            "contact": 6,
+            "other": 30,
+            "censored": 1
+          },
+          "2": {
+            "contact": 59,
+            "other": 174,
+            "censored": 12
+          }
+        },
+        "acquired_before_exit": {
+          "pairs": 1279,
+          "with_detour": 1037
+        },
+        "localized": {
+          "pairs": 131,
+          "with_detour": 99
+        },
+        "by_exterior_split": {
+          "0+4": {
+            "count": 922,
+            "internal_event": 288,
+            "localized": 124,
+            "localized_then_replaced": 16,
+            "localized_then_child_flip": 0,
+            "interrupted": 855
+          },
+          "1+3": {
+            "count": 117,
+            "internal_event": 38,
+            "localized": 7,
+            "localized_then_replaced": 1,
+            "localized_then_child_flip": 1,
+            "interrupted": 105
+          },
+          "2+2": {
+            "count": 240,
+            "internal_event": 64,
+            "localized": 0,
+            "localized_then_replaced": 0,
+            "localized_then_child_flip": 0,
+            "interrupted": 225
+          }
+        },
+        "blank_again_before_separation": 938,
+        "first_then_second_parity": [
+          [76, 0],
+          [1, 7]
+        ]
+      }
+    },
+    {
+      "seed": 6,
+      "rate": 1,
+      "end": 33554432,
+      "growth_flip_blocked": [16777215, 17076198, 8082426],
+      "imports_by_straight_passages": [11671, 1102, 1299],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [9173, 553],
+          [0, 0]
+        ],
+        "successive": [
+          [2, 0],
+          [0, 0]
+        ],
+        "different": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [48248, 305],
+        "turnover": [7344, 73],
+        "reads": [0, 43],
+        "sent": [452, 1],
+        "after_turnover": [21, 1],
+        "lost": [22779, 153],
+        "other": [7109, 29],
+        "stored": [17908, 122],
+        "encounters": [20404, 118],
+        "both_replaced": [561, 1],
+        "met_again": [3701, 26],
+        "interrupted": [14756, 84],
+        "sensed_localized": [1072, 59],
+        "sensed_renewed": [160, 19],
+        "sensed_read": [0, 12],
+        "sensed_sent": [10, 0],
+        "sensed_combined": [9, 1],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      },
+      "all_contacts": {
+        "empty+empty": 93729,
+        "empty+same_row": 56027,
+        "empty+split_blocked": 53546,
+        "empty+enabled": 106,
+        "same_row+same_row": 5772,
+        "same_row+split_blocked": 10549,
+        "same_row+enabled": 70,
+        "split_blocked+split_blocked": 4888,
+        "split_blocked+enabled": 49,
+        "enabled+enabled": 0
+      },
+      "blind_double_links_by_split": {
+        "0+4": {
+          "growth": 18460,
+          "outside_detour": 1315,
+          "other_flip": 6886
+        },
+        "1+3": {
+          "growth": 83,
+          "outside_detour": 156,
+          "other_flip": 71
+        },
+        "2+2": {
+          "growth": 3087,
+          "outside_detour": 527,
+          "other_flip": 144
+        }
+      },
+      "prospective": {
+        "initial_blank": {
+          "pairs": 52454,
+          "with_detour": 12210
+        },
+        "double_or_more": {
+          "pairs": 508,
+          "with_detour": 396
+        },
+        "individual_loop_present": {
+          "pairs": 2599,
+          "with_detour": 620
+        },
+        "double_and_detour_gone": {
+          "pairs": 449,
+          "with_detour": 345
+        },
+        "separated": {
+          "pairs": 27254,
+          "with_detour": 5785
+        },
+        "tables_rows_absent_present_columns_below_two_at_least_two": {
+          "all": [
+            [40132, 112],
+            [11814, 396]
+          ],
+          "no_current_detour": [
+            [28888, 104],
+            [5414, 345]
+          ],
+          "slots_2": [
+            [10062, 37],
+            [3174, 107]
+          ],
+          "slots_3": [
+            [20015, 40],
+            [5543, 169]
+          ],
+          "slots_4": [
+            [10055, 35],
+            [3097, 120]
+          ],
+          "both_previously_written": [
+            [18689, 738],
+            [1831, 135]
+          ]
+        },
+        "conditional_information_bits": {
+          "double_or_more": 0.009428465337952932,
+          "individual_loop_present": 7.046126626067913e-05
+        },
+        "next_event_by_number_enabled": {
+          "0": {
+            "contact": 0,
+            "other": 215,
+            "censored": 16
+          },
+          "1": {
+            "contact": 5,
+            "other": 28,
+            "censored": 1
+          },
+          "2": {
+            "contact": 39,
+            "other": 196,
+            "censored": 7
+          }
+        },
+        "acquired_before_exit": {
+          "pairs": 1348,
+          "with_detour": 1132
+        },
+        "localized": {
+          "pairs": 121,
+          "with_detour": 99
+        },
+        "by_exterior_split": {
+          "0+4": {
+            "count": 928,
+            "internal_event": 299,
+            "localized": 113,
+            "localized_then_replaced": 16,
+            "localized_then_child_flip": 0,
+            "interrupted": 865
+          },
+          "1+3": {
+            "count": 117,
+            "internal_event": 32,
+            "localized": 8,
+            "localized_then_replaced": 0,
+            "localized_then_child_flip": 0,
+            "interrupted": 110
+          },
+          "2+2": {
+            "count": 303,
+            "internal_event": 91,
+            "localized": 0,
+            "localized_then_replaced": 0,
+            "localized_then_child_flip": 0,
+            "interrupted": 279
+          }
+        },
+        "blank_again_before_separation": 1008,
+        "first_then_second_parity": [
+          [81, 3],
+          [0, 10]
+        ]
+      }
+    },
+    {
+      "seed": 7,
+      "rate": 1,
+      "end": 33554432,
+      "growth_flip_blocked": [16777215, 17075289, 8089307],
+      "imports_by_straight_passages": [11494, 1135, 1331],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [8994, 525],
+          [0, 0]
+        ],
+        "successive": [
+          [9, 1],
+          [0, 0]
+        ],
+        "different": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [48006, 257],
+        "turnover": [7369, 69],
+        "reads": [0, 33],
+        "sent": [464, 0],
+        "after_turnover": [13, 0],
+        "lost": [22647, 119],
+        "other": [6977, 35],
+        "stored": [17918, 103],
+        "encounters": [20512, 113],
+        "both_replaced": [543, 3],
+        "met_again": [3696, 16],
+        "interrupted": [14714, 84],
+        "sensed_localized": [1037, 45],
+        "sensed_renewed": [161, 13],
+        "sensed_read": [0, 7],
+        "sensed_sent": [7, 0],
+        "sensed_combined": [9, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      },
+      "all_contacts": {
+        "empty+empty": 92726,
+        "empty+same_row": 56012,
+        "empty+split_blocked": 52926,
+        "empty+enabled": 126,
+        "same_row+same_row": 5737,
+        "same_row+split_blocked": 10641,
+        "same_row+enabled": 55,
+        "split_blocked+split_blocked": 4986,
+        "split_blocked+enabled": 59,
+        "enabled+enabled": 0
+      },
+      "blind_double_links_by_split": {
+        "0+4": {
+          "growth": 18568,
+          "outside_detour": 1306,
+          "other_flip": 6726
+        },
+        "1+3": {
+          "growth": 65,
+          "outside_detour": 163,
+          "other_flip": 55
+        },
+        "2+2": {
+          "growth": 3061,
+          "outside_detour": 480,
+          "other_flip": 177
+        }
+      },
+      "prospective": {
+        "initial_blank": {
+          "pairs": 52453,
+          "with_detour": 12115
+        },
+        "double_or_more": {
+          "pairs": 516,
+          "with_detour": 408
+        },
+        "individual_loop_present": {
+          "pairs": 2645,
+          "with_detour": 601
+        },
+        "double_and_detour_gone": {
+          "pairs": 455,
+          "with_detour": 362
+        },
+        "separated": {
+          "pairs": 27245,
+          "with_detour": 5687
+        },
+        "tables_rows_absent_present_columns_below_two_at_least_two": {
+          "all": [
+            [40230, 108],
+            [11707, 408]
+          ],
+          "no_current_detour": [
+            [29024, 93],
+            [5436, 362]
+          ],
+          "slots_2": [
+            [10032, 40],
+            [3089, 113]
+          ],
+          "slots_3": [
+            [20215, 29],
+            [5540, 177]
+          ],
+          "slots_4": [
+            [9983, 39],
+            [3078, 118]
+          ],
+          "both_previously_written": [
+            [18773, 755],
+            [1919, 136]
+          ]
+        },
+        "conditional_information_bits": {
+          "double_or_more": 0.01017632561526821,
+          "individual_loop_present": 0.0003694356367588137
+        },
+        "next_event_by_number_enabled": {
+          "0": {
+            "contact": 0,
+            "other": 201,
+            "censored": 11
+          },
+          "1": {
+            "contact": 5,
+            "other": 45,
+            "censored": 2
+          },
+          "2": {
+            "contact": 42,
+            "other": 202,
+            "censored": 4
+          }
+        },
+        "acquired_before_exit": {
+          "pairs": 1322,
+          "with_detour": 1084
+        },
+        "localized": {
+          "pairs": 108,
+          "with_detour": 86
+        },
+        "by_exterior_split": {
+          "0+4": {
+            "count": 888,
+            "internal_event": 242,
+            "localized": 100,
+            "localized_then_replaced": 15,
+            "localized_then_child_flip": 0,
+            "interrupted": 839
+          },
+          "1+3": {
+            "count": 116,
+            "internal_event": 37,
+            "localized": 8,
+            "localized_then_replaced": 2,
+            "localized_then_child_flip": 1,
+            "interrupted": 106
+          },
+          "2+2": {
+            "count": 318,
+            "internal_event": 76,
+            "localized": 0,
+            "localized_then_replaced": 0,
+            "localized_then_child_flip": 0,
+            "interrupted": 296
+          }
+        },
+        "blank_again_before_separation": 996,
+        "first_then_second_parity": [
+          [85, 4],
+          [1, 3]
+        ]
+      }
+    }
+  ],
+  "rate_comparison": [
+    {
+      "seed": 8,
+      "rate": 1,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 1068204, 505896],
+      "imports_by_straight_passages": [709, 74, 79],
+      "slot_classes_with_both_parities": 14,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [616, 33],
+          [0, 0]
+        ],
+        "successive": [
+          [0, 0],
+          [0, 0]
+        ],
+        "different": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [3028, 17],
+        "turnover": [446, 3],
+        "reads": [0, 2],
+        "sent": [30, 0],
+        "after_turnover": [1, 0],
+        "lost": [1447, 13],
+        "other": [441, 2],
+        "stored": [1110, 2],
+        "encounters": [1261, 8],
+        "both_replaced": [22, 0],
+        "met_again": [240, 0],
+        "interrupted": [916, 3],
+        "sensed_localized": [58, 3],
+        "sensed_renewed": [7, 0],
+        "sensed_read": [0, 0],
+        "sensed_sent": [1, 0],
+        "sensed_combined": [0, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 8,
+      "rate": 4,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 4300583, 1992229],
+      "imports_by_straight_passages": [4065, 571, 296],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [2221, 176],
+          [0, 0]
+        ],
+        "successive": [
+          [9, 1],
+          [0, 0]
+        ],
+        "different": [
+          [2, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [10988, 207],
+        "turnover": [3297, 85],
+        "reads": [0, 54],
+        "sent": [222, 2],
+        "after_turnover": [27, 0],
+        "lost": [5059, 113],
+        "other": [3213, 48],
+        "stored": [2494, 44],
+        "encounters": [3597, 81],
+        "both_replaced": [417, 11],
+        "met_again": [1186, 33],
+        "interrupted": [2916, 67],
+        "sensed_localized": [679, 44],
+        "sensed_renewed": [183, 17],
+        "sensed_read": [0, 13],
+        "sensed_sent": [16, 0],
+        "sensed_combined": [10, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 8,
+      "rate": 16,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 17491307, 7659571],
+      "imports_by_straight_passages": [20424, 4372, 1070],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [6790, 848],
+          [0, 0]
+        ],
+        "successive": [
+          [85, 7],
+          [0, 0]
+        ],
+        "different": [
+          [11, 1],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [36394, 1754],
+        "turnover": [14517, 961],
+        "reads": [0, 720],
+        "sent": [1140, 51],
+        "after_turnover": [297, 33],
+        "lost": [17117, 956],
+        "other": [14795, 593],
+        "stored": [3342, 154],
+        "encounters": [7822, 456],
+        "both_replaced": [1831, 120],
+        "met_again": [3466, 210],
+        "interrupted": [7195, 420],
+        "sensed_localized": [4238, 480],
+        "sensed_renewed": [1650, 266],
+        "sensed_read": [0, 203],
+        "sensed_sent": [146, 14],
+        "sensed_combined": [88, 14],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 8,
+      "rate": 64,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 71307975, 29327934],
+      "imports_by_straight_passages": [89192, 22849, 4253],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [5, 1, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [18108, 2433],
+          [0, 0]
+        ],
+        "successive": [
+          [483, 50],
+          [0, 0]
+        ],
+        "different": [
+          [73, 8],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [107950, 8328],
+        "turnover": [46025, 4853],
+        "reads": [0, 3653],
+        "sent": [3801, 275],
+        "after_turnover": [1125, 199],
+        "lost": [53978, 4754],
+        "other": [47273, 3097],
+        "stored": [2898, 202],
+        "encounters": [14865, 1667],
+        "both_replaced": [4043, 478],
+        "met_again": [7094, 832],
+        "interrupted": [14494, 1624],
+        "sensed_localized": [19924, 2539],
+        "sensed_renewed": [8139, 1476],
+        "sensed_read": [0, 1106],
+        "sensed_sent": [665, 69],
+        "sensed_combined": [320, 75],
+        "both_sensed": [5, 1],
+        "distinct": [5, 1],
+        "met_distinct": [3, 1],
+        "replaced_distinct": [2, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 9,
+      "rate": 1,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 1067393, 505244],
+      "imports_by_straight_passages": [728, 77, 88],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [591, 30],
+          [0, 0]
+        ],
+        "successive": [
+          [0, 0],
+          [0, 0]
+        ],
+        "different": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [2827, 17],
+        "turnover": [446, 5],
+        "reads": [0, 2],
+        "sent": [32, 0],
+        "after_turnover": [0, 0],
+        "lost": [1336, 12],
+        "other": [379, 1],
+        "stored": [1080, 4],
+        "encounters": [1255, 8],
+        "both_replaced": [39, 0],
+        "met_again": [215, 1],
+        "interrupted": [902, 4],
+        "sensed_localized": [49, 5],
+        "sensed_renewed": [7, 1],
+        "sensed_read": [0, 0],
+        "sensed_sent": [0, 0],
+        "sensed_combined": [1, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 9,
+      "rate": 4,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 4300566, 1991854],
+      "imports_by_straight_passages": [3895, 563, 306],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [2068, 186],
+          [0, 0]
+        ],
+        "successive": [
+          [10, 0],
+          [0, 0]
+        ],
+        "different": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [10941, 209],
+        "turnover": [3411, 88],
+        "reads": [0, 54],
+        "sent": [192, 5],
+        "after_turnover": [27, 1],
+        "lost": [5083, 110],
+        "other": [3188, 45],
+        "stored": [2478, 49],
+        "encounters": [3529, 66],
+        "both_replaced": [392, 6],
+        "met_again": [1199, 13],
+        "interrupted": [2869, 54],
+        "sensed_localized": [655, 55],
+        "sensed_renewed": [192, 23],
+        "sensed_read": [0, 17],
+        "sensed_sent": [10, 2],
+        "sensed_combined": [5, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 9,
+      "rate": 16,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 17502950, 7661127],
+      "imports_by_straight_passages": [19689, 4421, 1158],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [2, 0, 0],
+        "disjoint": [1, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [6709, 849],
+          [0, 0]
+        ],
+        "successive": [
+          [75, 9],
+          [0, 0]
+        ],
+        "different": [
+          [9, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [35845, 1661],
+        "turnover": [14175, 889],
+        "reads": [0, 646],
+        "sent": [1057, 40],
+        "after_turnover": [283, 29],
+        "lost": [17016, 925],
+        "other": [14418, 549],
+        "stored": [3354, 147],
+        "encounters": [7583, 411],
+        "both_replaced": [1730, 101],
+        "met_again": [3295, 179],
+        "interrupted": [6981, 386],
+        "sensed_localized": [4189, 488],
+        "sensed_renewed": [1539, 286],
+        "sensed_read": [0, 209],
+        "sensed_sent": [153, 9],
+        "sensed_combined": [80, 10],
+        "both_sensed": [3, 0],
+        "distinct": [2, 0],
+        "met_distinct": [1, 0],
+        "replaced_distinct": [1, 0],
+        "disjoint": [1, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 9,
+      "rate": 64,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 71403667, 29383439],
+      "imports_by_straight_passages": [90112, 23228, 4421],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [9, 0, 1],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [17731, 2410],
+          [0, 0]
+        ],
+        "successive": [
+          [470, 52],
+          [0, 0]
+        ],
+        "different": [
+          [64, 10],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [108470, 8390],
+        "turnover": [46381, 4899],
+        "reads": [0, 3610],
+        "sent": [3937, 300],
+        "after_turnover": [1237, 231],
+        "lost": [54160, 4786],
+        "other": [47479, 3080],
+        "stored": [2894, 224],
+        "encounters": [14637, 1590],
+        "both_replaced": [3968, 438],
+        "met_again": [6922, 773],
+        "interrupted": [14254, 1543],
+        "sensed_localized": [19975, 2661],
+        "sensed_renewed": [8172, 1527],
+        "sensed_read": [0, 1134],
+        "sensed_sent": [748, 82],
+        "sensed_combined": [343, 79],
+        "both_sensed": [9, 1],
+        "distinct": [9, 1],
+        "met_distinct": [4, 1],
+        "replaced_distinct": [4, 1],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 10,
+      "rate": 1,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 1065555, 503738],
+      "imports_by_straight_passages": [722, 48, 79],
+      "slot_classes_with_both_parities": 15,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [569, 46],
+          [0, 0]
+        ],
+        "successive": [
+          [0, 0],
+          [0, 0]
+        ],
+        "different": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [3088, 24],
+        "turnover": [460, 2],
+        "reads": [0, 1],
+        "sent": [20, 0],
+        "after_turnover": [0, 0],
+        "lost": [1463, 13],
+        "other": [472, 4],
+        "stored": [1133, 7],
+        "encounters": [1278, 9],
+        "both_replaced": [29, 0],
+        "met_again": [229, 4],
+        "interrupted": [908, 7],
+        "sensed_localized": [82, 1],
+        "sensed_renewed": [11, 0],
+        "sensed_read": [0, 0],
+        "sensed_sent": [0, 0],
+        "sensed_combined": [0, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 10,
+      "rate": 4,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 4302399, 1991736],
+      "imports_by_straight_passages": [4008, 584, 286],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [2172, 173],
+          [0, 0]
+        ],
+        "successive": [
+          [8, 2],
+          [0, 0]
+        ],
+        "different": [
+          [2, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [11323, 213],
+        "turnover": [3460, 99],
+        "reads": [0, 73],
+        "sent": [190, 4],
+        "after_turnover": [35, 3],
+        "lost": [5269, 121],
+        "other": [3323, 45],
+        "stored": [2541, 43],
+        "encounters": [3735, 74],
+        "both_replaced": [488, 11],
+        "met_again": [1258, 25],
+        "interrupted": [3020, 67],
+        "sensed_localized": [638, 53],
+        "sensed_renewed": [180, 28],
+        "sensed_read": [0, 19],
+        "sensed_sent": [9, 0],
+        "sensed_combined": [11, 1],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 10,
+      "rate": 16,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 17502066, 7654172],
+      "imports_by_straight_passages": [20085, 4298, 1057],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [2, 1, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [6681, 792],
+          [0, 0]
+        ],
+        "successive": [
+          [103, 12],
+          [0, 0]
+        ],
+        "different": [
+          [13, 3],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [35875, 1773],
+        "turnover": [14300, 964],
+        "reads": [0, 706],
+        "sent": [1103, 36],
+        "after_turnover": [311, 27],
+        "lost": [17092, 967],
+        "other": [14419, 605],
+        "stored": [3261, 165],
+        "encounters": [7628, 464],
+        "both_replaced": [1728, 111],
+        "met_again": [3339, 206],
+        "interrupted": [7018, 423],
+        "sensed_localized": [4344, 482],
+        "sensed_renewed": [1671, 253],
+        "sensed_read": [0, 192],
+        "sensed_sent": [132, 4],
+        "sensed_combined": [101, 10],
+        "both_sensed": [2, 1],
+        "distinct": [2, 1],
+        "met_distinct": [1, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 10,
+      "rate": 64,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 71448946, 29384595],
+      "imports_by_straight_passages": [89525, 23070, 4305],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [4, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [18218, 2391],
+          [0, 0]
+        ],
+        "successive": [
+          [456, 48],
+          [0, 0]
+        ],
+        "different": [
+          [72, 5],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [107675, 8546],
+        "turnover": [46201, 4989],
+        "reads": [0, 3750],
+        "sent": [3798, 265],
+        "after_turnover": [1114, 191],
+        "lost": [53950, 4846],
+        "other": [47053, 3214],
+        "stored": [2874, 221],
+        "encounters": [14389, 1718],
+        "both_replaced": [3868, 478],
+        "met_again": [6833, 846],
+        "interrupted": [14020, 1681],
+        "sensed_localized": [19998, 2644],
+        "sensed_renewed": [8127, 1505],
+        "sensed_read": [0, 1140],
+        "sensed_sent": [717, 69],
+        "sensed_combined": [334, 71],
+        "both_sensed": [4, 0],
+        "distinct": [4, 0],
+        "met_distinct": [1, 0],
+        "replaced_distinct": [1, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 11,
+      "rate": 1,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 1071157, 507166],
+      "imports_by_straight_passages": [761, 78, 86],
+      "slot_classes_with_both_parities": 15,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [580, 39],
+          [0, 0]
+        ],
+        "successive": [
+          [1, 0],
+          [0, 0]
+        ],
+        "different": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [3059, 12],
+        "turnover": [474, 2],
+        "reads": [0, 2],
+        "sent": [35, 0],
+        "after_turnover": [0, 0],
+        "lost": [1451, 6],
+        "other": [408, 0],
+        "stored": [1165, 6],
+        "encounters": [1304, 6],
+        "both_replaced": [35, 0],
+        "met_again": [244, 3],
+        "interrupted": [931, 5],
+        "sensed_localized": [55, 0],
+        "sensed_renewed": [6, 0],
+        "sensed_read": [0, 0],
+        "sensed_sent": [0, 0],
+        "sensed_combined": [0, 0],
+        "both_sensed": [0, 0],
+        "distinct": [0, 0],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 11,
+      "rate": 4,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 4298850, 1993605],
+      "imports_by_straight_passages": [3928, 629, 306],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [2, 0, 0],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [2066, 194],
+          [0, 0]
+        ],
+        "successive": [
+          [6, 1],
+          [0, 0]
+        ],
+        "different": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [11084, 209],
+        "turnover": [3384, 107],
+        "reads": [0, 72],
+        "sent": [213, 6],
+        "after_turnover": [31, 5],
+        "lost": [5131, 109],
+        "other": [3178, 56],
+        "stored": [2562, 38],
+        "encounters": [3633, 73],
+        "both_replaced": [442, 7],
+        "met_again": [1159, 25],
+        "interrupted": [2931, 62],
+        "sensed_localized": [614, 45],
+        "sensed_renewed": [180, 20],
+        "sensed_read": [0, 12],
+        "sensed_sent": [10, 0],
+        "sensed_combined": [17, 1],
+        "both_sensed": [2, 0],
+        "distinct": [2, 0],
+        "met_distinct": [2, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 11,
+      "rate": 16,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 17521522, 7665147],
+      "imports_by_straight_passages": [20651, 4534, 1192],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [0, 0, 1],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [6816, 831],
+          [0, 0]
+        ],
+        "successive": [
+          [106, 7],
+          [0, 0]
+        ],
+        "different": [
+          [22, 2],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [36577, 1746],
+        "turnover": [14430, 987],
+        "reads": [0, 708],
+        "sent": [1133, 54],
+        "after_turnover": [281, 41],
+        "lost": [17243, 964],
+        "other": [14858, 582],
+        "stored": [3343, 146],
+        "encounters": [7610, 432],
+        "both_replaced": [1697, 95],
+        "met_again": [3338, 198],
+        "interrupted": [6978, 397],
+        "sensed_localized": [4254, 475],
+        "sensed_renewed": [1598, 260],
+        "sensed_read": [0, 187],
+        "sensed_sent": [129, 10],
+        "sensed_combined": [73, 14],
+        "both_sensed": [0, 1],
+        "distinct": [0, 1],
+        "met_distinct": [0, 0],
+        "replaced_distinct": [0, 0],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 11,
+      "rate": 64,
+      "end": 2097152,
+      "growth_flip_blocked": [1048575, 71240470, 29338328],
+      "imports_by_straight_passages": [90138, 23391, 4530],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [10, 1, 1],
+        "disjoint": [1, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [18179, 2392],
+          [0, 0]
+        ],
+        "successive": [
+          [469, 52],
+          [0, 0]
+        ],
+        "different": [
+          [59, 8],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [109676, 8694],
+        "turnover": [47190, 5058],
+        "reads": [0, 3712],
+        "sent": [4013, 267],
+        "after_turnover": [1236, 212],
+        "lost": [54801, 4944],
+        "other": [47961, 3265],
+        "stored": [2901, 218],
+        "encounters": [14556, 1784],
+        "both_replaced": [3887, 539],
+        "met_again": [6961, 886],
+        "interrupted": [14190, 1742],
+        "sensed_localized": [20229, 2665],
+        "sensed_renewed": [8333, 1571],
+        "sensed_read": [0, 1167],
+        "sensed_sent": [728, 55],
+        "sensed_combined": [334, 95],
+        "both_sensed": [10, 2],
+        "distinct": [10, 2],
+        "met_distinct": [4, 1],
+        "replaced_distinct": [3, 1],
+        "disjoint": [1, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    }
+  ],
+  "longer_histories": [
+    {
+      "seed": 12,
+      "rate": 64,
+      "end": 8388608,
+      "growth_flip_blocked": [4194303, 285106471, 117363033],
+      "imports_by_straight_passages": [359507, 93457, 17795],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [22, 4, 2],
+        "disjoint": [0, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [72592, 9759],
+          [0, 0]
+        ],
+        "successive": [
+          [1907, 230],
+          [0, 0]
+        ],
+        "different": [
+          [293, 34],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [436135, 33468],
+        "turnover": [186812, 19491],
+        "reads": [0, 14410],
+        "sent": [15598, 1101],
+        "after_turnover": [4740, 807],
+        "lost": [217471, 19148],
+        "other": [191718, 12355],
+        "stored": [11348, 864],
+        "encounters": [59031, 6699],
+        "both_replaced": [15806, 1871],
+        "met_again": [28236, 3251],
+        "interrupted": [57547, 6532],
+        "sensed_localized": [80323, 10621],
+        "sensed_renewed": [33026, 6025],
+        "sensed_read": [0, 4440],
+        "sensed_sent": [2881, 298],
+        "sensed_combined": [1281, 292],
+        "both_sensed": [22, 6],
+        "distinct": [22, 6],
+        "met_distinct": [13, 4],
+        "replaced_distinct": [7, 3],
+        "disjoint": [0, 0],
+        "met_disjoint": [0, 0],
+        "replaced_disjoint": [0, 0]
+      }
+    },
+    {
+      "seed": 13,
+      "rate": 64,
+      "end": 8388608,
+      "growth_flip_blocked": [4194303, 285329479, 117390209],
+      "imports_by_straight_passages": [358151, 92359, 17928],
+      "slot_classes_with_both_parities": 16,
+      "contacts_by_number_of_one_inputs": {
+        "distinct": [30, 6, 3],
+        "disjoint": [2, 0, 0]
+      },
+      "old_bit_by_straight_passage": {
+        "loaded": [
+          [71563, 9642],
+          [0, 0]
+        ],
+        "successive": [
+          [1816, 245],
+          [0, 0]
+        ],
+        "different": [
+          [290, 44],
+          [0, 0]
+        ]
+      },
+      "counts_by_bit": {
+        "writes": [433814, 33225],
+        "turnover": [185511, 19379],
+        "reads": [0, 14410],
+        "sent": [15292, 1087],
+        "after_turnover": [4684, 831],
+        "lost": [217096, 18926],
+        "other": [190170, 12351],
+        "stored": [11256, 861],
+        "encounters": [58496, 6686],
+        "both_replaced": [15709, 1939],
+        "met_again": [28069, 3262],
+        "interrupted": [57017, 6518],
+        "sensed_localized": [79761, 10303],
+        "sensed_renewed": [32898, 5854],
+        "sensed_read": [0, 4398],
+        "sensed_sent": [2868, 242],
+        "sensed_combined": [1216, 305],
+        "both_sensed": [30, 9],
+        "distinct": [30, 9],
+        "met_distinct": [17, 4],
+        "replaced_distinct": [11, 4],
+        "disjoint": [2, 0],
+        "met_disjoint": [1, 0],
+        "replaced_disjoint": [2, 0]
+      }
+    }
+  ],
+  "first_self_link_with_handle_by_256_rows": [
+    {
+      "rate": 1,
+      "seed_genus": 1,
+      "first_seed": 0,
+      "histories": 8192,
+      "ever_enabled_self_link": 1018,
+      "visible_before_growth_from": {
+        "8": 0,
+        "16": 0,
+        "32": 0,
+        "64": 0,
+        "128": 0
+      },
+      "absent": 8192,
+      "present": 0,
+      "first_by_growth_other_flip_return": [0, 0, 0],
+      "first_at_most_rows": {
+        "8": 0,
+        "16": 0,
+        "32": 0,
+        "64": 0,
+        "128": 0,
+        "256": 0
+      },
+      "after_return": {
+        "further_contact": 0,
+        "both_replaced": 0,
+        "self_flip": 0,
+        "all_three": 0
+      }
+    },
+    {
+      "rate": 1,
+      "seed_genus": 1,
+      "first_seed": 8192,
+      "histories": 8192,
+      "ever_enabled_self_link": 1000,
+      "visible_before_growth_from": {
+        "8": 0,
+        "16": 0,
+        "32": 0,
+        "64": 0,
+        "128": 0
+      },
+      "absent": 8192,
+      "present": 0,
+      "first_by_growth_other_flip_return": [0, 0, 0],
+      "first_at_most_rows": {
+        "8": 0,
+        "16": 0,
+        "32": 0,
+        "64": 0,
+        "128": 0,
+        "256": 0
+      },
+      "after_return": {
+        "further_contact": 0,
+        "both_replaced": 0,
+        "self_flip": 0,
+        "all_three": 0
+      }
+    },
+    {
+      "rate": 4,
+      "seed_genus": 1,
+      "first_seed": 0,
+      "histories": 8192,
+      "ever_enabled_self_link": 3656,
+      "visible_before_growth_from": {
+        "8": 1,
+        "16": 0,
+        "32": 0,
+        "64": 0,
+        "128": 0
+      },
+      "absent": 8188,
+      "present": 4,
+      "first_by_growth_other_flip_return": [0, 3, 1],
+      "first_at_most_rows": {
+        "8": 2,
+        "16": 2,
+        "32": 2,
+        "64": 3,
+        "128": 4,
+        "256": 4
+      },
+      "after_return": {
+        "further_contact": 0,
+        "both_replaced": 0,
+        "self_flip": 0,
+        "all_three": 0
+      }
+    },
+    {
+      "rate": 4,
+      "seed_genus": 1,
+      "first_seed": 8192,
+      "histories": 8192,
+      "ever_enabled_self_link": 3749,
+      "visible_before_growth_from": {
+        "8": 2,
+        "16": 0,
+        "32": 0,
+        "64": 0,
+        "128": 0
+      },
+      "absent": 8188,
+      "present": 4,
+      "first_by_growth_other_flip_return": [0, 3, 1],
+      "first_at_most_rows": {
+        "8": 3,
+        "16": 3,
+        "32": 3,
+        "64": 3,
+        "128": 4,
+        "256": 4
+      },
+      "after_return": {
+        "further_contact": 0,
+        "both_replaced": 0,
+        "self_flip": 0,
+        "all_three": 0
+      }
+    },
+    {
+      "rate": 16,
+      "seed_genus": 1,
+      "first_seed": 0,
+      "histories": 8192,
+      "ever_enabled_self_link": 7385,
+      "visible_before_growth_from": {
+        "8": 3,
+        "16": 1,
+        "32": 1,
+        "64": 1,
+        "128": 0
+      },
+      "absent": 8156,
+      "present": 36,
+      "first_by_growth_other_flip_return": [0, 20, 16],
+      "first_at_most_rows": {
+        "8": 15,
+        "16": 31,
+        "32": 33,
+        "64": 35,
+        "128": 36,
+        "256": 36
+      },
+      "after_return": {
+        "further_contact": 7,
+        "both_replaced": 4,
+        "self_flip": 5,
+        "all_three": 1
+      }
+    },
+    {
+      "rate": 16,
+      "seed_genus": 1,
+      "first_seed": 8192,
+      "histories": 8192,
+      "ever_enabled_self_link": 7398,
+      "visible_before_growth_from": {
+        "8": 1,
+        "16": 1,
+        "32": 0,
+        "64": 0,
+        "128": 0
+      },
+      "absent": 8153,
+      "present": 39,
+      "first_by_growth_other_flip_return": [0, 20, 19],
+      "first_at_most_rows": {
+        "8": 20,
+        "16": 32,
+        "32": 36,
+        "64": 38,
+        "128": 39,
+        "256": 39
+      },
+      "after_return": {
+        "further_contact": 6,
+        "both_replaced": 4,
+        "self_flip": 3,
+        "all_three": 2
+      }
+    },
+    {
+      "rate": 64,
+      "seed_genus": 1,
+      "first_seed": 0,
+      "histories": 8192,
+      "ever_enabled_self_link": 8186,
+      "visible_before_growth_from": {
+        "8": 11,
+        "16": 4,
+        "32": 0,
+        "64": 1,
+        "128": 0
+      },
+      "absent": 7984,
+      "present": 208,
+      "first_by_growth_other_flip_return": [3, 90, 115],
+      "first_at_most_rows": {
+        "8": 111,
+        "16": 173,
+        "32": 196,
+        "64": 204,
+        "128": 206,
+        "256": 208
+      },
+      "after_return": {
+        "further_contact": 42,
+        "both_replaced": 40,
+        "self_flip": 38,
+        "all_three": 12
+      }
+    },
+    {
+      "rate": 64,
+      "seed_genus": 1,
+      "first_seed": 8192,
+      "histories": 8192,
+      "ever_enabled_self_link": 8187,
+      "visible_before_growth_from": {
+        "8": 6,
+        "16": 2,
+        "32": 0,
+        "64": 0,
+        "128": 0
+      },
+      "absent": 8011,
+      "present": 181,
+      "first_by_growth_other_flip_return": [0, 77, 104],
+      "first_at_most_rows": {
+        "8": 95,
+        "16": 150,
+        "32": 169,
+        "64": 177,
+        "128": 180,
+        "256": 181
+      },
+      "after_return": {
+        "further_contact": 44,
+        "both_replaced": 38,
+        "self_flip": 40,
+        "all_three": 18
+      }
+    },
+    {
+      "rate": 64,
+      "seed_genus": 0,
+      "first_seed": 8192,
+      "histories": 8192,
+      "ever_enabled_self_link": 8190,
+      "visible_before_growth_from": {
+        "8": 0,
+        "16": 0,
+        "32": 0,
+        "64": 0,
+        "128": 0
+      },
+      "absent": 8192,
+      "present": 0,
+      "first_by_growth_other_flip_return": [0, 0, 0],
+      "first_at_most_rows": {
+        "8": 0,
+        "16": 0,
+        "32": 0,
+        "64": 0,
+        "128": 0,
+        "256": 0
+      },
+      "after_return": {
+        "further_contact": 0,
+        "both_replaced": 0,
+        "self_flip": 0,
+        "all_three": 0
+      }
+    }
+  ]
+}

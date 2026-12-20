@@ -514,6 +514,17 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   [Loop parity](tools/rewrite_dimer_holonomy.py) ·
   [Local memory](tools/rewrite_dimer_record.py).
 
+- **Can local memories detect the shape of their universe?** A short
+  detour can leave a bit recording whether it passed straight across
+  exactly one of two neighboring pairs. Two pairs that stored separate
+  readings can meet and encode their logical OR in the links between
+  them. A different interaction reveals something global. If a pair
+  storing a one connects both its remaining legs to one other pair,
+  the two loops cross once. Those four relationships alone then
+  guarantee that the surface has at least one handle, $g \ge 1$.
+  The distinction survives every flip confined to the four rows.
+  [Memory and geometry](tools/rewrite_dimer_encounters.py).
+
 - **Which internal choices can a loop measurement reveal?** On the
   six-relationship torus, the expected number of faces with nonzero
   loop rotation over successive rewrite proposals distinguishes every
