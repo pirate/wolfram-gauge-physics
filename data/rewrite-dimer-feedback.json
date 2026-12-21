@@ -1,0 +1,3086 @@
+{
+  "growth": {
+    "same_row": {
+      "same": 27,
+      "neither": 22
+    },
+    "split_per_row": {
+      "retained": 18,
+      "across": 19,
+      "neither": 9,
+      "same": 3
+    }
+  },
+  "histories": [
+    {
+      "seed": 33,
+      "rate": 1,
+      "end": 2097152,
+      "born": 214084,
+      "first_site_hits_in_order": "",
+      "windows_none_opposite_multiple_miss_hit": [189679, 239, 43, 2316, 3291],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [389, 386],
+          [10, 20]
+        ],
+        "parent": [
+          [332, 234],
+          [15, 6]
+        ],
+        "boundary": [
+          [621, 1064],
+          [32, 63]
+        ],
+        "growth": [
+          [889, 1468],
+          [28, 50]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 222,
+          "first_last": [
+            [60, 52],
+            [25, 85]
+          ],
+          "hits": [110, 137],
+          "improved_declined": [52, 25]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [29255, 3041, 42, 65],
+          [29802, 9554, 172, 186],
+          [30950, 15321, 158, 257]
+        ],
+        "net_hits_down_equal_up": [219, 12735, 294]
+      },
+      "marked_inputs": {
+        "switch_probability": "1/7",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [2316, 321, 1282],
+          [3291, 446, 1047]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [4038, 568, 2131],
+          [6580, 904, 2007]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [56, 49, 4, 4],
+          [18, 78, 7, 8]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 268,
+          "contact": {
+            "assigned": 67,
+            "next_three_miss_hit_absent": [
+              [4, 4, 59],
+              [0, 0, 67],
+              [0, 0, 67]
+            ]
+          },
+          "blocked": {
+            "assigned": 80,
+            "next_three_miss_hit_absent": [
+              [5, 0, 75],
+              [0, 0, 80],
+              [0, 0, 80]
+            ]
+          },
+          "toggle": {
+            "assigned": 72,
+            "next_three_miss_hit_absent": [
+              [2, 1, 69],
+              [0, 0, 72],
+              [0, 0, 72]
+            ]
+          }
+        },
+        "hit": {
+          "other": 132,
+          "contact": {
+            "assigned": 36,
+            "next_three_miss_hit_absent": [
+              [0, 0, 36],
+              [0, 0, 36],
+              [0, 0, 36]
+            ]
+          },
+          "blocked": {
+            "assigned": 42,
+            "next_three_miss_hit_absent": [
+              [1, 2, 39],
+              [0, 0, 42],
+              [0, 0, 42]
+            ]
+          },
+          "toggle": {
+            "assigned": 29,
+            "next_three_miss_hit_absent": [
+              [2, 1, 26],
+              [0, 1, 28],
+              [0, 0, 29]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 359,
+        "unfinished": 176,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 98, 2],
+          "same_row_growth": [10, 5, 0, 0],
+          "split_growth": [18, 11, 39, 0]
+        },
+        "infinite_followup_mean_if_growth": "-37/173",
+        "infinite_followup_mean_upper_bound": "-37/369"
+      }
+    },
+    {
+      "seed": 33,
+      "rate": 4,
+      "end": 2097152,
+      "born": 214015,
+      "first_site_hits_in_order": "",
+      "windows_none_opposite_multiple_miss_hit": [743000, 1940, 238, 12790, 15927],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [2856, 2638],
+          [470, 535]
+        ],
+        "parent": [
+          [2115, 1835],
+          [442, 333]
+        ],
+        "boundary": [
+          [4433, 6464],
+          [877, 1417]
+        ],
+        "growth": [
+          [1432, 2376],
+          [165, 329]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 3908,
+          "first_last": [
+            [878, 902],
+            [800, 1328]
+          ],
+          "hits": [2128, 2230],
+          "improved_declined": [902, 800]
+        },
+        "2": {
+          "sites": 94,
+          "first_last": [
+            [21, 26],
+            [28, 19]
+          ],
+          "hits": [99, 99],
+          "improved_declined": [32, 31]
+        },
+        "4": {
+          "sites": 1,
+          "first_last": [
+            [0, 0],
+            [0, 1]
+          ],
+          "hits": [3, 2],
+          "improved_declined": [0, 1]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [91601, 15962, 450, 471],
+          [96126, 41626, 750, 973],
+          [99388, 58891, 732, 974]
+        ],
+        "net_hits_down_equal_up": [1048, 11160, 1253]
+      },
+      "marked_inputs": {
+        "switch_probability": "2/11",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [12790, 2323, 6816],
+          [15927, 2838, 4200]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [27685, 5025, 14082],
+          [44164, 7854, 10259]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [945, 952, 66, 86],
+          [844, 1368, 99, 208]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 1201,
+          "contact": {
+            "assigned": 527,
+            "next_three_miss_hit_absent": [
+              [55, 55, 417],
+              [9, 16, 502],
+              [1, 2, 524]
+            ]
+          },
+          "blocked": {
+            "assigned": 554,
+            "next_three_miss_hit_absent": [
+              [79, 69, 406],
+              [8, 20, 526],
+              [2, 2, 550]
+            ]
+          },
+          "toggle": {
+            "assigned": 516,
+            "next_three_miss_hit_absent": [
+              [51, 61, 404],
+              [7, 5, 504],
+              [0, 1, 515]
+            ]
+          }
+        },
+        "hit": {
+          "other": 326,
+          "contact": {
+            "assigned": 168,
+            "next_three_miss_hit_absent": [
+              [21, 27, 120],
+              [2, 6, 160],
+              [0, 2, 166]
+            ]
+          },
+          "blocked": {
+            "assigned": 133,
+            "next_three_miss_hit_absent": [
+              [19, 25, 89],
+              [5, 5, 123],
+              [2, 1, 130]
+            ]
+          },
+          "toggle": {
+            "assigned": 154,
+            "next_three_miss_hit_absent": [
+              [15, 29, 110],
+              [2, 5, 147],
+              [0, 0, 154]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 2673,
+        "unfinished": 816,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 1368, 35],
+          "same_row_growth": [65, 92, 0, 0],
+          "split_growth": [86, 21, 190, 0]
+        },
+        "infinite_followup_mean_if_growth": "-26/253",
+        "infinite_followup_mean_upper_bound": "-26/1233"
+      }
+    },
+    {
+      "seed": 33,
+      "rate": 16,
+      "end": 2097152,
+      "born": 213863,
+      "first_site_hits_in_order": "10110001",
+      "windows_none_opposite_multiple_miss_hit": [3615349, 11010, 1098, 63418, 69714],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [10591, 8976],
+          [7537, 6847]
+        ],
+        "parent": [
+          [7165, 6996],
+          [5922, 4994]
+        ],
+        "boundary": [
+          [17209, 21048],
+          [12999, 17752]
+        ],
+        "growth": [
+          [1339, 2032],
+          [656, 1069]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 32887,
+          "first_last": [
+            [7930, 7940],
+            [7506, 9511]
+          ],
+          "hits": [17017, 17451],
+          "improved_declined": [7940, 7506]
+        },
+        "2": {
+          "sites": 6141,
+          "first_last": [
+            [1442, 1545],
+            [1485, 1669]
+          ],
+          "hits": [6404, 6460],
+          "improved_declined": [1948, 1929]
+        },
+        "4": {
+          "sites": 225,
+          "first_last": [
+            [49, 62],
+            [55, 59]
+          ],
+          "hits": [457, 487],
+          "improved_declined": [87, 75]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [341148, 108797, 2614, 2545],
+          [357880, 206356, 3144, 3706],
+          [363848, 239626, 3119, 3522]
+        ],
+        "net_hits_down_equal_up": [3106, 6593, 3496]
+      },
+      "marked_inputs": {
+        "switch_probability": "8/41",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [63418, 12212, 34077],
+          [69714, 13484, 17256]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [149815, 29230, 75276],
+          [232883, 45029, 47104]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [13293, 13144, 459, 672],
+          [12343, 15149, 1019, 1697]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 5457,
+          "contact": {
+            "assigned": 2494,
+            "next_three_miss_hit_absent": [
+              [757, 788, 949],
+              [341, 436, 1717],
+              [168, 180, 2146]
+            ]
+          },
+          "blocked": {
+            "assigned": 2621,
+            "next_three_miss_hit_absent": [
+              [850, 902, 869],
+              [438, 461, 1722],
+              [202, 234, 2185]
+            ]
+          },
+          "toggle": {
+            "assigned": 2554,
+            "next_three_miss_hit_absent": [
+              [756, 906, 892],
+              [413, 461, 1680],
+              [197, 213, 2144]
+            ]
+          }
+        },
+        "hit": {
+          "other": 752,
+          "contact": {
+            "assigned": 387,
+            "next_three_miss_hit_absent": [
+              [92, 161, 134],
+              [61, 80, 246],
+              [34, 34, 319]
+            ]
+          },
+          "blocked": {
+            "assigned": 386,
+            "next_three_miss_hit_absent": [
+              [98, 183, 105],
+              [51, 75, 260],
+              [27, 43, 316]
+            ]
+          },
+          "toggle": {
+            "assigned": 361,
+            "next_three_miss_hit_absent": [
+              [94, 118, 149],
+              [50, 72, 239],
+              [27, 36, 298]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 15077,
+        "unfinished": 2011,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 11504, 393],
+          "same_row_growth": [214, 222, 0, 0],
+          "split_growth": [217, 67, 449, 0]
+        },
+        "infinite_followup_mean_if_growth": "-56/919",
+        "infinite_followup_mean_upper_bound": "-56/14247"
+      }
+    },
+    {
+      "seed": 33,
+      "rate": 64,
+      "end": 2097152,
+      "born": 214448,
+      "first_site_hits_in_order": "0110000000001101011011001101",
+      "windows_none_opposite_multiple_miss_hit": [17190405, 53648, 4277, 286535, 296186],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [22452, 17643],
+          [59933, 51902]
+        ],
+        "parent": [
+          [14293, 15196],
+          [43677, 41802]
+        ],
+        "boundary": [
+          [36859, 39884],
+          [107441, 126701]
+        ],
+        "growth": [
+          [622, 980],
+          [1258, 2078]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 110680,
+          "first_last": [
+            [27932, 27505],
+            [26086, 29157]
+          ],
+          "hits": [55243, 56662],
+          "improved_declined": [27505, 26086]
+        },
+        "2": {
+          "sites": 61620,
+          "first_last": [
+            [15187, 15702],
+            [14928, 15803]
+          ],
+          "hits": [62341, 63061],
+          "improved_declined": [19517, 19024]
+        },
+        "4": {
+          "sites": 18920,
+          "first_last": [
+            [4610, 4868],
+            [4563, 4879]
+          ],
+          "hits": [38634, 38757],
+          "improved_declined": [6941, 6921]
+        },
+        "8": {
+          "sites": 1845,
+          "first_last": [
+            [463, 481],
+            [441, 460]
+          ],
+          "hits": [7570, 7483],
+          "improved_declined": [751, 748]
+        },
+        "16": {
+          "sites": 13,
+          "first_last": [
+            [5, 4],
+            [2, 2]
+          ],
+          "hits": [107, 111],
+          "improved_declined": [6, 4]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [1400385, 690976, 11945, 12309],
+          [1434701, 895652, 13142, 13828],
+          [1441543, 901222, 13111, 13898]
+        ],
+        "net_hits_down_equal_up": [5120, 2796, 5479]
+      },
+      "marked_inputs": {
+        "switch_probability": "32/161",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [286535, 56627, 156126],
+          [296186, 59025, 73596]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [683004, 135876, 346313],
+          [1036309, 206287, 208164]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [105768, 102050, 2466, 3403],
+          [99488, 109299, 4587, 7731]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 16583,
+          "contact": {
+            "assigned": 8156,
+            "next_three_miss_hit_absent": [
+              [3957, 3871, 328],
+              [3450, 3565, 1141],
+              [2875, 2958, 2323]
+            ]
+          },
+          "blocked": {
+            "assigned": 8130,
+            "next_three_miss_hit_absent": [
+              [3830, 3991, 309],
+              [3469, 3626, 1035],
+              [2945, 3059, 2126]
+            ]
+          },
+          "toggle": {
+            "assigned": 8068,
+            "next_three_miss_hit_absent": [
+              [3651, 4103, 314],
+              [3364, 3573, 1131],
+              [2777, 3050, 2241]
+            ]
+          }
+        },
+        "hit": {
+          "other": 1693,
+          "contact": {
+            "assigned": 834,
+            "next_three_miss_hit_absent": [
+              [370, 438, 26],
+              [344, 392, 98],
+              [308, 326, 200]
+            ]
+          },
+          "blocked": {
+            "assigned": 848,
+            "next_three_miss_hit_absent": [
+              [341, 476, 31],
+              [363, 391, 94],
+              [317, 335, 196]
+            ]
+          },
+          "toggle": {
+            "assigned": 892,
+            "next_three_miss_hit_absent": [
+              [409, 457, 26],
+              [351, 425, 116],
+              [315, 326, 251]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 71188,
+        "unfinished": 3033,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 64207, 2264],
+          "same_row_growth": [329, 399, 0, 0],
+          "split_growth": [268, 103, 585, 0]
+        },
+        "infinite_followup_mean_if_growth": "-176/3583",
+        "infinite_followup_mean_upper_bound": "-176/207423"
+      }
+    },
+    {
+      "seed": 34,
+      "rate": 1,
+      "end": 2097152,
+      "born": 214100,
+      "first_site_hits_in_order": "",
+      "windows_none_opposite_multiple_miss_hit": [190325, 271, 33, 2263, 3353],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [355, 387],
+          [12, 19]
+        ],
+        "parent": [
+          [337, 268],
+          [15, 4]
+        ],
+        "boundary": [
+          [621, 1095],
+          [18, 47]
+        ],
+        "growth": [
+          [890, 1495],
+          [15, 38]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 163,
+          "first_last": [
+            [41, 31],
+            [18, 73]
+          ],
+          "hits": [91, 104],
+          "improved_declined": [31, 18]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [29692, 3157, 50, 62],
+          [30573, 9963, 137, 191],
+          [31315, 15849, 185, 259]
+        ],
+        "net_hits_down_equal_up": [240, 12947, 305]
+      },
+      "marked_inputs": {
+        "switch_probability": "1/7",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [2263, 304, 1253],
+          [3353, 481, 1071]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [3949, 559, 2118],
+          [6652, 954, 1980]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [34, 28, 7, 4],
+          [13, 64, 6, 12]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 238,
+          "contact": {
+            "assigned": 76,
+            "next_three_miss_hit_absent": [
+              [0, 2, 74],
+              [0, 0, 76],
+              [0, 0, 76]
+            ]
+          },
+          "blocked": {
+            "assigned": 78,
+            "next_three_miss_hit_absent": [
+              [2, 1, 75],
+              [0, 0, 78],
+              [0, 0, 78]
+            ]
+          },
+          "toggle": {
+            "assigned": 51,
+            "next_three_miss_hit_absent": [
+              [0, 2, 49],
+              [0, 1, 50],
+              [0, 0, 51]
+            ]
+          }
+        },
+        "hit": {
+          "other": 134,
+          "contact": {
+            "assigned": 26,
+            "next_three_miss_hit_absent": [
+              [0, 0, 26],
+              [0, 0, 26],
+              [0, 0, 26]
+            ]
+          },
+          "blocked": {
+            "assigned": 35,
+            "next_three_miss_hit_absent": [
+              [0, 3, 32],
+              [0, 0, 35],
+              [0, 0, 35]
+            ]
+          },
+          "toggle": {
+            "assigned": 38,
+            "next_three_miss_hit_absent": [
+              [0, 2, 36],
+              [0, 0, 38],
+              [0, 0, 38]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 357,
+        "unfinished": 162,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 101, 1],
+          "same_row_growth": [13, 9, 0, 0],
+          "split_growth": [12, 9, 50, 0]
+        },
+        "infinite_followup_mean_if_growth": "-37/173",
+        "infinite_followup_mean_upper_bound": "-37/369"
+      }
+    },
+    {
+      "seed": 34,
+      "rate": 4,
+      "end": 2097152,
+      "born": 213915,
+      "first_site_hits_in_order": "1",
+      "windows_none_opposite_multiple_miss_hit": [740130, 1888, 230, 12966, 15894],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [2961, 2590],
+          [453, 490]
+        ],
+        "parent": [
+          [2204, 1927],
+          [426, 319]
+        ],
+        "boundary": [
+          [4324, 6413],
+          [905, 1398]
+        ],
+        "growth": [
+          [1538, 2433],
+          [155, 324]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 3840,
+          "first_last": [
+            [865, 910],
+            [789, 1276]
+          ],
+          "hits": [2065, 2186],
+          "improved_declined": [910, 789]
+        },
+        "2": {
+          "sites": 74,
+          "first_last": [
+            [20, 16],
+            [25, 13]
+          ],
+          "hits": [77, 71],
+          "improved_declined": [19, 25]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [90437, 15415, 460, 456],
+          [94992, 40781, 754, 919],
+          [97811, 57485, 720, 1003]
+        ],
+        "net_hits_down_equal_up": [1009, 11015, 1283]
+      },
+      "marked_inputs": {
+        "switch_probability": "2/11",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [12966, 2352, 6941],
+          [15894, 2950, 4058]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [28186, 5190, 14284],
+          [44023, 8128, 10075]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [955, 959, 51, 92],
+          [806, 1295, 127, 185]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 1352,
+          "contact": {
+            "assigned": 514,
+            "next_three_miss_hit_absent": [
+              [50, 72, 392],
+              [9, 14, 491],
+              [2, 1, 511]
+            ]
+          },
+          "blocked": {
+            "assigned": 487,
+            "next_three_miss_hit_absent": [
+              [61, 69, 357],
+              [8, 13, 466],
+              [2, 2, 483]
+            ]
+          },
+          "toggle": {
+            "assigned": 490,
+            "next_three_miss_hit_absent": [
+              [42, 79, 369],
+              [14, 8, 468],
+              [4, 2, 484]
+            ]
+          }
+        },
+        "hit": {
+          "other": 363,
+          "contact": {
+            "assigned": 132,
+            "next_three_miss_hit_absent": [
+              [13, 26, 93],
+              [2, 3, 127],
+              [0, 0, 132]
+            ]
+          },
+          "blocked": {
+            "assigned": 133,
+            "next_three_miss_hit_absent": [
+              [11, 34, 88],
+              [2, 3, 128],
+              [1, 0, 132]
+            ]
+          },
+          "toggle": {
+            "assigned": 151,
+            "next_three_miss_hit_absent": [
+              [15, 25, 111],
+              [4, 6, 141],
+              [0, 0, 151]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 2641,
+        "unfinished": 773,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 1399, 34],
+          "same_row_growth": [53, 70, 0, 0],
+          "split_growth": [87, 29, 196, 0]
+        },
+        "infinite_followup_mean_if_growth": "-26/253",
+        "infinite_followup_mean_upper_bound": "-26/1233"
+      }
+    },
+    {
+      "seed": 34,
+      "rate": 16,
+      "end": 2097152,
+      "born": 213422,
+      "first_site_hits_in_order": "00111101110001",
+      "windows_none_opposite_multiple_miss_hit": [3615148, 11064, 1088, 63588, 69825],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [10728, 8938],
+          [7548, 7027]
+        ],
+        "parent": [
+          [7181, 6957],
+          [6000, 5118]
+        ],
+        "boundary": [
+          [17302, 21004],
+          [12902, 17658]
+        ],
+        "growth": [
+          [1312, 2071],
+          [615, 1052]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 32981,
+          "first_last": [
+            [7988, 7982],
+            [7484, 9527]
+          ],
+          "hits": [17011, 17509],
+          "improved_declined": [7982, 7484]
+        },
+        "2": {
+          "sites": 6184,
+          "first_last": [
+            [1335, 1625],
+            [1480, 1744]
+          ],
+          "hits": [6536, 6633],
+          "improved_declined": [1975, 1930]
+        },
+        "4": {
+          "sites": 175,
+          "first_last": [
+            [39, 47],
+            [43, 46]
+          ],
+          "hits": [379, 378],
+          "improved_declined": [68, 61]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [348133, 111697, 2516, 2699],
+          [364099, 210326, 3193, 3766],
+          [365733, 238363, 3039, 3687]
+        ],
+        "net_hits_down_equal_up": [3136, 6715, 3518]
+      },
+      "marked_inputs": {
+        "switch_probability": "8/41",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [63588, 12410, 34150],
+          [69825, 13557, 17090]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [150794, 29529, 75438],
+          [231647, 45234, 47326]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [13192, 13203, 512, 668],
+          [12366, 15260, 995, 1724]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 5497,
+          "contact": {
+            "assigned": 2615,
+            "next_three_miss_hit_absent": [
+              [766, 825, 1024],
+              [375, 419, 1821],
+              [148, 199, 2268]
+            ]
+          },
+          "blocked": {
+            "assigned": 2591,
+            "next_three_miss_hit_absent": [
+              [820, 888, 883],
+              [382, 448, 1761],
+              [168, 219, 2204]
+            ]
+          },
+          "toggle": {
+            "assigned": 2635,
+            "next_three_miss_hit_absent": [
+              [818, 929, 888],
+              [415, 462, 1758],
+              [160, 237, 2238]
+            ]
+          }
+        },
+        "hit": {
+          "other": 786,
+          "contact": {
+            "assigned": 376,
+            "next_three_miss_hit_absent": [
+              [95, 164, 117],
+              [47, 85, 244],
+              [27, 35, 314]
+            ]
+          },
+          "blocked": {
+            "assigned": 376,
+            "next_three_miss_hit_absent": [
+              [99, 157, 120],
+              [65, 73, 238],
+              [31, 31, 314]
+            ]
+          },
+          "toggle": {
+            "assigned": 385,
+            "next_three_miss_hit_absent": [
+              [106, 157, 122],
+              [63, 70, 252],
+              [27, 36, 322]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 15130,
+        "unfinished": 2054,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 11502, 394],
+          "same_row_growth": [206, 241, 0, 0],
+          "split_growth": [219, 79, 435, 0]
+        },
+        "infinite_followup_mean_if_growth": "-56/919",
+        "infinite_followup_mean_upper_bound": "-56/14247"
+      }
+    },
+    {
+      "seed": 34,
+      "rate": 64,
+      "end": 2097152,
+      "born": 214208,
+      "first_site_hits_in_order": "01000011101100010011011110110110111011",
+      "windows_none_opposite_multiple_miss_hit": [17185475, 53840, 4408, 286572, 296265],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [22336, 17537],
+          [59808, 52463]
+        ],
+        "parent": [
+          [14373, 14902],
+          [43895, 42100]
+        ],
+        "boundary": [
+          [37080, 39976],
+          [107114, 126105]
+        ],
+        "growth": [
+          [660, 1042],
+          [1306, 2140]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 110413,
+          "first_last": [
+            [27886, 27431],
+            [25994, 29102]
+          ],
+          "hits": [55096, 56533],
+          "improved_declined": [27431, 25994]
+        },
+        "2": {
+          "sites": 61614,
+          "first_last": [
+            [14969, 15820],
+            [14984, 15841]
+          ],
+          "hits": [62272, 63062],
+          "improved_declined": [19785, 19107]
+        },
+        "4": {
+          "sites": 18986,
+          "first_last": [
+            [4656, 4871],
+            [4574, 4885]
+          ],
+          "hits": [38516, 38863],
+          "improved_declined": [7033, 6816]
+        },
+        "8": {
+          "sites": 1776,
+          "first_last": [
+            [430, 472],
+            [429, 445]
+          ],
+          "hits": [7210, 7279],
+          "improved_declined": [741, 701]
+        },
+        "16": {
+          "sites": 19,
+          "first_last": [
+            [5, 4],
+            [5, 5]
+          ],
+          "hits": [169, 154],
+          "improved_declined": [5, 10]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [1401968, 691446, 12062, 12391],
+          [1440494, 896563, 13028, 13849],
+          [1443965, 908635, 13059, 13812]
+        ],
+        "net_hits_down_equal_up": [5157, 2894, 5379]
+      },
+      "marked_inputs": {
+        "switch_probability": "32/161",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [286572, 57047, 155805],
+          [296265, 59057, 73876]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [683135, 136030, 345592],
+          [1035847, 205615, 209306]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [105507, 102521, 2441, 3370],
+          [99575, 109448, 4600, 7469]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 16541,
+          "contact": {
+            "assigned": 8187,
+            "next_three_miss_hit_absent": [
+              [4013, 3827, 347],
+              [3469, 3501, 1217],
+              [2816, 2993, 2378]
+            ]
+          },
+          "blocked": {
+            "assigned": 8039,
+            "next_three_miss_hit_absent": [
+              [3913, 3837, 289],
+              [3406, 3549, 1084],
+              [2827, 3024, 2188]
+            ]
+          },
+          "toggle": {
+            "assigned": 8208,
+            "next_three_miss_hit_absent": [
+              [3751, 4168, 289],
+              [3385, 3785, 1038],
+              [2958, 3098, 2152]
+            ]
+          }
+        },
+        "hit": {
+          "other": 1719,
+          "contact": {
+            "assigned": 841,
+            "next_three_miss_hit_absent": [
+              [327, 484, 30],
+              [352, 394, 95],
+              [308, 317, 216]
+            ]
+          },
+          "blocked": {
+            "assigned": 846,
+            "next_three_miss_hit_absent": [
+              [369, 452, 25],
+              [342, 408, 96],
+              [304, 325, 217]
+            ]
+          },
+          "toggle": {
+            "assigned": 883,
+            "next_three_miss_hit_absent": [
+              [400, 450, 33],
+              [383, 391, 109],
+              [296, 352, 235]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 71079,
+        "unfinished": 3003,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 64041, 2307],
+          "same_row_growth": [318, 434, 0, 0],
+          "split_growth": [259, 91, 626, 0]
+        },
+        "infinite_followup_mean_if_growth": "-176/3583",
+        "infinite_followup_mean_upper_bound": "-176/207423"
+      }
+    },
+    {
+      "seed": 35,
+      "rate": 1,
+      "end": 2097152,
+      "born": 214876,
+      "first_site_hits_in_order": "",
+      "windows_none_opposite_multiple_miss_hit": [190364, 296, 28, 2299, 3303],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [365, 412],
+          [7, 17]
+        ],
+        "parent": [
+          [331, 236],
+          [14, 8]
+        ],
+        "boundary": [
+          [588, 1002],
+          [26, 57]
+        ],
+        "growth": [
+          [948, 1523],
+          [20, 48]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 186,
+          "first_last": [
+            [36, 40],
+            [29, 81]
+          ],
+          "hits": [110, 121],
+          "improved_declined": [40, 29]
+        },
+        "2": {
+          "sites": 1,
+          "first_last": [
+            [0, 1],
+            [0, 0]
+          ],
+          "hits": [1, 2],
+          "improved_declined": [1, 0]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [29271, 3126, 50, 73],
+          [30691, 10059, 148, 226],
+          [31076, 15545, 150, 254]
+        ],
+        "net_hits_down_equal_up": [217, 12879, 297]
+      },
+      "marked_inputs": {
+        "switch_probability": "1/7",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [2299, 346, 1239],
+          [3303, 497, 1071]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [4024, 610, 2113],
+          [6489, 949, 2013]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [36, 38, 2, 2],
+          [24, 80, 5, 10]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 263,
+          "contact": {
+            "assigned": 64,
+            "next_three_miss_hit_absent": [
+              [4, 1, 59],
+              [0, 0, 64],
+              [0, 0, 64]
+            ]
+          },
+          "blocked": {
+            "assigned": 65,
+            "next_three_miss_hit_absent": [
+              [0, 0, 65],
+              [0, 0, 65],
+              [0, 0, 65]
+            ]
+          },
+          "toggle": {
+            "assigned": 69,
+            "next_three_miss_hit_absent": [
+              [2, 4, 63],
+              [0, 0, 69],
+              [0, 0, 69]
+            ]
+          }
+        },
+        "hit": {
+          "other": 111,
+          "contact": {
+            "assigned": 39,
+            "next_three_miss_hit_absent": [
+              [0, 3, 36],
+              [0, 0, 39],
+              [0, 0, 39]
+            ]
+          },
+          "blocked": {
+            "assigned": 20,
+            "next_three_miss_hit_absent": [
+              [0, 1, 19],
+              [0, 0, 20],
+              [0, 0, 20]
+            ]
+          },
+          "toggle": {
+            "assigned": 35,
+            "next_three_miss_hit_absent": [
+              [0, 3, 32],
+              [0, 1, 34],
+              [0, 0, 35]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 324,
+        "unfinished": 137,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 95, 1],
+          "same_row_growth": [6, 6, 0, 0],
+          "split_growth": [36, 4, 39, 0]
+        },
+        "infinite_followup_mean_if_growth": "-37/173",
+        "infinite_followup_mean_upper_bound": "-37/369"
+      }
+    },
+    {
+      "seed": 35,
+      "rate": 4,
+      "end": 2097152,
+      "born": 214402,
+      "first_site_hits_in_order": "1101",
+      "windows_none_opposite_multiple_miss_hit": [739110, 1886, 223, 12739, 15755],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [2722, 2578],
+          [480, 486]
+        ],
+        "parent": [
+          [2099, 1812],
+          [440, 327]
+        ],
+        "boundary": [
+          [4420, 6379],
+          [863, 1420]
+        ],
+        "growth": [
+          [1534, 2429],
+          [181, 324]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 3847,
+          "first_last": [
+            [853, 848],
+            [809, 1337]
+          ],
+          "hits": [2146, 2185],
+          "improved_declined": [848, 809]
+        },
+        "2": {
+          "sites": 89,
+          "first_last": [
+            [16, 13],
+            [31, 29]
+          ],
+          "hits": [107, 93],
+          "improved_declined": [25, 37]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [90912, 15943, 426, 494],
+          [96121, 41947, 735, 1005],
+          [98457, 58264, 764, 979]
+        ],
+        "net_hits_down_equal_up": [1082, 11123, 1221]
+      },
+      "marked_inputs": {
+        "switch_probability": "2/11",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [12739, 2287, 6771],
+          [15755, 2855, 4121]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [27924, 5056, 14120],
+          [43725, 7969, 9978]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [936, 925, 62, 78],
+          [831, 1314, 135, 240]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 1286,
+          "contact": {
+            "assigned": 494,
+            "next_three_miss_hit_absent": [
+              [57, 70, 367],
+              [5, 16, 473],
+              [2, 1, 491]
+            ]
+          },
+          "blocked": {
+            "assigned": 516,
+            "next_three_miss_hit_absent": [
+              [65, 80, 371],
+              [8, 20, 488],
+              [1, 1, 514]
+            ]
+          },
+          "toggle": {
+            "assigned": 502,
+            "next_three_miss_hit_absent": [
+              [55, 63, 384],
+              [14, 14, 474],
+              [4, 2, 496]
+            ]
+          }
+        },
+        "hit": {
+          "other": 350,
+          "contact": {
+            "assigned": 125,
+            "next_three_miss_hit_absent": [
+              [6, 23, 96],
+              [2, 1, 122],
+              [0, 0, 125]
+            ]
+          },
+          "blocked": {
+            "assigned": 141,
+            "next_three_miss_hit_absent": [
+              [12, 26, 103],
+              [6, 1, 134],
+              [1, 0, 140]
+            ]
+          },
+          "toggle": {
+            "assigned": 131,
+            "next_three_miss_hit_absent": [
+              [15, 18, 98],
+              [0, 2, 129],
+              [0, 0, 131]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 2605,
+        "unfinished": 729,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 1421, 28],
+          "same_row_growth": [56, 65, 0, 0],
+          "split_growth": [103, 18, 185, 0]
+        },
+        "infinite_followup_mean_if_growth": "-26/253",
+        "infinite_followup_mean_upper_bound": "-26/1233"
+      }
+    },
+    {
+      "seed": 35,
+      "rate": 16,
+      "end": 2097152,
+      "born": 214272,
+      "first_site_hits_in_order": "0110100",
+      "windows_none_opposite_multiple_miss_hit": [3627991, 11233, 1079, 63641, 69990],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [10728, 8957],
+          [7548, 6935]
+        ],
+        "parent": [
+          [7189, 7093],
+          [5932, 5229]
+        ],
+        "boundary": [
+          [17250, 20901],
+          [13024, 17737]
+        ],
+        "growth": [
+          [1318, 2036],
+          [652, 1102]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 32984,
+          "first_last": [
+            [7894, 8090],
+            [7542, 9458]
+          ],
+          "hits": [17000, 17548],
+          "improved_declined": [8090, 7542]
+        },
+        "2": {
+          "sites": 6201,
+          "first_last": [
+            [1404, 1584],
+            [1515, 1698]
+          ],
+          "hits": [6482, 6574],
+          "improved_declined": [2023, 1931]
+        },
+        "4": {
+          "sites": 220,
+          "first_last": [
+            [48, 58],
+            [61, 53]
+          ],
+          "hits": [450, 474],
+          "improved_declined": [85, 80]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [339879, 107516, 2453, 2620],
+          [358033, 207058, 3094, 3633],
+          [363920, 238595, 3118, 3622]
+        ],
+        "net_hits_down_equal_up": [3142, 6579, 3482]
+      },
+      "marked_inputs": {
+        "switch_probability": "8/41",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [63641, 12507, 34233],
+          [69990, 13556, 17108]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [150128, 29419, 75629],
+          [233694, 45264, 47312]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [13329, 13314, 511, 706],
+          [12286, 15332, 1030, 1651]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 5437,
+          "contact": {
+            "assigned": 2604,
+            "next_three_miss_hit_absent": [
+              [775, 822, 1007],
+              [345, 437, 1822],
+              [166, 204, 2234]
+            ]
+          },
+          "blocked": {
+            "assigned": 2558,
+            "next_three_miss_hit_absent": [
+              [861, 852, 845],
+              [398, 489, 1671],
+              [188, 207, 2163]
+            ]
+          },
+          "toggle": {
+            "assigned": 2592,
+            "next_three_miss_hit_absent": [
+              [722, 948, 922],
+              [364, 482, 1746],
+              [186, 207, 2199]
+            ]
+          }
+        },
+        "hit": {
+          "other": 834,
+          "contact": {
+            "assigned": 360,
+            "next_three_miss_hit_absent": [
+              [104, 130, 126],
+              [60, 73, 227],
+              [31, 30, 299]
+            ]
+          },
+          "blocked": {
+            "assigned": 337,
+            "next_three_miss_hit_absent": [
+              [97, 132, 108],
+              [56, 55, 226],
+              [26, 34, 277]
+            ]
+          },
+          "toggle": {
+            "assigned": 356,
+            "next_three_miss_hit_absent": [
+              [112, 137, 107],
+              [58, 63, 235],
+              [22, 29, 305]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 15335,
+        "unfinished": 2081,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 11732, 372],
+          "same_row_growth": [201, 262, 0, 0],
+          "split_growth": [189, 69, 429, 0]
+        },
+        "infinite_followup_mean_if_growth": "-56/919",
+        "infinite_followup_mean_upper_bound": "-56/14247"
+      }
+    },
+    {
+      "seed": 35,
+      "rate": 64,
+      "end": 2097152,
+      "born": 213465,
+      "first_site_hits_in_order": "110010000001100110010110000111111111100011",
+      "windows_none_opposite_multiple_miss_hit": [17122854, 53708, 4396, 286581, 294617],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [22336, 17489],
+          [60035, 51687]
+        ],
+        "parent": [
+          [14373, 14859],
+          [43806, 41812]
+        ],
+        "boundary": [
+          [37081, 39530],
+          [107012, 126042]
+        ],
+        "growth": [
+          [605, 966],
+          [1333, 2232]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 109990,
+          "first_last": [
+            [28083, 27497],
+            [25748, 28662]
+          ],
+          "hits": [54410, 56159],
+          "improved_declined": [27497, 25748]
+        },
+        "2": {
+          "sites": 61385,
+          "first_last": [
+            [15241, 15759],
+            [14796, 15589]
+          ],
+          "hits": [61728, 62690],
+          "improved_declined": [19640, 18782]
+        },
+        "4": {
+          "sites": 19044,
+          "first_last": [
+            [4733, 4804],
+            [4505, 5002]
+          ],
+          "hits": [38533, 39129],
+          "improved_declined": [7143, 6853]
+        },
+        "8": {
+          "sites": 1808,
+          "first_last": [
+            [450, 475],
+            [414, 469]
+          ],
+          "hits": [7321, 7365],
+          "improved_declined": [739, 708]
+        },
+        "16": {
+          "sites": 12,
+          "first_last": [
+            [3, 4],
+            [3, 2]
+          ],
+          "hits": [101, 104],
+          "improved_declined": [5, 4]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [1388805, 681148, 12128, 12172],
+          [1425216, 883944, 12947, 13589],
+          [1425011, 889839, 13049, 13515]
+        ],
+        "net_hits_down_equal_up": [5114, 2838, 5311]
+      },
+      "marked_inputs": {
+        "switch_probability": "32/161",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [286581, 56959, 156138],
+          [294617, 58566, 73237]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [681805, 135692, 346046],
+          [1030065, 205695, 207159]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [105918, 102380, 2440, 3323],
+          [99291, 108329, 4537, 7741]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 16490,
+          "contact": {
+            "assigned": 8410,
+            "next_three_miss_hit_absent": [
+              [4060, 3953, 397],
+              [3461, 3688, 1261],
+              [2909, 3042, 2459]
+            ]
+          },
+          "blocked": {
+            "assigned": 8106,
+            "next_three_miss_hit_absent": [
+              [4000, 3835, 271],
+              [3472, 3618, 1016],
+              [2899, 3074, 2133]
+            ]
+          },
+          "toggle": {
+            "assigned": 8255,
+            "next_three_miss_hit_absent": [
+              [3742, 4184, 329],
+              [3502, 3621, 1132],
+              [3027, 2988, 2240]
+            ]
+          }
+        },
+        "hit": {
+          "other": 1717,
+          "contact": {
+            "assigned": 864,
+            "next_three_miss_hit_absent": [
+              [376, 462, 26],
+              [363, 405, 96],
+              [303, 345, 216]
+            ]
+          },
+          "blocked": {
+            "assigned": 760,
+            "next_three_miss_hit_absent": [
+              [312, 425, 23],
+              [316, 357, 87],
+              [276, 299, 185]
+            ]
+          },
+          "toggle": {
+            "assigned": 800,
+            "next_three_miss_hit_absent": [
+              [373, 411, 16],
+              [351, 360, 89],
+              [287, 314, 199]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 71014,
+        "unfinished": 2940,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 64025, 2328],
+          "same_row_growth": [318, 447, 0, 0],
+          "split_growth": [282, 91, 583, 0]
+        },
+        "infinite_followup_mean_if_growth": "-176/3583",
+        "infinite_followup_mean_upper_bound": "-176/207423"
+      }
+    },
+    {
+      "seed": 36,
+      "rate": 1,
+      "end": 2097152,
+      "born": 213853,
+      "first_site_hits_in_order": "",
+      "windows_none_opposite_multiple_miss_hit": [188842, 286, 34, 2277, 3303],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [338, 405],
+          [14, 19]
+        ],
+        "parent": [
+          [344, 250],
+          [12, 13]
+        ],
+        "boundary": [
+          [597, 1008],
+          [24, 42]
+        ],
+        "growth": [
+          [932, 1508],
+          [16, 58]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 193,
+          "first_last": [
+            [41, 42],
+            [23, 87]
+          ],
+          "hits": [110, 129],
+          "improved_declined": [42, 23]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [28998, 3156, 58, 49],
+          [30151, 9779, 156, 213],
+          [30659, 15380, 159, 278]
+        ],
+        "net_hits_down_equal_up": [207, 12615, 335]
+      },
+      "marked_inputs": {
+        "switch_probability": "1/7",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [2277, 326, 1252],
+          [3303, 459, 1039]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [4001, 570, 2117],
+          [6691, 904, 1998]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [37, 39, 4, 4],
+          [20, 76, 5, 13]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 310,
+          "contact": {
+            "assigned": 65,
+            "next_three_miss_hit_absent": [
+              [4, 1, 60],
+              [0, 1, 64],
+              [0, 0, 65]
+            ]
+          },
+          "blocked": {
+            "assigned": 75,
+            "next_three_miss_hit_absent": [
+              [1, 3, 71],
+              [0, 0, 75],
+              [0, 0, 75]
+            ]
+          },
+          "toggle": {
+            "assigned": 66,
+            "next_three_miss_hit_absent": [
+              [0, 3, 63],
+              [0, 0, 66],
+              [0, 0, 66]
+            ]
+          }
+        },
+        "hit": {
+          "other": 112,
+          "contact": {
+            "assigned": 37,
+            "next_three_miss_hit_absent": [
+              [0, 1, 36],
+              [0, 0, 37],
+              [0, 0, 37]
+            ]
+          },
+          "blocked": {
+            "assigned": 38,
+            "next_three_miss_hit_absent": [
+              [0, 3, 35],
+              [0, 0, 38],
+              [0, 0, 38]
+            ]
+          },
+          "toggle": {
+            "assigned": 39,
+            "next_three_miss_hit_absent": [
+              [0, 1, 38],
+              [0, 0, 39],
+              [0, 0, 39]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 311,
+        "unfinished": 130,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 83, 1],
+          "same_row_growth": [8, 9, 0, 0],
+          "split_growth": [17, 10, 53, 0]
+        },
+        "infinite_followup_mean_if_growth": "-37/173",
+        "infinite_followup_mean_upper_bound": "-37/369"
+      }
+    },
+    {
+      "seed": 36,
+      "rate": 4,
+      "end": 2097152,
+      "born": 213785,
+      "first_site_hits_in_order": "00",
+      "windows_none_opposite_multiple_miss_hit": [743015, 1810, 226, 12792, 15956],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [2799, 2587],
+          [498, 496]
+        ],
+        "parent": [
+          [2177, 1879],
+          [439, 288]
+        ],
+        "boundary": [
+          [4270, 6581],
+          [878, 1471]
+        ],
+        "growth": [
+          [1543, 2354],
+          [188, 300]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 3875,
+          "first_last": [
+            [880, 901],
+            [824, 1270]
+          ],
+          "hits": [2094, 2171],
+          "improved_declined": [901, 824]
+        },
+        "2": {
+          "sites": 90,
+          "first_last": [
+            [9, 20],
+            [28, 33]
+          ],
+          "hits": [122, 102],
+          "improved_declined": [19, 37]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [91058, 15675, 453, 501],
+          [96521, 42405, 708, 977],
+          [98723, 58888, 739, 1064]
+        ],
+        "net_hits_down_equal_up": [1049, 11046, 1312]
+      },
+      "marked_inputs": {
+        "switch_probability": "2/11",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [12792, 2341, 6902],
+          [15956, 2923, 4139]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [27963, 5038, 14238],
+          [44451, 8129, 9955]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [972, 976, 59, 80],
+          [846, 1267, 126, 232]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 1298,
+          "contact": {
+            "assigned": 533,
+            "next_three_miss_hit_absent": [
+              [50, 66, 417],
+              [10, 16, 507],
+              [2, 2, 529]
+            ]
+          },
+          "blocked": {
+            "assigned": 496,
+            "next_three_miss_hit_absent": [
+              [63, 57, 376],
+              [6, 11, 479],
+              [0, 1, 495]
+            ]
+          },
+          "toggle": {
+            "assigned": 511,
+            "next_three_miss_hit_absent": [
+              [42, 69, 400],
+              [13, 10, 488],
+              [3, 3, 505]
+            ]
+          }
+        },
+        "hit": {
+          "other": 340,
+          "contact": {
+            "assigned": 136,
+            "next_three_miss_hit_absent": [
+              [8, 21, 107],
+              [2, 3, 131],
+              [1, 0, 135]
+            ]
+          },
+          "blocked": {
+            "assigned": 135,
+            "next_three_miss_hit_absent": [
+              [9, 30, 96],
+              [0, 5, 130],
+              [0, 2, 133]
+            ]
+          },
+          "toggle": {
+            "assigned": 116,
+            "next_three_miss_hit_absent": [
+              [12, 18, 86],
+              [4, 4, 108],
+              [1, 0, 115]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 2700,
+        "unfinished": 824,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 1370, 30],
+          "same_row_growth": [54, 85, 0, 0],
+          "split_growth": [105, 36, 196, 0]
+        },
+        "infinite_followup_mean_if_growth": "-26/253",
+        "infinite_followup_mean_upper_bound": "-26/1233"
+      }
+    },
+    {
+      "seed": 36,
+      "rate": 16,
+      "end": 2097152,
+      "born": 214328,
+      "first_site_hits_in_order": "00000",
+      "windows_none_opposite_multiple_miss_hit": [3625835, 10889, 1110, 63837, 70524],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [10724, 8839],
+          [7650, 7102]
+        ],
+        "parent": [
+          [7201, 7038],
+          [5970, 5277]
+        ],
+        "boundary": [
+          [17203, 21179],
+          [13145, 17899]
+        ],
+        "growth": [
+          [1325, 2075],
+          [619, 1115]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 33201,
+          "first_last": [
+            [7804, 8212],
+            [7585, 9600]
+          ],
+          "hits": [17185, 17812],
+          "improved_declined": [8212, 7585]
+        },
+        "2": {
+          "sites": 6272,
+          "first_last": [
+            [1404, 1589],
+            [1516, 1763]
+          ],
+          "hits": [6628, 6665],
+          "improved_declined": [1994, 1961]
+        },
+        "4": {
+          "sites": 223,
+          "first_last": [
+            [59, 49],
+            [44, 71]
+          ],
+          "hits": [470, 458],
+          "improved_declined": [84, 80]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [346361, 109346, 2613, 2699],
+          [365658, 210585, 3216, 3760],
+          [369786, 242452, 3112, 3682]
+        ],
+        "net_hits_down_equal_up": [3158, 6749, 3553]
+      },
+      "marked_inputs": {
+        "switch_probability": "8/41",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [63837, 12499, 34206],
+          [70524, 13747, 17556]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [151664, 29831, 75984],
+          [234915, 45813, 47764]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [13298, 13597, 508, 707],
+          [12635, 15477, 943, 1612]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 5516,
+          "contact": {
+            "assigned": 2559,
+            "next_three_miss_hit_absent": [
+              [771, 859, 929],
+              [406, 434, 1719],
+              [193, 192, 2174]
+            ]
+          },
+          "blocked": {
+            "assigned": 2556,
+            "next_three_miss_hit_absent": [
+              [838, 879, 839],
+              [405, 514, 1637],
+              [185, 246, 2125]
+            ]
+          },
+          "toggle": {
+            "assigned": 2631,
+            "next_three_miss_hit_absent": [
+              [768, 916, 947],
+              [402, 495, 1734],
+              [177, 227, 2227]
+            ]
+          }
+        },
+        "hit": {
+          "other": 781,
+          "contact": {
+            "assigned": 374,
+            "next_three_miss_hit_absent": [
+              [102, 142, 130],
+              [46, 64, 264],
+              [17, 30, 327]
+            ]
+          },
+          "blocked": {
+            "assigned": 358,
+            "next_three_miss_hit_absent": [
+              [104, 145, 109],
+              [64, 76, 218],
+              [27, 31, 300]
+            ]
+          },
+          "toggle": {
+            "assigned": 390,
+            "next_three_miss_hit_absent": [
+              [126, 135, 129],
+              [52, 74, 264],
+              [21, 40, 329]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 15281,
+        "unfinished": 1981,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 11745, 387],
+          "same_row_growth": [201, 254, 0, 0],
+          "split_growth": [190, 60, 463, 0]
+        },
+        "infinite_followup_mean_if_growth": "-56/919",
+        "infinite_followup_mean_upper_bound": "-56/14247"
+      }
+    },
+    {
+      "seed": 36,
+      "rate": 64,
+      "end": 2097152,
+      "born": 213652,
+      "first_site_hits_in_order": "00101001111101001111010001010011",
+      "windows_none_opposite_multiple_miss_hit": [17204879, 54001, 4324, 286767, 296270],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [22301, 17483],
+          [60153, 52683]
+        ],
+        "parent": [
+          [14315, 14741],
+          [43612, 41675]
+        ],
+        "boundary": [
+          [37137, 39664],
+          [107396, 126841]
+        ],
+        "growth": [
+          [638, 956],
+          [1215, 2227]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 110139,
+          "first_last": [
+            [27963, 27733],
+            [25711, 28732]
+          ],
+          "hits": [54443, 56465],
+          "improved_declined": [27733, 25711]
+        },
+        "2": {
+          "sites": 61388,
+          "first_last": [
+            [15189, 15916],
+            [14734, 15549]
+          ],
+          "hits": [61838, 62988],
+          "improved_declined": [19737, 18799]
+        },
+        "4": {
+          "sites": 19200,
+          "first_last": [
+            [4754, 5013],
+            [4514, 4919]
+          ],
+          "hits": [39046, 39438],
+          "improved_declined": [7135, 6867]
+        },
+        "8": {
+          "sites": 1899,
+          "first_last": [
+            [474, 489],
+            [465, 471]
+          ],
+          "hits": [7786, 7667],
+          "improved_declined": [747, 798]
+        },
+        "16": {
+          "sites": 17,
+          "first_last": [
+            [3, 3],
+            [5, 6]
+          ],
+          "hits": [148, 141],
+          "improved_declined": [7, 9]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [1397333, 689152, 12236, 12332],
+          [1436537, 893771, 12972, 13936],
+          [1436283, 903138, 13129, 13960]
+        ],
+        "net_hits_down_equal_up": [5131, 2816, 5419]
+      },
+      "marked_inputs": {
+        "switch_probability": "32/161",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [286767, 57243, 156011],
+          [296270, 58804, 73661]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [681926, 135555, 346033],
+          [1035769, 205455, 208737]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [105635, 103147, 2397, 3294],
+          [99730, 109161, 4614, 7824]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 16612,
+          "contact": {
+            "assigned": 8309,
+            "next_three_miss_hit_absent": [
+              [4008, 3951, 350],
+              [3428, 3676, 1205],
+              [2871, 3048, 2390]
+            ]
+          },
+          "blocked": {
+            "assigned": 8137,
+            "next_three_miss_hit_absent": [
+              [3984, 3852, 301],
+              [3425, 3706, 1006],
+              [2898, 3142, 2097]
+            ]
+          },
+          "toggle": {
+            "assigned": 8096,
+            "next_three_miss_hit_absent": [
+              [3638, 4159, 299],
+              [3384, 3644, 1068],
+              [2897, 2976, 2223]
+            ]
+          }
+        },
+        "hit": {
+          "other": 1663,
+          "contact": {
+            "assigned": 846,
+            "next_three_miss_hit_absent": [
+              [350, 467, 29],
+              [362, 364, 120],
+              [281, 319, 246]
+            ]
+          },
+          "blocked": {
+            "assigned": 840,
+            "next_three_miss_hit_absent": [
+              [334, 461, 45],
+              [336, 388, 116],
+              [307, 307, 226]
+            ]
+          },
+          "toggle": {
+            "assigned": 837,
+            "next_three_miss_hit_absent": [
+              [386, 417, 34],
+              [356, 359, 122],
+              [296, 316, 225]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 71295,
+        "unfinished": 2898,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 64377, 2341],
+          "same_row_growth": [329, 373, 0, 0],
+          "split_growth": [295, 101, 581, 0]
+        },
+        "infinite_followup_mean_if_growth": "-176/3583",
+        "infinite_followup_mean_upper_bound": "-176/207423"
+      }
+    },
+    {
+      "seed": 37,
+      "rate": 1024,
+      "end": 65536,
+      "born": 6758,
+      "first_site_hits_in_order": "110011010001000100001010011000000000101100100101010101000110100111110011101011011110110010100000010101010110101110000100010110000110100111010110011010010000101000010101111111000111101110010010010101001101110100101011101100011100111101011110000001110111100110101110101111000000101100100100100010001010011000111000100000111010101101000001001000011110111011000011110111000101011001010001001110011000111111111000110001000001011111010100100001101100111001100001000",
+      "windows_none_opposite_multiple_miss_hit": [9407476, 30647, 2192, 154882, 155159],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [1061, 765],
+          [42763, 36858]
+        ],
+        "parent": [
+          [614, 635],
+          [30456, 30315]
+        ],
+        "boundary": [
+          [1745, 1751],
+          [78189, 84747]
+        ],
+        "growth": [
+          [4, 1],
+          [50, 87]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 6448,
+          "first_last": [
+            [1714, 1648],
+            [1502, 1584]
+          ],
+          "hits": [3086, 3232],
+          "improved_declined": [1648, 1502]
+        },
+        "2": {
+          "sites": 6171,
+          "first_last": [
+            [1617, 1615],
+            [1494, 1445]
+          ],
+          "hits": [6037, 6163],
+          "improved_declined": [2004, 1898]
+        },
+        "4": {
+          "sites": 5659,
+          "first_last": [
+            [1453, 1508],
+            [1357, 1341]
+          ],
+          "hits": [11195, 11352],
+          "improved_declined": [2135, 2033]
+        },
+        "8": {
+          "sites": 4772,
+          "first_last": [
+            [1313, 1192],
+            [1075, 1192]
+          ],
+          "hits": [18955, 19160],
+          "improved_declined": [1953, 1911]
+        },
+        "16": {
+          "sites": 3365,
+          "first_last": [
+            [884, 874],
+            [787, 820]
+          ],
+          "hits": [26886, 27032],
+          "improved_declined": [1450, 1452]
+        },
+        "32": {
+          "sites": 1696,
+          "first_last": [
+            [468, 410],
+            [398, 420]
+          ],
+          "hits": [27213, 27141],
+          "improved_declined": [757, 767]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [712318, 415964, 6540, 6631],
+          [723462, 427747, 6651, 6799],
+          [718142, 425876, 6706, 6848]
+        ],
+        "net_hits_down_equal_up": [197, 20, 206]
+      },
+      "marked_inputs": {
+        "switch_probability": "512/2561",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [154882, 31006, 84813],
+          [155159, 30897, 39619]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [365936, 73000, 186935],
+          [547987, 109558, 111415]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [76329, 72073, 1354, 1813],
+          [71344, 74004, 2431, 4117]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 1121,
+          "contact": {
+            "assigned": 575,
+            "next_three_miss_hit_absent": [
+              [307, 268, 0],
+              [283, 292, 0],
+              [276, 299, 0]
+            ]
+          },
+          "blocked": {
+            "assigned": 549,
+            "next_three_miss_hit_absent": [
+              [271, 278, 0],
+              [290, 259, 0],
+              [268, 281, 0]
+            ]
+          },
+          "toggle": {
+            "assigned": 618,
+            "next_three_miss_hit_absent": [
+              [301, 317, 0],
+              [296, 322, 0],
+              [298, 320, 0]
+            ]
+          }
+        },
+        "hit": {
+          "other": 98,
+          "contact": {
+            "assigned": 62,
+            "next_three_miss_hit_absent": [
+              [22, 40, 0],
+              [31, 31, 0],
+              [29, 33, 0]
+            ]
+          },
+          "blocked": {
+            "assigned": 50,
+            "next_three_miss_hit_absent": [
+              [23, 27, 0],
+              [29, 21, 0],
+              [32, 18, 0]
+            ]
+          },
+          "toggle": {
+            "assigned": 45,
+            "next_three_miss_hit_absent": [
+              [20, 25, 0],
+              [22, 23, 0],
+              [18, 27, 0]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 38453,
+        "unfinished": 92,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 36932, 1372],
+          "same_row_growth": [12, 11, 0, 0],
+          "split_growth": [5, 5, 24, 0]
+        },
+        "infinite_followup_mean_if_growth": "-2576/56863",
+        "infinite_followup_mean_upper_bound": "-2576/51487263"
+      }
+    },
+    {
+      "seed": 38,
+      "rate": 1024,
+      "end": 65536,
+      "born": 6808,
+      "first_site_hits_in_order": "0111111110110101101011001110111011001001110110111001101101000000101101011011010101111001010011100010011101111111101001000111111011001001010001100000000011111010111100111000101110011100010101000111011101100111101011110100000110111000111010100011010100011111010110000000111100001110100000111001011110111010001000010111000011100110000010000000010011101010000100000011110010011110011111110110110100110111110010000",
+      "windows_none_opposite_multiple_miss_hit": [9273495, 30385, 2237, 152017, 152483],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [1052, 784],
+          [41780, 35756]
+        ],
+        "parent": [
+          [646, 703],
+          [29926, 29682]
+        ],
+        "boundary": [
+          [1661, 1777],
+          [76879, 83681]
+        ],
+        "growth": [
+          [2, 1],
+          [71, 99]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 6462,
+          "first_last": [
+            [1663, 1614],
+            [1508, 1677]
+          ],
+          "hits": [3185, 3291],
+          "improved_declined": [1614, 1508]
+        },
+        "2": {
+          "sites": 6166,
+          "first_last": [
+            [1610, 1519],
+            [1511, 1526]
+          ],
+          "hits": [6185, 6047],
+          "improved_declined": [1852, 1982]
+        },
+        "4": {
+          "sites": 5653,
+          "first_last": [
+            [1446, 1421],
+            [1338, 1448]
+          ],
+          "hits": [11230, 11371],
+          "improved_declined": [2109, 2017]
+        },
+        "8": {
+          "sites": 4739,
+          "first_last": [
+            [1237, 1191],
+            [1148, 1163]
+          ],
+          "hits": [18932, 19060],
+          "improved_declined": [1962, 1902]
+        },
+        "16": {
+          "sites": 3324,
+          "first_last": [
+            [858, 831],
+            [806, 829]
+          ],
+          "hits": [26600, 26782],
+          "improved_declined": [1472, 1411]
+        },
+        "32": {
+          "sites": 1663,
+          "first_last": [
+            [406, 424],
+            [404, 429]
+          ],
+          "hits": [26685, 26573],
+          "improved_declined": [753, 751]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [695730, 406744, 6541, 6588],
+          [713324, 420980, 6795, 6768],
+          [707403, 418824, 6669, 6565]
+        ],
+        "net_hits_down_equal_up": [210, 20, 186]
+      },
+      "marked_inputs": {
+        "switch_probability": "512/2561",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [152017, 30360, 83242],
+          [152483, 30728, 38785]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [359708, 71793, 183560],
+          [537873, 107724, 109522]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [75291, 70304, 1277, 1845],
+          [69664, 73043, 2424, 4026]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 1154,
+          "contact": {
+            "assigned": 515,
+            "next_three_miss_hit_absent": [
+              [288, 227, 0],
+              [262, 253, 0],
+              [263, 252, 0]
+            ]
+          },
+          "blocked": {
+            "assigned": 572,
+            "next_three_miss_hit_absent": [
+              [279, 293, 0],
+              [301, 271, 0],
+              [292, 280, 0]
+            ]
+          },
+          "toggle": {
+            "assigned": 571,
+            "next_three_miss_hit_absent": [
+              [270, 301, 0],
+              [281, 290, 0],
+              [304, 267, 0]
+            ]
+          }
+        },
+        "hit": {
+          "other": 94,
+          "contact": {
+            "assigned": 58,
+            "next_three_miss_hit_absent": [
+              [25, 33, 0],
+              [36, 22, 0],
+              [25, 33, 0]
+            ]
+          },
+          "blocked": {
+            "assigned": 62,
+            "next_three_miss_hit_absent": [
+              [27, 35, 0],
+              [31, 31, 0],
+              [34, 28, 0]
+            ]
+          },
+          "toggle": {
+            "assigned": 61,
+            "next_three_miss_hit_absent": [
+              [21, 40, 0],
+              [32, 29, 0],
+              [27, 34, 0]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 37704,
+        "unfinished": 108,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 36225, 1317],
+          "same_row_growth": [11, 15, 0, 0],
+          "split_growth": [2, 6, 20, 0]
+        },
+        "infinite_followup_mean_if_growth": "-2576/56863",
+        "infinite_followup_mean_upper_bound": "-2576/51487263"
+      }
+    },
+    {
+      "seed": 39,
+      "rate": 1024,
+      "end": 65536,
+      "born": 6626,
+      "first_site_hits_in_order": "001001011011011010000101100101011001100110001110011110011110010001011111101101100110010001101110011011000101001111110001011110110101111101000101100000100101011011000001011010100010000101011000011001111110110001100100011111101110011010101011000011110010010000101100011101111110100111101101011001000100011000110000100101000010111100011011000001010010001011100001111101010000110000101101",
+      "windows_none_opposite_multiple_miss_hit": [9267328, 30022, 2160, 152077, 152262],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [945, 811],
+          [42068, 35643]
+        ],
+        "parent": [
+          [613, 656],
+          [29801, 29466]
+        ],
+        "boundary": [
+          [1747, 1673],
+          [76844, 83903]
+        ],
+        "growth": [
+          [3, 6],
+          [56, 104]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 6332,
+          "first_last": [
+            [1689, 1559],
+            [1527, 1557]
+          ],
+          "hits": [3084, 3116],
+          "improved_declined": [1559, 1527]
+        },
+        "2": {
+          "sites": 6065,
+          "first_last": [
+            [1531, 1594],
+            [1412, 1528]
+          ],
+          "hits": [5928, 6194],
+          "improved_declined": [2030, 1836]
+        },
+        "4": {
+          "sites": 5572,
+          "first_last": [
+            [1422, 1461],
+            [1305, 1384]
+          ],
+          "hits": [11128, 11200],
+          "improved_declined": [2041, 2022]
+        },
+        "8": {
+          "sites": 4706,
+          "first_last": [
+            [1208, 1232],
+            [1136, 1130]
+          ],
+          "hits": [18840, 18751],
+          "improved_declined": [1869, 1891]
+        },
+        "16": {
+          "sites": 3286,
+          "first_last": [
+            [862, 842],
+            [829, 753]
+          ],
+          "hits": [26355, 26327],
+          "improved_declined": [1454, 1387]
+        },
+        "32": {
+          "sites": 1698,
+          "first_last": [
+            [450, 427],
+            [401, 420]
+          ],
+          "hits": [27201, 27272],
+          "improved_declined": [774, 733]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [701634, 405059, 6543, 6548],
+          [729595, 435840, 6787, 6867],
+          [715002, 428089, 6598, 6702]
+        ],
+        "net_hits_down_equal_up": [194, 27, 203]
+      },
+      "marked_inputs": {
+        "switch_probability": "512/2561",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [152077, 30316, 83705],
+          [152262, 30690, 38700]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [358520, 71558, 183759],
+          [537813, 107631, 109173]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [75059, 70532, 1321, 1846],
+          [70030, 72712, 2359, 4026]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 1160,
+          "contact": {
+            "assigned": 575,
+            "next_three_miss_hit_absent": [
+              [279, 296, 0],
+              [291, 284, 0],
+              [276, 299, 0]
+            ]
+          },
+          "blocked": {
+            "assigned": 547,
+            "next_three_miss_hit_absent": [
+              [290, 257, 0],
+              [267, 280, 0],
+              [268, 279, 0]
+            ]
+          },
+          "toggle": {
+            "assigned": 552,
+            "next_three_miss_hit_absent": [
+              [266, 286, 0],
+              [284, 268, 0],
+              [270, 282, 0]
+            ]
+          }
+        },
+        "hit": {
+          "other": 100,
+          "contact": {
+            "assigned": 38,
+            "next_three_miss_hit_absent": [
+              [24, 14, 0],
+              [20, 18, 0],
+              [14, 24, 0]
+            ]
+          },
+          "blocked": {
+            "assigned": 60,
+            "next_three_miss_hit_absent": [
+              [27, 33, 0],
+              [31, 29, 0],
+              [32, 28, 0]
+            ]
+          },
+          "toggle": {
+            "assigned": 41,
+            "next_three_miss_hit_absent": [
+              [16, 25, 0],
+              [19, 22, 0],
+              [21, 20, 0]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 37905,
+        "unfinished": 103,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 36359, 1385],
+          "same_row_growth": [17, 13, 0, 0],
+          "split_growth": [6, 3, 19, 0]
+        },
+        "infinite_followup_mean_if_growth": "-2576/56863",
+        "infinite_followup_mean_upper_bound": "-2576/51487263"
+      }
+    },
+    {
+      "seed": 40,
+      "rate": 1024,
+      "end": 65536,
+      "born": 6532,
+      "first_site_hits_in_order": "110111110010011111100111010110101101111011000000101011001101111001111011101111101001101101000100011101101011100001101011001111001000000100111001111110111100101010101010000100000100100110111011100010110111111110010001001110000000000110011001101001110111001100111100001111110011100001101101110110100111111110110010001001100100111101100001001110010100100000001010110010001001100001001101111001110011011010001111011111010110101100011010110010101000010101100010110101100000010110",
+      "windows_none_opposite_multiple_miss_hit": [8950970, 29343, 2163, 147249, 147013],
+      "first_later_by_previous_proposal": {
+        "blocked": [
+          [944, 762],
+          [40397, 34237]
+        ],
+        "parent": [
+          [657, 661],
+          [28914, 28957]
+        ],
+        "boundary": [
+          [1645, 1669],
+          [74646, 80624]
+        ],
+        "growth": [
+          [2, 5],
+          [44, 98]
+        ],
+        "birth": [
+          [0, 0],
+          [0, 0]
+        ]
+      },
+      "by_block_length": {
+        "1": {
+          "sites": 6207,
+          "first_last": [
+            [1656, 1516],
+            [1463, 1572]
+          ],
+          "hits": [3035, 3088],
+          "improved_declined": [1516, 1463]
+        },
+        "2": {
+          "sites": 5981,
+          "first_last": [
+            [1565, 1488],
+            [1464, 1464]
+          ],
+          "hits": [5903, 5962],
+          "improved_declined": [1935, 1848]
+        },
+        "4": {
+          "sites": 5485,
+          "first_last": [
+            [1413, 1382],
+            [1343, 1347]
+          ],
+          "hits": [10907, 11027],
+          "improved_declined": [2028, 1986]
+        },
+        "8": {
+          "sites": 4637,
+          "first_last": [
+            [1159, 1206],
+            [1155, 1117]
+          ],
+          "hits": [18529, 18568],
+          "improved_declined": [1939, 1876]
+        },
+        "16": {
+          "sites": 3236,
+          "first_last": [
+            [835, 811],
+            [760, 830]
+          ],
+          "hits": [25972, 25835],
+          "improved_declined": [1363, 1403]
+        },
+        "32": {
+          "sites": 1639,
+          "first_last": [
+            [436, 394],
+            [401, 408]
+          ],
+          "hits": [26329, 26338],
+          "improved_declined": [756, 726]
+        }
+      },
+      "birth_cohort": {
+        "proposals_clear_miss_hit_by_doubling": [
+          [671745, 392176, 6179, 6253],
+          [675723, 402231, 6329, 6294],
+          [687219, 406114, 6638, 6475]
+        ],
+        "net_hits_down_equal_up": [208, 16, 181]
+      },
+      "marked_inputs": {
+        "switch_probability": "512/2561",
+        "proposals_switches_losses_after_miss_and_hit": [
+          [147249, 29288, 80708],
+          [147013, 29682, 37401]
+        ],
+        "proposals_switches_losses_until_next_decision_or_loss": [
+          [347433, 69089, 177603],
+          [515934, 103669, 105556]
+        ],
+        "next_other_miss_hit_same_miss_hit": [
+          [72634, 68382, 1272, 1780],
+          [67748, 69785, 2347, 3969]
+        ]
+      },
+      "feedback": {
+        "miss": {
+          "other": 1115,
+          "contact": {
+            "assigned": 570,
+            "next_three_miss_hit_absent": [
+              [287, 283, 0],
+              [283, 287, 0],
+              [267, 303, 0]
+            ]
+          },
+          "blocked": {
+            "assigned": 505,
+            "next_three_miss_hit_absent": [
+              [245, 260, 0],
+              [284, 221, 0],
+              [279, 226, 0]
+            ]
+          },
+          "toggle": {
+            "assigned": 554,
+            "next_three_miss_hit_absent": [
+              [291, 263, 0],
+              [292, 262, 0],
+              [270, 284, 0]
+            ]
+          }
+        },
+        "hit": {
+          "other": 109,
+          "contact": {
+            "assigned": 55,
+            "next_three_miss_hit_absent": [
+              [26, 29, 0],
+              [29, 26, 0],
+              [26, 29, 0]
+            ]
+          },
+          "blocked": {
+            "assigned": 45,
+            "next_three_miss_hit_absent": [
+              [23, 22, 0],
+              [26, 19, 0],
+              [20, 25, 0]
+            ]
+          },
+          "toggle": {
+            "assigned": 59,
+            "next_three_miss_hit_absent": [
+              [22, 37, 0],
+              [26, 33, 0],
+              [25, 34, 0]
+            ]
+          }
+        }
+      },
+      "recorded_misses": {
+        "writes": 36833,
+        "unfinished": 107,
+        "release_neither_same_across_both": {
+          "flip": [0, 0, 35294, 1375],
+          "same_row_growth": [11, 19, 0, 0],
+          "split_growth": [8, 1, 18, 0]
+        },
+        "infinite_followup_mean_if_growth": "-2576/56863",
+        "infinite_followup_mean_upper_bound": "-2576/51487263"
+      }
+    }
+  ]
+}

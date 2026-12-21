@@ -525,6 +525,15 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   The distinction survives every flip confined to the four rows.
   [Memory and geometry](tools/rewrite_dimer_encounters.py).
 
+- **Can a pair learn which links will meet again?** Its two rows
+  group four outgoing links into two pairs. That grouping can predict
+  which links will meet at an outside row. But a correct grouping
+  tends to keep its inputs longer. While both inputs stay attached
+  and exposed, the grouping switches at the same rate after a hit
+  or a miss. Storing the mismatch in a loop costs at least one input.
+  This limits what a single pair can learn from repeated encounters.
+  [Prediction and feedback](tools/rewrite_dimer_feedback.py).
+
 - **Which internal choices can a loop measurement reveal?** On the
   six-relationship torus, the expected number of faces with nonzero
   loop rotation over successive rewrite proposals distinguishes every
