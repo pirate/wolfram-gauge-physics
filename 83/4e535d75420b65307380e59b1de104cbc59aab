@@ -1,0 +1,29 @@
+tools/rewrite_dimer_encounters.cpp
+  s_33c6c7a35bd0ca::t_86ea3652449789 3
+README.md
+  s_33c6c7a35bd0ca::t_aac28bcd78b4c0 528-536
+data/rewrite-dimer-feedback.json
+  s_33c6c7a35bd0ca::t_f29f6267be6102 1-3086
+tools/rewrite_dimer_feedback.py
+  s_33c6c7a35bd0ca::t_d36725def96aa8 1-282
+tools/rewrite_dimer_evolution.h
+  s_33c6c7a35bd0ca::t_378409744ac90c 1-122
+tools/rewrite_dimer_feedback.cpp
+  s_33c6c7a35bd0ca::t_8ac123dff4b825 1-282
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "834e535d75420b65307380e59b1de104cbc59aab",
+  "prompts": {},
+  "sessions": {
+    "s_33c6c7a35bd0ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a061ab-263d-7860-b882-4955b6e0b240",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
