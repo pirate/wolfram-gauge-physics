@@ -138,6 +138,53 @@ In particular a parent flip may be useful after an error while occurring
 just as often after success. None of these bounds rules out a larger
 observer with different ports for retaining inputs and recording outcomes.
 
+Feedback between two sites
+--------------------------
+Can a previous interaction stabilize a future match? Give each of
+two dimers just one end of a shared child link. The actual slot
+at either end must match the other for a child flip. This second
+experiment measures synchronization, a prerequisite for contact.
+It does not equate synchronizing the two ends with predicting an
+independently changing exterior.
+
+Count every occasion where the link is enabled and both dimers have
+self-links, one enabled and one blocked. The blocked loop can occupy
+the same row (S) or different rows (D). The proposal on the shared
+link renews the diagonal. The equally likely proposal on the blocked
+loop does nothing. These are two natural draws from precisely the same
+eligible geometry. Include all occurrences of both draws, with possible
+overlap. A new diagonal replacing the marked one continues the channel.
+Stop at the loss of either endpoint to growth or another interaction.
+Also record the first three subsequent proposals on the channel, whether
+they succeed or fail. A lost channel cannot make another prediction.
+
+There are four row clocks and seven atom clocks touching this patch.
+For the next such proposal, shared-link repetition is equally likely
+in both groups. So is loss by growth, at rate 2*31/49. Each of two
+parent clocks toggles one slot. Before contact the enabled self-loop
+adds a third toggle clock. Contact consumes that loop, replacing it
+with a blocked shared link. The toggle rate drops from 3r to 2r.
+
+What happens to the other loop matters. In D it becomes an enabled
+shared link touching one marked row. This introduces a new loss clock
+of rate r, exactly cancelling the gain in immediate availability.
+In S it stays on its own row. A free child moves to the other marked
+row and changes slots. Let c0,c1 be 0 or 1 according as this free
+child's contact is disabled or enabled before and after that move,
+using the exterior just before the next local proposal. Until then
+the same outside events are possible. The change in probability of
+still being available at that step in S is
+
+    r (1 + c0 - c1) / (4 + 7r) >= 0.
+
+The immediate effect need not last. Even a second contact on the
+same diagonal without intervening changes reverses the first one.
+Compare readiness after one proposal with success at the next actual
+attempt. Report losses and censoring against the original denominator.
+For later attempts the risk set consists of survivors of the previous
+attempt. Seed 41 was exploratory. Seeds 46-49 repeat the comparison
+after observing the first four runs.
+
 Run from the repository root with python3 tools/rewrite_dimer_feedback.py
 """
 import json
@@ -249,6 +296,25 @@ def summarize(text, seed, rate, end):
             'infinite_followup_mean_upper_bound': str(Fraction(-5*rate-32, 98*rate**2+209*rate+62))}}
 
 
+def contacts(text, seed):
+    result = {'seed': seed, 'rate': 256, 'end': 2**20}
+    rows = [list(map(int, line.split())) for line in text.splitlines()]
+    assert len(rows) == 4
+    for i, state in enumerate(('same_row', 'split')):
+        groups = result[state] = {}
+        for j, proposal in enumerate(('blocked', 'contact')):
+            n, *data = rows[2*i+j]
+            first = data[:4]
+            later = [data[k:k+4] for k in (4, 8, 12)]
+            assert sum(first) <= n and sum(later[0]) == n
+            assert all(sum(y) == sum(x[:2]) for x, y in zip(later, later[1:]))
+            groups[proposal] = {
+                'assigned': n,
+                'first_blocked_ready_lost_repeat_censored': first+[n-sum(first)],
+                'attempts_blocked_success_lost_censored': later}
+    return result
+
+
 def study(run):
     # The longer-lived observers get more flips per growth. Keep each
     # rate separate because changing that ratio also changes the physics.
@@ -259,6 +325,8 @@ def study(run):
             report = summarize(run(seed, rate, end), seed, rate, end)
             result['histories'].append(report)
             print(seed, rate, report['windows_none_opposite_multiple_miss_hit'][-2:], flush=True)
+    result['two_sites'] = [contacts(run(seed, 256, 2**20, 'contacts'), seed)
+                           for seed in range(42, 50)]
     return result
 
 
@@ -275,8 +343,8 @@ if __name__ == '__main__':
         subprocess.run([os.environ.get('CXX', 'c++'), '-std=c++17', '-O3',
                         str(Path(__file__).with_suffix('.cpp')), '-o', str(exe)], check=True)
 
-        def run(seed, rate, end):
-            return subprocess.run([str(exe), str(end), str(seed), str(rate)],
+        def run(seed, rate, end, *args):
+            return subprocess.run([str(exe), str(end), str(seed), str(rate), *args],
                                   input=raw, capture_output=True, text=True, check=True).stdout
 
         save(study(run))

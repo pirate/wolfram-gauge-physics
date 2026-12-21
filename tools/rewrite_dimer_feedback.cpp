@@ -270,12 +270,140 @@ struct Feedback {
     }
 };
 
+// A passive comparison of two possible random proposals at the
+// same pre-contact geometry. The rules and clocks are unchanged.
+
+struct Trial {
+    int x,y,group;
+    int count=0, draws=0;
+    int64_t seen=-1;
+    bool done=false;
+};
+struct Contacts {
+    State graph;
+    vector<Trial> trials;
+    vector<vector<int>> pending;
+    int64_t step=0;
+    int enrolled[4]={}, first[4][4]={}, next[4][3][4]={};
+    explicit Contacts(int n):pending(n){ graph.twin.reserve(3*n); }
+
+    // Return the same boundary occurrence after a proposal. A
+    // parent or self flip moves it within the dimer. A different
+    // boundary flip on its row consumes or exports it.
+    int carry(int d,int row,int partner,int child,const Rule* growth) const {
+        int site=graph.dimer(d/3);
+        if(site!=graph.dimer(row)) return d;
+        if(growth) return d/3!=row || (*growth)[d%3]==d%3 ? d : -1;
+        if(site!=partner) return d/3==row ? -1 : d;
+        if(child || d%3==1) return 3*graph.partner(d/3)+3-d%3;
+        return d-1;
+    }
+    void advance(int p,int a,int b,bool active,const Rule* growth=nullptr) {
+        if(p<0 || pending[p].empty()) return;
+        auto& list=pending[p];
+        int keep=0;
+        for(int idx:list) {
+            auto& t=trials[idx];
+            if(t.done) continue;
+            if(t.seen!=step) {
+                t.seen=step;
+                assert(graph.twin[t.x]==t.y);
+                bool target=!growth && (a==t.x || a==t.y);
+                if(target) {
+                    // Score the match BEFORE a successful flip renews it.
+                    next[t.group][t.draws++][int(active)]++;
+                    if(active) {
+                        t.x=3*(t.x/3)+3-t.x%3;
+                        t.y=3*(t.y/3)+3-t.y%3;
+                    }
+                    if(t.draws==3) t.done=true;
+                } else if(active) {
+                    for(int* d:{&t.x,&t.y}) {
+                        int row=(graph.dimer(a/3)==graph.dimer(*d/3)?a:b)/3;
+                        int other=row==a/3?b/3:a/3;
+                        *d=carry(*d,row,graph.dimer(other),a%3,growth);
+                    }
+                    if(t.x<0 || t.y<0) {
+                        next[t.group][t.draws][2]++;
+                        t.done=true;
+                    }
+                }
+                if(!t.count++) first[t.group][target?3:t.done?2:t.x%3==t.y%3]++;
+            }
+            if(!t.done) list[keep++]=idx;
+        }
+        list.resize(keep);
+    }
+    void start(int p,int q,int a,int b,int group) {
+        // Keep every eligible occasion. Overlapping observations have
+        // common causes and cannot be treated as independent samples.
+        int idx=trials.size();
+        trials.push_back({a,b,group});
+        pending[p].push_back(idx);
+        pending[q].push_back(idx);
+        enrolled[group]++;
+    }
+    void growth(int row,const Rule& rule) {
+        step++;
+        int p=graph.dimer(row);
+        advance(p,3*row,3*row,true,&rule);
+        graph.grow(row,rule);
+    }
+    void flip(int a) {
+        step++;
+        int b=graph.twin[a],p=graph.dimer(a/3),q=graph.dimer(b/3);
+        bool act=a/3!=b/3 && (!(a%3 && b%3) || a%3==b%3);
+        advance(p,a,b,act);
+        if(q!=p) advance(q,a,b,act);
+        if(p>=0 && p==q && !act) {
+            // The selected blocked self-link competes at equal rate
+            // with each enabled link to a neighbor storing a one.
+            int m=graph.memory(p);
+            assert(m==1 || m==2);
+            for(int d:graph.legs(p)) {
+                int e=graph.twin[d],j=graph.dimer(e/3);
+                if(j>=0 && j!=p && e%3==d%3 && graph.memory(j)==3) {
+                    assert(graph.links(p,j)==1);
+                    start(p,j,d,e,2*(m-1));
+                }
+            }
+        }
+        if(!act) return;
+        int group=-1;
+        if(p>=0 && q>=0 && p!=q) {
+            int x=graph.memory(p), y=graph.memory(q);
+            if(max(x,y)==3 && (min(x,y)==1 || min(x,y)==2)) {
+                assert(graph.links(p,q)==1);
+                group=2*(min(x,y)-1)+1;
+            }
+        }
+        graph.flip(a,b);
+        if(group>=0) start(p,q,3*(a/3)+3-a%3,3*(b/3)+3-b%3,group);
+    }
+    void report() {
+        for(auto& t:trials) if(!t.done) next[t.group][t.draws][3]++;
+        for(int g=0;g<4;g++){
+            cout<<enrolled[g];
+            for(int n:first[g]) cout<<" "<<n;
+            for(auto& row:next[g]) for(int n:row) cout<<" "<<n;
+            cout<<"\n";
+        }
+    }
+};
+
 int main(int argc,char**argv) {
-    if(argc!=4) return 1;
+    if(argc!=4 && argc!=5) return 1;
     array<Rule,49> bank;
     for(auto& rule:bank) { for(auto& x:rule) cin>>x; assert(cin && rule[0]==0); }
     int n=stoi(argv[1]), rate=stoi(argv[3]);
     if(n<256 || n%16 || n>(1<<26) || rate<1) return 1;
+    if(argc==5) {
+        if(string(argv[4])!="contacts") return 1;
+        Contacts contacts(n);
+        evolve(contacts,n,stoull(argv[2]),rate,bank);
+        contacts.report();
+        return 0;
+    }
     Feedback h(n);
     evolve(h,n,stoull(argv[2]),rate,bank);
     h.report();

@@ -3082,5 +3082,367 @@
         "infinite_followup_mean_upper_bound": "-2576/51487263"
       }
     }
+  ],
+  "two_sites": [
+    {
+      "seed": 42,
+      "rate": 256,
+      "end": 1048576,
+      "same_row": {
+        "blocked": {
+          "assigned": 1333,
+          "first_blocked_ready_lost_repeat_censored": [571, 426, 128, 206, 2],
+          "attempts_blocked_success_lost_censored": [
+            [321, 524, 483, 5],
+            [230, 296, 318, 1],
+            [162, 147, 216, 1]
+          ]
+        },
+        "contact": {
+          "assigned": 1414,
+          "first_blocked_ready_lost_repeat_censored": [424, 684, 115, 191, 0],
+          "attempts_blocked_success_lost_censored": [
+            [270, 514, 625, 5],
+            [208, 250, 322, 4],
+            [126, 140, 190, 2]
+          ]
+        }
+      },
+      "split": {
+        "blocked": {
+          "assigned": 1379,
+          "first_blocked_ready_lost_repeat_censored": [577, 607, 1, 193, 1],
+          "attempts_blocked_success_lost_censored": [
+            [418, 611, 343, 7],
+            [265, 345, 418, 1],
+            [177, 217, 214, 2]
+          ]
+        },
+        "contact": {
+          "assigned": 1399,
+          "first_blocked_ready_lost_repeat_censored": [408, 584, 205, 202, 0],
+          "attempts_blocked_success_lost_censored": [
+            [260, 465, 671, 3],
+            [218, 267, 235, 5],
+            [132, 126, 221, 6]
+          ]
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "rate": 256,
+      "end": 1048576,
+      "same_row": {
+        "blocked": {
+          "assigned": 1395,
+          "first_blocked_ready_lost_repeat_censored": [592, 466, 121, 212, 4],
+          "attempts_blocked_success_lost_censored": [
+            [355, 598, 432, 10],
+            [253, 303, 390, 7],
+            [142, 190, 222, 2]
+          ]
+        },
+        "contact": {
+          "assigned": 1392,
+          "first_blocked_ready_lost_repeat_censored": [384, 685, 140, 181, 2],
+          "attempts_blocked_success_lost_censored": [
+            [257, 496, 633, 6],
+            [203, 241, 299, 10],
+            [124, 132, 188, 0]
+          ]
+        }
+      },
+      "split": {
+        "blocked": {
+          "assigned": 1381,
+          "first_blocked_ready_lost_repeat_censored": [578, 609, 0, 193, 1],
+          "attempts_blocked_success_lost_censored": [
+            [428, 642, 297, 14],
+            [276, 357, 433, 4],
+            [196, 190, 242, 5]
+          ]
+        },
+        "contact": {
+          "assigned": 1352,
+          "first_blocked_ready_lost_repeat_censored": [380, 565, 195, 211, 1],
+          "attempts_blocked_success_lost_censored": [
+            [246, 482, 617, 7],
+            [235, 263, 226, 4],
+            [146, 143, 206, 3]
+          ]
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "rate": 256,
+      "end": 1048576,
+      "same_row": {
+        "blocked": {
+          "assigned": 1351,
+          "first_blocked_ready_lost_repeat_censored": [553, 468, 124, 206, 0],
+          "attempts_blocked_success_lost_censored": [
+            [328, 558, 459, 6],
+            [250, 270, 361, 5],
+            [153, 170, 195, 2]
+          ]
+        },
+        "contact": {
+          "assigned": 1291,
+          "first_blocked_ready_lost_repeat_censored": [358, 630, 121, 179, 3],
+          "attempts_blocked_success_lost_censored": [
+            [254, 453, 578, 6],
+            [180, 241, 283, 3],
+            [120, 119, 180, 2]
+          ]
+        }
+      },
+      "split": {
+        "blocked": {
+          "assigned": 1328,
+          "first_blocked_ready_lost_repeat_censored": [524, 596, 1, 206, 1],
+          "attempts_blocked_success_lost_censored": [
+            [405, 603, 303, 17],
+            [300, 320, 380, 8],
+            [211, 191, 216, 2]
+          ]
+        },
+        "contact": {
+          "assigned": 1327,
+          "first_blocked_ready_lost_repeat_censored": [409, 555, 180, 183, 0],
+          "attempts_blocked_success_lost_censored": [
+            [255, 426, 644, 2],
+            [201, 238, 238, 4],
+            [124, 136, 178, 1]
+          ]
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "rate": 256,
+      "end": 1048576,
+      "same_row": {
+        "blocked": {
+          "assigned": 1383,
+          "first_blocked_ready_lost_repeat_censored": [602, 458, 143, 178, 2],
+          "attempts_blocked_success_lost_censored": [
+            [326, 518, 531, 8],
+            [227, 270, 346, 1],
+            [138, 144, 213, 2]
+          ]
+        },
+        "contact": {
+          "assigned": 1357,
+          "first_blocked_ready_lost_repeat_censored": [400, 654, 121, 181, 1],
+          "attempts_blocked_success_lost_censored": [
+            [247, 488, 619, 3],
+            [193, 219, 318, 5],
+            [110, 126, 175, 1]
+          ]
+        }
+      },
+      "split": {
+        "blocked": {
+          "assigned": 1307,
+          "first_blocked_ready_lost_repeat_censored": [522, 595, 2, 187, 1],
+          "attempts_blocked_success_lost_censored": [
+            [393, 608, 299, 7],
+            [304, 301, 393, 3],
+            [188, 188, 228, 1]
+          ]
+        },
+        "contact": {
+          "assigned": 1303,
+          "first_blocked_ready_lost_repeat_censored": [376, 542, 203, 182, 0],
+          "attempts_blocked_success_lost_censored": [
+            [235, 408, 653, 7],
+            [211, 194, 234, 4],
+            [129, 104, 169, 3]
+          ]
+        }
+      }
+    },
+    {
+      "seed": 46,
+      "rate": 256,
+      "end": 1048576,
+      "same_row": {
+        "blocked": {
+          "assigned": 1327,
+          "first_blocked_ready_lost_repeat_censored": [559, 441, 138, 185, 4],
+          "attempts_blocked_success_lost_censored": [
+            [340, 527, 452, 8],
+            [237, 286, 338, 6],
+            [160, 170, 191, 2]
+          ]
+        },
+        "contact": {
+          "assigned": 1438,
+          "first_blocked_ready_lost_repeat_censored": [390, 682, 150, 215, 1],
+          "attempts_blocked_success_lost_censored": [
+            [271, 503, 658, 6],
+            [215, 266, 288, 5],
+            [121, 158, 200, 2]
+          ]
+        }
+      },
+      "split": {
+        "blocked": {
+          "assigned": 1359,
+          "first_blocked_ready_lost_repeat_censored": [582, 572, 1, 203, 1],
+          "attempts_blocked_success_lost_censored": [
+            [426, 597, 331, 5],
+            [247, 349, 419, 8],
+            [174, 174, 245, 3]
+          ]
+        },
+        "contact": {
+          "assigned": 1324,
+          "first_blocked_ready_lost_repeat_censored": [330, 605, 201, 188, 0],
+          "attempts_blocked_success_lost_censored": [
+            [237, 469, 609, 9],
+            [227, 221, 256, 2],
+            [154, 130, 162, 2]
+          ]
+        }
+      }
+    },
+    {
+      "seed": 47,
+      "rate": 256,
+      "end": 1048576,
+      "same_row": {
+        "blocked": {
+          "assigned": 1309,
+          "first_blocked_ready_lost_repeat_censored": [550, 443, 107, 205, 4],
+          "attempts_blocked_success_lost_censored": [
+            [337, 554, 404, 14],
+            [253, 245, 386, 7],
+            [150, 147, 200, 1]
+          ]
+        },
+        "contact": {
+          "assigned": 1312,
+          "first_blocked_ready_lost_repeat_censored": [390, 618, 123, 179, 2],
+          "attempts_blocked_success_lost_censored": [
+            [273, 490, 543, 6],
+            [211, 237, 312, 3],
+            [118, 142, 186, 2]
+          ]
+        }
+      },
+      "split": {
+        "blocked": {
+          "assigned": 1391,
+          "first_blocked_ready_lost_repeat_censored": [570, 630, 1, 186, 4],
+          "attempts_blocked_success_lost_censored": [
+            [409, 654, 319, 9],
+            [302, 310, 448, 3],
+            [176, 209, 225, 2]
+          ]
+        },
+        "contact": {
+          "assigned": 1334,
+          "first_blocked_ready_lost_repeat_censored": [403, 542, 191, 195, 3],
+          "attempts_blocked_success_lost_censored": [
+            [275, 420, 633, 6],
+            [215, 226, 252, 2],
+            [122, 129, 189, 1]
+          ]
+        }
+      }
+    },
+    {
+      "seed": 48,
+      "rate": 256,
+      "end": 1048576,
+      "same_row": {
+        "blocked": {
+          "assigned": 1368,
+          "first_blocked_ready_lost_repeat_censored": [572, 466, 135, 195, 0],
+          "attempts_blocked_success_lost_censored": [
+            [327, 566, 473, 2],
+            [253, 276, 363, 1],
+            [156, 151, 222, 0]
+          ]
+        },
+        "contact": {
+          "assigned": 1340,
+          "first_blocked_ready_lost_repeat_censored": [371, 623, 143, 200, 3],
+          "attempts_blocked_success_lost_censored": [
+            [228, 497, 609, 6],
+            [181, 233, 310, 1],
+            [121, 116, 173, 4]
+          ]
+        }
+      },
+      "split": {
+        "blocked": {
+          "assigned": 1275,
+          "first_blocked_ready_lost_repeat_censored": [543, 571, 0, 160, 1],
+          "attempts_blocked_success_lost_censored": [
+            [412, 559, 292, 12],
+            [270, 316, 383, 2],
+            [152, 195, 236, 3]
+          ]
+        },
+        "contact": {
+          "assigned": 1254,
+          "first_blocked_ready_lost_repeat_censored": [344, 544, 169, 195, 2],
+          "attempts_blocked_success_lost_censored": [
+            [231, 436, 583, 4],
+            [188, 253, 221, 5],
+            [121, 125, 191, 4]
+          ]
+        }
+      }
+    },
+    {
+      "seed": 49,
+      "rate": 256,
+      "end": 1048576,
+      "same_row": {
+        "blocked": {
+          "assigned": 1374,
+          "first_blocked_ready_lost_repeat_censored": [603, 451, 121, 197, 2],
+          "attempts_blocked_success_lost_censored": [
+            [374, 510, 480, 10],
+            [232, 304, 347, 1],
+            [160, 182, 193, 1]
+          ]
+        },
+        "contact": {
+          "assigned": 1368,
+          "first_blocked_ready_lost_repeat_censored": [382, 649, 132, 204, 1],
+          "attempts_blocked_success_lost_censored": [
+            [264, 528, 572, 4],
+            [212, 254, 324, 2],
+            [137, 158, 171, 0]
+          ]
+        }
+      },
+      "split": {
+        "blocked": {
+          "assigned": 1345,
+          "first_blocked_ready_lost_repeat_censored": [536, 623, 0, 184, 2],
+          "attempts_blocked_success_lost_censored": [
+            [446, 614, 282, 3],
+            [294, 346, 418, 2],
+            [218, 209, 212, 1]
+          ]
+        },
+        "contact": {
+          "assigned": 1283,
+          "first_blocked_ready_lost_repeat_censored": [378, 560, 156, 188, 1],
+          "attempts_blocked_success_lost_censored": [
+            [247, 423, 606, 7],
+            [232, 206, 230, 2],
+            [126, 127, 185, 0]
+          ]
+        }
+      }
+    }
   ]
 }

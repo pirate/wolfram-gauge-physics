@@ -531,7 +531,9 @@ See [phenomenon-detection criteria](docs/phenomenon-detection.md) and
   tends to keep its inputs longer. While both inputs stay attached
   and exposed, the grouping switches at the same rate after a hit
   or a miss. Storing the mismatch in a loop costs at least one input.
-  This limits what a single pair can learn from repeated encounters.
+  Two sites can also become more likely to match on a surviving link
+  while becoming less likely to keep that link until the next attempt.
+  Measuring accuracy alone can mistake selective survival for learning.
   [Prediction and feedback](tools/rewrite_dimer_feedback.py).
 
 - **Which internal choices can a loop measurement reveal?** On the
